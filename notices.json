@@ -1,5 +1,20 @@
 [
  {
+  "job": "duckx3 maintenance",
+  "ts": 1795896041,
+  "text": "✅ 維護完成：清掉 0 筆（都是 7 天內或 new），收件匣剩 36 筆；備份 `pb_data-20261129-040033.tar.gz` 116.4MB，data.db 與 906 個 storage 檔都在裡面，舊的 11-15 備份已刪。沒有 FAILED。"
+ },
+ {
+  "job": "每週維修",
+  "ts": 1795896034,
+  "text": "🔧 每週維修\n・🧹 清掉 229 MB（cache 22 項、cron 紀錄 6 份）\n・⬆️ Hermes 落後 11 天（1442 個 commit；未升級，等你點頭）\n・📦 系統有 20 個套件可升級"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1795895728,
+  "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • 手機頁資料 5.9 小時前（上限 5）：2026-11-28T14:02:01Z\n • 本機最後一輪 5.9 小時前（20261128220030）\n • 決策日誌最後一筆 #58 是 2026-11-06（23 天前）→ 期間的決定沒有落點"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1795879975,
   "text": "anima-image 2 條（發圖不替自己評品質／先掃 unet＋checkpoints＋diffusion_models 再談下載）、lossless-music-library 2 條（多源收工清殘檔／設定走可自動化的路徑不叫他點介面）。"
@@ -50,16 +65,6 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3314▲ 769💬] Patrick Stewart has died\n    https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html\n 3. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 4. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "duckx3 maintenance",
-  "ts": 1795809638,
-  "text": "清 0 筆，收件匣 36 筆；備份 pb_data-20261128-040031.tar.gz 116.4MB（data.db ✓、storage 906 檔），無 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1795809328,
-  "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • 手機頁資料 5.9 小時前（上限 5）：2026-11-27T14:02:03Z\n • 本機最後一輪 5.9 小時前（20261127220030）\n • 決策日誌最後一筆 #58 是 2026-11-06（22 天前）→ 期間的決定沒有落點"
- },
- {
   "job": "記憶審計",
   "ts": 1795395696,
   "text": "記憶審計報告（只讀，未改任何檔）\n\n## 1. MEMORY.md & USER.md\n- **重複**：乾淨。MEMORY.md 12 節／USER.md 19 節，兩檔無重複條目，範疇分明（MEMORY.md 偏工具/機房，USER.md 偏人物/原則），互不掩蓋。\n- **矛盾**：乾淨。二者間無互斥敘述。主機描述（rin-box＝Beelink SER5 永不關機、desktop-akpf8q 休眠/離線）是一台機器的兩種狀態，非 Windows vs Linux 衝突。\n- **過期**：\n  - `MEMORY.md:「阿夜 2026-11-20 00:37 說…」` 為 intimacy 記錄，非規則引用，不應進「要改前先讀」流程，標註即可。\n  - `reference/ops/hermes-adaptation.md`、`post-reset-install.md`（「人格已搬到 Hermes」）、`handoff-sunk-20261013.md` 仍大量出現 **Letta**——屬歷史記錄，已有提示語穩住，但建議在標頭加一句「已遷移，同名舊規已失效」避免誤讀。\n- **D:\\AI 路徑**：`post-reset-install.md` 多處、`local-hygiene.md` 列 D:\\AI 與 C:\\Users\\GIll 路徑——全是 Windows 機器的歷史溯源，現在記憶實體在 `~/AI`，請視為過往記錄，不要當作有效路徑。\n- **舊 cron id**：`active-tasks.md` 指向 `f133d532 / cron 0 1 * * *` 已在 2026-10-10 刪除，只有歷史留痕，必要時標註「已移除」。\n\n## 2. reference/ops/ 舊路徑指標\n- `post-reset-install.md` ～ `local-hygiene.md` 反覆出現 `D:\\AI`、`C:\\Users\\GIll`——歷史機器殘留，不是當前索引路徑。\n- `active-tasks.md:26` `HERMES_HOME 搬家 C → D 槽（D:\\hermes）… ⏳ pending`——但當前 .hermes 實際在 `/home/rin/.hermes`（Linux C 槽根），該 pending 項目已過時，建議標註「釐清／歸零」。\n- `rin-now.md`、`active-tasks.md` 內 `runner=local`、`cron f133d532` 屬已結案細節，留痕即可。\n\n## 3. 記憶水位\n- `MEMORY.md` = 3,269 字節、`USER.md` = 3,276 字節，兩檔共 6,545 字節，彼此約 **49.9%／50.1%**，均不到 3.3KB，無溢位。\n- 檔"
@@ -68,10 +73,5 @@
   "job": "kl mall refresh",
   "ts": 1795388438,
   "text": "🏬 商場目錄有變動\nMid Valley：清單 695 間，新增 0、補齊單位號 0\nPavilion：清單 400 間，新增 0、補齊單位號 0\ntotal 490\nvelocity 寫入 490 筆\ntrx 寫入 367 筆\n讀不到 /home/rin/.hermes/cache/scratch/klcc_stores.json [Errno 2] No such file or directory: '/home/rin/.hermes/cache/scratch/klcc_stores.json'\n已標記關閉／移除： [('midvalley', 3), ('pavilion', 2), ('trx', 12), ('velocity', 1)]\n在架： [('klcc', 213), ('midvalley', 555), ('pavilion', 400), ('trx', 367), ('velocity', 490)]"
- },
- {
-  "job": "每週維修",
-  "ts": 1795291228,
-  "text": "🔧 每週維修\n・🧹 清掉 77 MB（cache 107 項、cron 紀錄 0 份）\n・⬆️ Hermes 落後 12 天（2239 個 commit；未升級，等你點頭）\n・📦 系統有 24 個套件可升級"
  }
 ]
