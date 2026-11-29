@@ -1,5 +1,10 @@
 [
  {
+  "job": "cex 2h",
+  "ts": 1795917742,
+  "text": "健康檢查：20261129100030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78424 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261129083030 → 20261129100030）\n\n全部正常"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1795914037,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 59 → 60 件\n   最低在售 ¥59,500 → ¥55,990\n📈 3rd Anniversary Set — CHINA\n   在售 57 → 59 件\n   最低在售 ¥39,399 → ¥39,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,890,000 → ¥2,540,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,490,000 → ¥1,500,000"
@@ -53,11 +58,6 @@
   "job": "nightly reflection",
   "ts": 1795879975,
   "text": "anima-image 2 條（發圖不替自己評品質／先掃 unet＋checkpoints＋diffusion_models 再談下載）、lossless-music-library 2 條（多源收工清殘檔／設定走可自動化的路徑不叫他點介面）。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1795874543,
-  "text": "健康檢查：20261128220030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78416 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261128200030 → 20261128220030）\n\n全部正常"
  },
  {
   "job": "記憶審計",
