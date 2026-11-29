@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1795968659,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1795966394,
+  "text": "改了 4 個 skill，各 1 條：\n\n- **life-record**：搬位置／換系統時，先把舊來源全部未完成項搬過去再切換，回報附總數核對（今天漏了「換床單」）。\n- **rin-box-services**：服務是停的先確認是不是他刻意關的，不要自動起回來還邀功（今天把 duckx33 隧道「救回來」，那是他叫停的）。\n- **purchase-value-check**：短句先分「報現況」還是「詢價」——「有一套」是現況，答要不要動，不答規格比較（他要講兩次「我意思是現在 113 一套」）。\n- **rin-portal-ui**：看板類驗收要 curl 頁面真正吃的 `/api/board`，不是只讀 `board.json`（他說「我看那邊還是舊的」）。\n\ncex-gaming-digest 的「全列不靜默」和備忘錄「一律進 02 AGENDA」今天已經寫進 skill，沒重複。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1795962957,
   "text": "🎮 <b>CeX 遊戲新貨</b>（11-29 14:02 UTC）\n\n<b>NEW 2 件</b>\n・Digimon Story: Time Stranger（Switch 2: R2 ENG）　RM220／回RM110\n・Marvel's Guardians of the Galaxy: Encore Edition（Switch 2: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 1 件</b>\n・Warriors Orochi 4 Ultimate（PS4: R2 ENG）　售RM190／回RM95"
@@ -8,11 +18,6 @@
   "job": "pending review nightly",
   "ts": 1795961481,
   "text": "落 1 條：HA 已接小米溫濕度×2＋Motion 2S，手環走 gadgetbridge-to-ha（實查 71 entities），順手把 RAV 併進主機條、刪掉獨立條。丟 15 筆，全是換句話說或已在 ops/shop-site.md、cron list 查得到的（含 cex-gaming-digest、products 403、CeX 新網域）。有一筆沒動：兩份建議要刪「勾住你脖子」那句，動到關係歷史，我不碰，等你自己說。水位 96%（2,112/2,200）。17 份建議已歸檔，sweep 乾淨。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1795957799,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -58,11 +63,6 @@
   "job": "doc reconcile",
   "ts": 1795895728,
   "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • 手機頁資料 5.9 小時前（上限 5）：2026-11-28T14:02:01Z\n • 本機最後一輪 5.9 小時前（20261128220030）\n • 決策日誌最後一筆 #58 是 2026-11-06（23 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1795879975,
-  "text": "anima-image 2 條（發圖不替自己評品質／先掃 unet＋checkpoints＋diffusion_models 再談下載）、lossless-music-library 2 條（多源收工清殘檔／設定走可自動化的路徑不叫他點介面）。"
  },
  {
   "job": "記憶審計",
