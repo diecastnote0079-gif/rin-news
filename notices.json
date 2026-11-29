@@ -1,5 +1,40 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1795914037,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 59 → 60 件\n   最低在售 ¥59,500 → ¥55,990\n📈 3rd Anniversary Set — CHINA\n   在售 57 → 59 件\n   最低在售 ¥39,399 → ¥39,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,890,000 → ¥2,540,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,490,000 → ¥1,500,000"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1795912342,
+  "text": "健康檢查：20261129083030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78424 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261128220030 → 20261129083030）\n\n全部正常"
+ },
+ {
+  "job": "kl daily brief",
+  "ts": 1795912258,
+  "text": "☀️ 今日 11/29 (Sun)\n\n天氣：25–30°C，最高降雨機率 100%\n　降雨時段：10:00（53%）、11:00（61%）、12:00（74%）、13:00（89%）、14:00（100%）、15:00（100%）\n\nMid Valley 本週活動（4 項）\n・Laneige Holiday Pop-up — East Atrium (EEA), Ground Floor\n　23 Nov - 29 Nov 2026\n・LIVEXPO 2026 — Hall 1 & Hall 2, Mid Valley Exhibition Centre (MVEC), Third Floor, Centre Court\n　28 Nov - 29 Nov 2026\n・Christmas 2026 — Mall Wide (MW), Ground Floor\n　21 Nov 2026 - 3 Jan 2027\n・Fitness Concept Roadshow — Centre Court (CC), Lower Ground Floor\n　23 Nov - 29 Nov 2026\n\n雪隆活動（未來 14 天，命中興趣 2 項）\n・12/05 JoyKids Christmas Charity Bazaar 2026\n　The Club by M\n・12/10 Exotic Fairway Flora & Fauna Exhibition 2026\n　Sultan Abdul Aziz Shah Golf & Coun\n\n電子／玩具優惠\n・Viewnet Computer System SanDisk Cruzer Blade Buy 1 F\n　11-29　Plaza Low Yat Kuala Lump\n・Tefal Warehouse Sale\n　11-27→11-29\n・ALL IT Hypermarket 23rd Anniversary Sale: Exclusive \n　11-27→11-29　Selected Outlets\n・ALL IT Hypermarket Yoobao Power Bank Buy 1 Free 1 Pr\n　11-27→11-29\n・Urban Republic Clearance Fair 2026\n　11-26→11-29　SOGO KL – Up to 90% Off \n・Urban Republic Clearance Sale 2026 Malaysia – 3 Loca\n　11-26→11-29\n\n大型活動（會展／體育館）\n・12-05 JoyKids Christmas Charity Bazaar 2026\n　The Club by M\n・12-10 Exotic Fairway Flora & Fauna"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1795911031,
+  "text": "**⚡ 建議動手**\n・把 Hermes 更新到 v0.23.5（`hermes update`，5 分鐘）：`read_file` 現在可以從檔案尾巴倒著讀，也能列出目錄；閒置的長對話會在背景自動壓縮。我們每天都在用 `read_file`，所以這個更新直接有幫助。我來跑，你只要回一句。\n・在 rin-box 安裝 colibri，試跑一套大型 MoE 模型（一個晚上，含下載權重）：如果跑得動，就等於多一個不燒 token 的本地模型；先量速度，如果慢到不能用就刪掉，不留垃圾。我來裝。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1795910549,
+  "text": "**AI 工具＋新奇專案日報**（11/29）\n\n**⚡ 建議動手**\n・把 Hermes 更新到 v0.23.5（`hermes update`，5 分鐘）：`read_file` 現在可以從檔案尾巴倒著讀，也能列出目錄；閒置的長對話會在背景自動壓縮。我們每天都在用 `read_file`，所以這個更新直接有幫助。我來跑，你只要回一句。\n・在 rin-box 安裝 colibri，試跑一套大型 MoE 模型（一個晚上，含下載權重）：如果跑得動，就等於多一個不燒 token 的本地模型；先量速度，如果慢到不能用就刪掉，不留垃圾。我來裝。\n\n**第一節｜AI 工具**\n**1. Hermes Agent v0.23.5**（11/28 出）\n・是什麼：把 v0.23.4 之後的 338 個 PR 打包成穩定版的補丁版，真正的整理筆記留到 v0.24.0。\n・對我們：release 明確列了 `read_file` 支援負 offset 讀尾巴／可列目錄、`search_files` 會說明「這次內容搜尋就是全部答案」、閒置 gateway 對話在背景壓縮。\n・結論：值得更新（上面第一項）。\n\n**2. colibri**（JustVugg，53.7k★，Apache-2.0）\n・是什麼：C 寫的分層推理引擎，把超大 MoE 的熱專家放在 GPU、溫的放在 RAM、冷的從 NVMe 串流；README 舉例 GLM-5.2（744B MoE、int4）跑起來常駐約 9.9GB RAM，最低只要 8GB RAM＋22GB 磁碟。\n・對我們：3070 Ti 8GB 和 rin-box 都在它的支援範圍內，支援 GGUF、CUDA／Vulkan，等於用現有硬體抵掉一部分 API 費用。\n・結論：值得試——唯一變數是解碼速度。\n\n**3. OpenCode 1.19.6**\n・是什麼：圖片很多的 session 超過 25MiB 時，最舊的圖會被換成佔位圖；請求體太大時改為自動壓縮後重試；桌面版開始提示升級 OpenCode 2.0。\n・對我們：我們走 opencode-go 的 API，不跑 OpenCode 本體，這些是它自己的 session 管理。\n・結論：觀察就好。\n\n**4. Kronos**（shiyu-coder，48k★）\n・是什麼：把 K 線當成一種語言來訓練的金融市場基礎模型，MIT 授權。\n・對我們：可以拿來對照你自己的 Alpaca paper 判斷，但它 4 月之後沒再 push，是研究品不是工具。\n・結論：觀察就好。\n\n**第二節｜🔧 新奇專案**\n**Claude-Code-Game-Studios**（41k★，MIT）\n・是什麼：把 Claude Code 佈置成一間遊戲工作室：49 個 agent 分製作人、美術、QA、關卡，加 7"
+ },
+ {
+  "job": "voucher daily",
+  "ts": 1795909115,
+  "text": "今天沒有變化：未用 8 張 RM616"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1795908631,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2131💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "duckx3 maintenance",
   "ts": 1795896041,
   "text": "✅ 維護完成：清掉 0 筆（都是 7 天內或 new），收件匣剩 36 筆；備份 `pb_data-20261129-040033.tar.gz` 116.4MB，data.db 與 906 個 storage 檔都在裡面，舊的 11-15 備份已刪。沒有 FAILED。"
@@ -20,49 +55,9 @@
   "text": "anima-image 2 條（發圖不替自己評品質／先掃 unet＋checkpoints＋diffusion_models 再談下載）、lossless-music-library 2 條（多源收工清殘檔／設定走可自動化的路徑不叫他點介面）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1795876528,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（11-28 14:01 UTC）\n\n<b>NEW 1 件</b>\n・Bubble Bobble Sugar Dungeons（Switch: R3 CHI）　RM90／回RM45\n\n<b>RESTOCK 其餘 2 件</b>\n・Dynasty Warriors 6 - Empires（PS3: R2 ENG）　售RM70／回RM23\n・Lego Marvel Super Heroes（Switch: R2 ENG）　售RM130／回RM65"
- },
- {
   "job": "cex 2h",
   "ts": 1795874543,
   "text": "健康檢查：20261128220030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78416 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261128200030 → 20261128220030）\n\n全部正常"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1795827639,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 60 → 59 件\n   最低在售 ¥59,700 → ¥59,500\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥39,698 → ¥39,399\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,830,000 → ¥2,890,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,220,000 → ¥1,080,000\n   PSA10 ¥1,530,000 → ¥1,490,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1795825943,
-  "text": "健康檢查：20261128083030（範圍 web，78358 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78358（與上次 78358 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78358 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261127220030 → 20261128083030）\n\n全部正常"
- },
- {
-  "job": "kl daily brief",
-  "ts": 1795825858,
-  "text": "☀️ 今日 11/28 (Sat)\n\n天氣：25–30°C，最高降雨機率 98%\n　降雨時段：07:00（61%）、08:00（53%）、13:00（61%）、14:00（82%）、15:00（92%）、16:00（96%）\n\nMid Valley 本週活動（4 項）\n・Laneige Holiday Pop-up — East Atrium (EEA), Ground Floor\n　23 Nov - 29 Nov 2026\n・LIVEXPO 2026 — Hall 1 & Hall 2, Mid Valley Exhibition Centre (MVEC), Third Floor, Centre Court\n　28 Nov - 29 Nov 2026\n・Christmas 2026 — Mall Wide (MW), Ground Floor\n　21 Nov 2026 - 3 Jan 2027\n・Fitness Concept Roadshow — Centre Court (CC), Lower Ground Floor\n　23 Nov - 29 Nov 2026\n\n雪隆活動（未來 14 天，命中興趣 2 項）\n・12/05 JoyKids Christmas Charity Bazaar 2026\n　The Club by M\n・12/10 Exotic Fairway Flora & Fauna Exhibition 2026\n　Sultan Abdul Aziz Shah Golf & Coun\n\n電子／玩具優惠\n・Toys”R”Us Malaysia T-KUN Meet & Greet Event – Meet T\n　11-14→11-28　1 Utama and KLCC\n・Viewnet Computer System SanDisk Cruzer Blade Buy 1 F\n　11-29　Plaza Low Yat Kuala Lump\n・ALL IT Hypermarket 23rd Anniversary Sale: Exclusive \n　11-27→11-29　Selected Outlets\n・ALL IT Hypermarket Yoobao Power Bank Buy 1 Free 1 Pr\n　11-27→11-29\n・Tefal Warehouse Sale\n　11-27→11-29\n・Urban Republic Clearance Fair 2026\n　11-26→11-29　SOGO KL – Up to 90% Off \n\n大型活動（會展／體育館）\n・11-28 头发越掉越多怎么办？\n　Nomi Headspa & Hair Salon - Bukit \n・12-05 JoyKids Christmas Ch"
- },
- {
-  "job": "ai research push",
-  "ts": 1795824631,
-  "text": "今天沒有要動的"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1795824145,
-  "text": "【AI 工具＋新奇專案】11/28（六）\n⚡ 建議動手：今天沒有要動的。\n【第一節｜AI 工具】\n1) Hermes Agent v0.23.4（11/23 穩定版）\n是什麼：把 v0.23.3 之後 229 個 PR 打包的補丁版，官方明講完整說明要等 v0.24.0 才發。\n對我們：條目裡只看得到 Gemini 4 Hydrogen／Neon／Carbon 上 Nous Portal、OpenRouter、Vertex，加 `hermes gateway migrate --backends` 和 `hermes plugins config`；沒看到 cron／Telegram 相關的，但 229 個 PR 大部分沒寫出來。\n結論：觀察就好，等 v0.24.0 一次升。\n2) OpenCode v2.3.2（11/18）\n是什麼：修好 GPT-6.2 系把 system prompt 每一步都當 uncached input 重複收錢的問題。\n對我們：官方數字是 Copilot 的 gpt-6.2-sol 每步 uncached 從約 14,000 token 降到 3；我們走 deepseek 直連，吃不到這條。\n結論：觀察就好，哪天真的走 GPT-6.2 才輪到它。\n3) Inkling 2 Mini（Thinking Machines，11/20 開源）\n是什麼：26.4B 總參數／3.4B 啟用的 looped MoE（算上層迴圈 5.4B），Apache 2.0、吃圖、1M context、SWE-bench 79.2%。\n對我們：4-bit 量化仍 16.6GB，3070 Ti 只有 8GB，本地跑不動；官方建議 32GB VRAM 起。\n結論：不用管，除非走它的 Tinker 付費 API。\n【第二節｜🔧 新奇專案】\n1) Tabernetes（github.com/jkroepke/tabernetes）\n是什麼：每個瀏覽器分頁就是一個 Kubernetes 節點，分頁裡跑的是編成 WebAssembly 的 Linux 核心。\n為什麼有趣：關掉分頁節點就消失、pod 自動搬去別人的手機分頁；開個網頁就把手機借出去當 node，還能真的 kubectl run nginx。\n2) Prospero（github.com/skeeto/prospero）\n是什麼：C++ 寫的單一執行檔 AI coding harness，ImGui 介面，可無頭跑、可 ssh 掛在別台機器、關窗後繼續跑。\n為什麼有趣：目標是「連 Windows XP 都跑得動 coding agent」——現在每個 harness 都在比肥，它反著做，221 星。\n3) bouncemarket（bouncemarket.minhanhday.com）\n是什麼：一群人對"
- },
- {
-  "job": "voucher daily",
-  "ts": 1795822570,
-  "text": "<｜DSML｜ calls>\n<｜DSML｜ invoke name=\"execute_code\">\n<｜DSML｜ parameter name=\"code\" string=\"true\">import sqlite3, os\np=os.path.expanduser(\"~/AI/cex-db/cex.sqlite\")\nc=sqlite3.connect(p)\ncur=c.cursor()\ncur.execute(\"select name from sqlite_master where type='table' and name like '%vouch%'\")\nprint(cur.fetchall())\n</｜DSML｜ parameter>\n</｜DSML｜ invoke>\n</｜DSML｜ calls>"
- },
- {
-  "job": "社群熱度",
-  "ts": 1795822234,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3314▲ 769💬] Patrick Stewart has died\n    https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html\n 3. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 4. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
