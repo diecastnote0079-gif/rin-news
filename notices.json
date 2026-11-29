@@ -1,13 +1,13 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1795948557,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（11-29 10:02 UTC）\n\n<b>NEW 1 件</b>\n・Harvest Moon: Home Sweet Home（PS5: R2 ENG）　RM120／回RM60\n\n<b>RESTOCK 其餘 4 件</b>\n・F1 2016（PS4: R3 ENG）　售RM100／回RM50\n・Killzone HD（PS3: R3 ENG）　售RM160／回RM53\n・King Of Fighters XIV（PS4: R3 CHI）　售RM110／回RM55\n・Paw Patrol: The Movie - Adventure City Calls（PS4: R2 ENG）　售RM160／回RM80"
+  "job": "gadgetbridge to ha",
+  "ts": 1795957799,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1795946939,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "今日新聞",
+  "ts": 1795953713,
+  "text": "📰 今天值得看的\n・GTA6 開賣一週，有實況主把 PS5 玩到冒煙，玩家開始怕自己的主機\n・星街彗星要跟《名偵探光之美少女》出聯動片，12/6 公開\n・Steam 主動警告開發者：遊戲有台灣國旗，可能上不了中國\n・Razer 音效軟體也被爆狂寫 SSD，而且關不掉，硬碟要多留意\n・Claude 被用戶罵太保守，安全防護反過來卡住工作\n・今早 10:10 全馬手機同時響，那是 MySiren 首次全國測試，不是出事\n・中國麥當勞聯乘 EVA，薯條桶可變形公仔，收藏黨在搶\n\n🔥 今天在討論\n馬來西亞的 X 熱搜整頁幾乎都是泰國 BL 圈在打應援，GMMTV 年度運動會和幾對當紅螢幕情侶的企劃輪流霸榜。\n\n寫好了：`/home/rin/AI/news/digest.json`（7 條，對齊上面順序，link 都是原文真連結）。"
  },
  {
   "job": "SNKRDUNK 卡價",
