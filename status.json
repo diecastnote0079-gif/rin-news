@@ -1,19 +1,19 @@
 {
- "updated": 1795944630,
+ "updated": 1795951856,
  "quota": {
-  "rolling": 100,
-  "weekly": 62,
+  "rolling": 99,
+  "weekly": 61,
   "monthly": 71,
-  "reset_rolling": "3h 6m",
-  "reset_weekly": "14h 29m",
-  "reset_monthly": "18d 7h"
+  "reset_rolling": "1h 5m",
+  "reset_weekly": "12h 29m",
+  "reset_monthly": "18d 5h"
  },
  "host": {
-  "load": 0.28,
+  "load": 0.01,
   "mem_pct": 19,
   "disk_pct": 23,
-  "disk_free_gb": 326,
-  "uptime_h": 303
+  "disk_free_gb": 327,
+  "uptime_h": 305
  },
  "memory": {
   "memory": {
@@ -28,17 +28,12 @@
   }
  },
  "cron": {
-  "enabled": 42,
-  "failed": 1,
+  "enabled": 43,
+  "failed": 2,
   "failed_names": [
+   "cex-2h",
    "product-pages-rebuild"
   ]
  },
- "reminders": [
-  {
-   "name": "換床單提醒",
-   "date": "12/29",
-   "days": 30
-  }
- ]
+ "reminders": []
 }
