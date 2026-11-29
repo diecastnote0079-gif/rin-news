@@ -1,5 +1,15 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1795962957,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（11-29 14:02 UTC）\n\n<b>NEW 2 件</b>\n・Digimon Story: Time Stranger（Switch 2: R2 ENG）　RM220／回RM110\n・Marvel's Guardians of the Galaxy: Encore Edition（Switch 2: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 1 件</b>\n・Warriors Orochi 4 Ultimate（PS4: R2 ENG）　售RM190／回RM95"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1795961481,
+  "text": "落 1 條：HA 已接小米溫濕度×2＋Motion 2S，手環走 gadgetbridge-to-ha（實查 71 entities），順手把 RAV 併進主機條、刪掉獨立條。丟 15 筆，全是換句話說或已在 ops/shop-site.md、cron list 查得到的（含 cex-gaming-digest、products 403、CeX 新網域）。有一筆沒動：兩份建議要刪「勾住你脖子」那句，動到關係歷史，我不碰，等你自己說。水位 96%（2,112/2,200）。17 份建議已歸檔，sweep 乾淨。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1795957799,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -20,11 +30,6 @@
   "text": "健康檢查：20261129083030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78424 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261128220030 → 20261129083030）\n\n全部正常"
  },
  {
-  "job": "kl daily brief",
-  "ts": 1795912258,
-  "text": "☀️ 今日 11/29 (Sun)\n\n天氣：25–30°C，最高降雨機率 100%\n　降雨時段：10:00（53%）、11:00（61%）、12:00（74%）、13:00（89%）、14:00（100%）、15:00（100%）\n\nMid Valley 本週活動（4 項）\n・Laneige Holiday Pop-up — East Atrium (EEA), Ground Floor\n　23 Nov - 29 Nov 2026\n・LIVEXPO 2026 — Hall 1 & Hall 2, Mid Valley Exhibition Centre (MVEC), Third Floor, Centre Court\n　28 Nov - 29 Nov 2026\n・Christmas 2026 — Mall Wide (MW), Ground Floor\n　21 Nov 2026 - 3 Jan 2027\n・Fitness Concept Roadshow — Centre Court (CC), Lower Ground Floor\n　23 Nov - 29 Nov 2026\n\n雪隆活動（未來 14 天，命中興趣 2 項）\n・12/05 JoyKids Christmas Charity Bazaar 2026\n　The Club by M\n・12/10 Exotic Fairway Flora & Fauna Exhibition 2026\n　Sultan Abdul Aziz Shah Golf & Coun\n\n電子／玩具優惠\n・Viewnet Computer System SanDisk Cruzer Blade Buy 1 F\n　11-29　Plaza Low Yat Kuala Lump\n・Tefal Warehouse Sale\n　11-27→11-29\n・ALL IT Hypermarket 23rd Anniversary Sale: Exclusive \n　11-27→11-29　Selected Outlets\n・ALL IT Hypermarket Yoobao Power Bank Buy 1 Free 1 Pr\n　11-27→11-29\n・Urban Republic Clearance Fair 2026\n　11-26→11-29　SOGO KL – Up to 90% Off \n・Urban Republic Clearance Sale 2026 Malaysia – 3 Loca\n　11-26→11-29\n\n大型活動（會展／體育館）\n・12-05 JoyKids Christmas Charity Bazaar 2026\n　The Club by M\n・12-10 Exotic Fairway Flora & Fauna"
- },
- {
   "job": "ai research push",
   "ts": 1795911031,
   "text": "**⚡ 建議動手**\n・把 Hermes 更新到 v0.23.5（`hermes update`，5 分鐘）：`read_file` 現在可以從檔案尾巴倒著讀，也能列出目錄；閒置的長對話會在背景自動壓縮。我們每天都在用 `read_file`，所以這個更新直接有幫助。我來跑，你只要回一句。\n・在 rin-box 安裝 colibri，試跑一套大型 MoE 模型（一個晚上，含下載權重）：如果跑得動，就等於多一個不燒 token 的本地模型；先量速度，如果慢到不能用就刪掉，不留垃圾。我來裝。"
@@ -33,11 +38,6 @@
   "job": "AI 工具日報",
   "ts": 1795910549,
   "text": "**AI 工具＋新奇專案日報**（11/29）\n\n**⚡ 建議動手**\n・把 Hermes 更新到 v0.23.5（`hermes update`，5 分鐘）：`read_file` 現在可以從檔案尾巴倒著讀，也能列出目錄；閒置的長對話會在背景自動壓縮。我們每天都在用 `read_file`，所以這個更新直接有幫助。我來跑，你只要回一句。\n・在 rin-box 安裝 colibri，試跑一套大型 MoE 模型（一個晚上，含下載權重）：如果跑得動，就等於多一個不燒 token 的本地模型；先量速度，如果慢到不能用就刪掉，不留垃圾。我來裝。\n\n**第一節｜AI 工具**\n**1. Hermes Agent v0.23.5**（11/28 出）\n・是什麼：把 v0.23.4 之後的 338 個 PR 打包成穩定版的補丁版，真正的整理筆記留到 v0.24.0。\n・對我們：release 明確列了 `read_file` 支援負 offset 讀尾巴／可列目錄、`search_files` 會說明「這次內容搜尋就是全部答案」、閒置 gateway 對話在背景壓縮。\n・結論：值得更新（上面第一項）。\n\n**2. colibri**（JustVugg，53.7k★，Apache-2.0）\n・是什麼：C 寫的分層推理引擎，把超大 MoE 的熱專家放在 GPU、溫的放在 RAM、冷的從 NVMe 串流；README 舉例 GLM-5.2（744B MoE、int4）跑起來常駐約 9.9GB RAM，最低只要 8GB RAM＋22GB 磁碟。\n・對我們：3070 Ti 8GB 和 rin-box 都在它的支援範圍內，支援 GGUF、CUDA／Vulkan，等於用現有硬體抵掉一部分 API 費用。\n・結論：值得試——唯一變數是解碼速度。\n\n**3. OpenCode 1.19.6**\n・是什麼：圖片很多的 session 超過 25MiB 時，最舊的圖會被換成佔位圖；請求體太大時改為自動壓縮後重試；桌面版開始提示升級 OpenCode 2.0。\n・對我們：我們走 opencode-go 的 API，不跑 OpenCode 本體，這些是它自己的 session 管理。\n・結論：觀察就好。\n\n**4. Kronos**（shiyu-coder，48k★）\n・是什麼：把 K 線當成一種語言來訓練的金融市場基礎模型，MIT 授權。\n・對我們：可以拿來對照你自己的 Alpaca paper 判斷，但它 4 月之後沒再 push，是研究品不是工具。\n・結論：觀察就好。\n\n**第二節｜🔧 新奇專案**\n**Claude-Code-Game-Studios**（41k★，MIT）\n・是什麼：把 Claude Code 佈置成一間遊戲工作室：49 個 agent 分製作人、美術、QA、關卡，加 7"
- },
- {
-  "job": "voucher daily",
-  "ts": 1795909115,
-  "text": "今天沒有變化：未用 8 張 RM616"
  },
  {
   "job": "社群熱度",
@@ -68,10 +68,5 @@
   "job": "記憶審計",
   "ts": 1795395696,
   "text": "記憶審計報告（只讀，未改任何檔）\n\n## 1. MEMORY.md & USER.md\n- **重複**：乾淨。MEMORY.md 12 節／USER.md 19 節，兩檔無重複條目，範疇分明（MEMORY.md 偏工具/機房，USER.md 偏人物/原則），互不掩蓋。\n- **矛盾**：乾淨。二者間無互斥敘述。主機描述（rin-box＝Beelink SER5 永不關機、desktop-akpf8q 休眠/離線）是一台機器的兩種狀態，非 Windows vs Linux 衝突。\n- **過期**：\n  - `MEMORY.md:「阿夜 2026-11-20 00:37 說…」` 為 intimacy 記錄，非規則引用，不應進「要改前先讀」流程，標註即可。\n  - `reference/ops/hermes-adaptation.md`、`post-reset-install.md`（「人格已搬到 Hermes」）、`handoff-sunk-20261013.md` 仍大量出現 **Letta**——屬歷史記錄，已有提示語穩住，但建議在標頭加一句「已遷移，同名舊規已失效」避免誤讀。\n- **D:\\AI 路徑**：`post-reset-install.md` 多處、`local-hygiene.md` 列 D:\\AI 與 C:\\Users\\GIll 路徑——全是 Windows 機器的歷史溯源，現在記憶實體在 `~/AI`，請視為過往記錄，不要當作有效路徑。\n- **舊 cron id**：`active-tasks.md` 指向 `f133d532 / cron 0 1 * * *` 已在 2026-10-10 刪除，只有歷史留痕，必要時標註「已移除」。\n\n## 2. reference/ops/ 舊路徑指標\n- `post-reset-install.md` ～ `local-hygiene.md` 反覆出現 `D:\\AI`、`C:\\Users\\GIll`——歷史機器殘留，不是當前索引路徑。\n- `active-tasks.md:26` `HERMES_HOME 搬家 C → D 槽（D:\\hermes）… ⏳ pending`——但當前 .hermes 實際在 `/home/rin/.hermes`（Linux C 槽根），該 pending 項目已過時，建議標註「釐清／歸零」。\n- `rin-now.md`、`active-tasks.md` 內 `runner=local`、`cron f133d532` 屬已結案細節，留痕即可。\n\n## 3. 記憶水位\n- `MEMORY.md` = 3,269 字節、`USER.md` = 3,276 字節，兩檔共 6,545 字節，彼此約 **49.9%／50.1%**，均不到 3.3KB，無溢位。\n- 檔"
- },
- {
-  "job": "kl mall refresh",
-  "ts": 1795388438,
-  "text": "🏬 商場目錄有變動\nMid Valley：清單 695 間，新增 0、補齊單位號 0\nPavilion：清單 400 間，新增 0、補齊單位號 0\ntotal 490\nvelocity 寫入 490 筆\ntrx 寫入 367 筆\n讀不到 /home/rin/.hermes/cache/scratch/klcc_stores.json [Errno 2] No such file or directory: '/home/rin/.hermes/cache/scratch/klcc_stores.json'\n已標記關閉／移除： [('midvalley', 3), ('pavilion', 2), ('trx', 12), ('velocity', 1)]\n在架： [('klcc', 213), ('midvalley', 555), ('pavilion', 400), ('trx', 367), ('velocity', 490)]"
  }
 ]

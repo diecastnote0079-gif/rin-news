@@ -1,24 +1,24 @@
 {
- "updated": 1795959056,
+ "updated": 1795966256,
  "quota": {
-  "rolling": 100,
-  "weekly": 61,
-  "monthly": 71,
-  "reset_rolling": "4h 59m",
-  "reset_weekly": "10h 29m",
-  "reset_monthly": "18d 3h"
+  "rolling": 99,
+  "weekly": 60,
+  "monthly": 70,
+  "reset_rolling": "3h 11m",
+  "reset_weekly": "8h 29m",
+  "reset_monthly": "18d 1h"
  },
  "host": {
-  "load": 0.4,
-  "mem_pct": 18,
+  "load": 0.44,
+  "mem_pct": 19,
   "disk_pct": 23,
-  "disk_free_gb": 327,
-  "uptime_h": 307
+  "disk_free_gb": 326,
+  "uptime_h": 309
  },
  "memory": {
   "memory": {
-   "pct": 95,
-   "chars": 2094,
+   "pct": 96,
+   "chars": 2112,
    "limit": 2200
   },
   "user": {
@@ -28,11 +28,10 @@
   }
  },
  "cron": {
-  "enabled": 43,
-  "failed": 2,
+  "enabled": 38,
+  "failed": 1,
   "failed_names": [
-   "cex-2h",
-   "product-pages-rebuild"
+   "cex-2h"
   ]
  },
  "reminders": []
