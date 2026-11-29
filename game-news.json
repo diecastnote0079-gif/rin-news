@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T00:27:51+08:00",
+ "updated": "2026-11-30T02:30:27+08:00",
  "count": 180,
  "items": [
+  {
+   "cat": "game",
+   "title": "Fatal Fury DLC 角色 Reina 12/17 推出 第4賽季公開",
+   "note": "《鐵拳》的 Reina 客串進《Fatal Fury: City of the Wolves》，12/17 上線，同時預告第 4 賽季名單。",
+   "source": "Gematsu",
+   "ts": 1795967317,
+   "added": "2026-11-30T02:30:27+08:00"
+  },
   {
    "cat": "tech",
    "title": "iPhone Duo 內屏爆裂 蘋果改為優先維修換零件",
@@ -1433,14 +1441,6 @@
    "source": "4Gamers",
    "ts": 1795401916,
    "added": "2026-11-23T11:42:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《GTA 6》Xbox Series X 卡 bug 解鎖 30 幀上限　實測可上 60FPS",
-   "note": "玩家靠 Quick Resume 觸發的漏洞繞開 30 幀鎖，能跑到 60FPS；屬非官方做法，穩定性未經證實。",
-   "source": "Unwire HK",
-   "ts": 1795330735,
-   "added": "2026-11-23T00:30:44+08:00"
   }
  ]
 }
