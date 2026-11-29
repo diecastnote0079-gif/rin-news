@@ -1,8 +1,13 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1795926928,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（11-29 04:01 UTC）\n\n<b>NEW 1 件</b>\n・Super Retro Platformer Collection（Switch: R3 ENG）　RM80／回RM40\n\n<b>RESTOCK 其餘 1 件</b>\n・Dr Kawashima's Brain Training (Game Only)（Switch: R2 ENG）　售RM190／回RM95"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1795917742,
-  "text": "健康檢查：20261129100030（範圍 web，78424 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78424（與上次 78424 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78424 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261129083030 → 20261129100030）\n\n全部正常"
+  "ts": 1795924964,
+  "text": "健康檢查：20261129120031（範圍 web，78431 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78431（與上次 78424 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78431 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261129100030 → 20261129120031）\n\n全部正常\n發布驗證：第 1 次重試後線上已追上（run=20261129120031）"
  },
  {
   "job": "SNKRDUNK 卡價",

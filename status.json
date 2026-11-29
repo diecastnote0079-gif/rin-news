@@ -1,19 +1,19 @@
 {
- "updated": 1795923029,
+ "updated": 1795930230,
  "quota": {
   "rolling": 100,
   "weekly": 62,
   "monthly": 71,
-  "reset_rolling": "3h 0m",
-  "reset_weekly": "20h 29m",
-  "reset_monthly": "18d 13h"
+  "reset_rolling": "1h 0m",
+  "reset_weekly": "18h 29m",
+  "reset_monthly": "18d 11h"
  },
  "host": {
-  "load": 0.49,
+  "load": 0.01,
   "mem_pct": 19,
   "disk_pct": 23,
   "disk_free_gb": 326,
-  "uptime_h": 297
+  "uptime_h": 299
  },
  "memory": {
   "memory": {
@@ -28,18 +28,13 @@
   }
  },
  "cron": {
-  "enabled": 43,
+  "enabled": 42,
   "failed": 1,
   "failed_names": [
    "product-pages-rebuild"
   ]
  },
  "reminders": [
-  {
-   "name": "MRT 月卡續期",
-   "date": "11/29",
-   "days": 0
-  },
   {
    "name": "換床單提醒",
    "date": "12/29",
