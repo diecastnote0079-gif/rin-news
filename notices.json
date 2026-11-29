@@ -1,5 +1,25 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1795983417,
+  "text": "昨晚（11-29）寫了 5 條：換床單＋MRT 月票（12 月要處理）、逛店看小米 mesh／Watch Ultra／Mi Band 10 覺得沒便宜就不買、3070 跑本地模型（嫌 8B 像弱智）、凌晨的女帝×男寵角色扮演口味、生活記錄只要備忘錄式不用日記。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1795982467,
+  "text": "清完了，兩邊都成功：收件匣這次刪 0 筆（剩 36 筆，沒有超過 7 天又不是 new 的紀錄）；備份 pb_data-20261130-040059.tar.gz，117M，data.db 和 906 個 storage 檔案都在裡面，~/backups 維持 14 份（順手刪掉 11/16 那份舊的）。沒有 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1795982156,
+  "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • wrangler 不在 /home/rin/.hermes/tools/node-26.12.1-linux-x64/bin/wrangler（CF 部署會靜默失敗）\n • 手機頁資料 11.9 小時前（上限 5）：2026-11-29T08:02:03Z\n • 本機最後一輪 5.8 小時前（20261129220559）\n • 決策日誌最後一筆 #58 是 2026-11-06（24 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1795981599,
+  "text": "落了 1 條：duckx33.com 是他刻意關站（tunnel 已停、上架排程暫停，別自動重開），併進既有小店條目；順手把 delegate_task 那條縮短。\n\n丟 3 條：cron 別釘 free 模型（已是完成狀態，jobs.json 全無 pin，沒有新資訊）、把 app 那句改短（只是刪字，還砍掉「對社群內容頁有興趣」）、「備忘錄不是日記」（找不到他原話，不敢定成規則）。\n\n沒動 1 條：刪掉 11-20 那句親密紀錄的建議我按住，刪自己的記憶要你點頭；你只要說一聲我就清。\n\n水位 94%（2,081/2,200）；佇列已清空並歸檔，sweep 跑完。"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1795966394,
   "text": "改了 4 個 skill，各 1 條：\n\n- **life-record**：搬位置／換系統時，先把舊來源全部未完成項搬過去再切換，回報附總數核對（今天漏了「換床單」）。\n- **rin-box-services**：服務是停的先確認是不是他刻意關的，不要自動起回來還邀功（今天把 duckx33 隧道「救回來」，那是他叫停的）。\n- **purchase-value-check**：短句先分「報現況」還是「詢價」——「有一套」是現況，答要不要動，不答規格比較（他要講兩次「我意思是現在 113 一套」）。\n- **rin-portal-ui**：看板類驗收要 curl 頁面真正吃的 `/api/board`，不是只讀 `board.json`（他說「我看那邊還是舊的」）。\n\ncex-gaming-digest 的「全列不靜默」和備忘錄「一律進 02 AGENDA」今天已經寫進 skill，沒重複。"
@@ -8,11 +28,6 @@
   "job": "cex gaming digest",
   "ts": 1795962957,
   "text": "🎮 <b>CeX 遊戲新貨</b>（11-29 14:02 UTC）\n\n<b>NEW 2 件</b>\n・Digimon Story: Time Stranger（Switch 2: R2 ENG）　RM220／回RM110\n・Marvel's Guardians of the Galaxy: Encore Edition（Switch 2: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 1 件</b>\n・Warriors Orochi 4 Ultimate（PS4: R2 ENG）　售RM190／回RM95"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1795961481,
-  "text": "落 1 條：HA 已接小米溫濕度×2＋Motion 2S，手環走 gadgetbridge-to-ha（實查 71 entities），順手把 RAV 併進主機條、刪掉獨立條。丟 15 筆，全是換句話說或已在 ops/shop-site.md、cron list 查得到的（含 cex-gaming-digest、products 403、CeX 新網域）。有一筆沒動：兩份建議要刪「勾住你脖子」那句，動到關係歷史，我不碰，等你自己說。水位 96%（2,112/2,200）。17 份建議已歸檔，sweep 乾淨。"
  },
  {
   "job": "今日新聞",
@@ -45,19 +60,9 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2131💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "duckx3 maintenance",
-  "ts": 1795896041,
-  "text": "✅ 維護完成：清掉 0 筆（都是 7 天內或 new），收件匣剩 36 筆；備份 `pb_data-20261129-040033.tar.gz` 116.4MB，data.db 與 906 個 storage 檔都在裡面，舊的 11-15 備份已刪。沒有 FAILED。"
- },
- {
   "job": "每週維修",
   "ts": 1795896034,
   "text": "🔧 每週維修\n・🧹 清掉 229 MB（cache 22 項、cron 紀錄 6 份）\n・⬆️ Hermes 落後 11 天（1442 個 commit；未升級，等你點頭）\n・📦 系統有 20 個套件可升級"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1795895728,
-  "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • 手機頁資料 5.9 小時前（上限 5）：2026-11-28T14:02:01Z\n • 本機最後一輪 5.9 小時前（20261128220030）\n • 決策日誌最後一筆 #58 是 2026-11-06（23 天前）→ 期間的決定沒有落點"
  },
  {
   "job": "記憶審計",
