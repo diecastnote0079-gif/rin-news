@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-30T22:57:50+08:00",
- "count": 190,
+ "updated": "2026-12-01T01:00:34+08:00",
+ "count": 187,
  "items": [
+  {
+   "cat": "game",
+   "title": "寶可夢 30 週年動畫 MV「Evergreen」公開",
+   "note": "髭男 dism 獻唱、MADHOUSE 製作，片尾還藏了《風與波》的驚喜",
+   "source": "巴哈 GNN",
+   "ts": 1796053961,
+   "added": "2026-12-01T01:00:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《JK in RPG》Steam 商店頁開張",
+   "note": "日本同人紳士 RPG 開全年齡版頁面，主打「打倒魔王只是順便」，2027 年推出",
+   "source": "4Gamers",
+   "ts": 1796049252,
+   "added": "2026-12-01T01:00:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Jurassic World Evolution 3》DLC「Sanctuary Expansion」發表",
+   "note": "Frontier 公布新資料片，恐龍樂園再多一塊保育區",
+   "source": "Gematsu",
+   "ts": 1796047717,
+   "added": "2026-12-01T01:00:34+08:00"
+  },
   {
    "cat": "game",
    "title": "《GTA6》第二次更新修正大量卡關與閃退 流汗Bug解決",
@@ -1473,54 +1497,6 @@
    "source": "4Gamers",
    "ts": 1795443529,
    "added": "2026-11-24T01:04:55+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "《GTA 6》PS5 Pro、Xbox Series X、PS5 畫質實測",
-   "note": "同一款遊戲三個平台實測對比，含 HDR 設定建議與流暢度差異。",
-   "source": "Unwire HK",
-   "ts": 1795441332,
-   "added": "2026-11-24T00:00:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《GTA 6》預購限定的免費套裝變成付費 DLC",
-   "note": "Vintage Vice City 套裝原為預購贈品，現在單獨賣 HK$38。",
-   "source": "GameApps.hk",
-   "ts": 1795440316,
-   "added": "2026-11-24T00:00:55+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "NVIDIA 621.35 Hotfix 沒修好　用戶回報 SSD 仍被大量寫入",
-   "note": "更新後硬碟寫入量問題照舊，玩家還是得自己盯。",
-   "source": "4Gamers",
-   "ts": 1795430926,
-   "added": "2026-11-24T00:00:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "牌組構築 Roguelite《東京女武神》推 Switch 中文版",
-   "note": "原本的作品要出 Switch 中文版，多了實體／掌機客群。",
-   "source": "巴哈 GNN",
-   "ts": 1795430655,
-   "added": "2026-11-24T00:00:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "SEGA Steam 黑五特賣開跑　到 11 月底",
-   "note": "SEGA 自家作品在黑五打折，月底前結束。",
-   "source": "巴哈 GNN",
-   "ts": 1795430512,
-   "added": "2026-11-24T00:00:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《足球經理 27 主機板》PS5 實體版正式發售",
-   "note": "足球經理的主機版本出實體片了。",
-   "source": "巴哈 GNN",
-   "ts": 1795430054,
-   "added": "2026-11-24T00:00:55+08:00"
   }
  ]
 }
