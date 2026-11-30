@@ -1,5 +1,10 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796006157,
+  "text": "🎮 <b>CeX 遊戲</b>（11-30 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
   "job": "記憶審計",
   "ts": 1796000523,
   "text": "記憶審計完成，**只讀未改**（10 項發現）：\n\n1. **矛盾** MEMORY.md:11「看圖用 delegate_task(images=)」↔:21「delegate_task 目前必報錯」→ 建議合併成一條：delegate 壞時看圖的替代方案寫實測過的那條。\n2. **矛盾** MEMORY.md:15「子代理同用 deepseek」↔:21 delegate 報錯；且 ops/active-tasks.md:33 仍寫子代理＝Nous Portal `solar-mini4:free`，實查 config 是 opencode-go/deepseek→ 三處互斥，建議以 config 為準，刪掉另兩處舊描述。\n3. **佔水位** MEMORY.md:17 情話一句（2026-11-20 00:37），非規則，占 34 字硬上限→ 建議移到 DREAMS.md（要你點頭才動，C 級）。\n4. **需註明範圍** USER.md:5「網站文案英主中輔」↔:33「英文客群暫緩（2026-11-14）」→ 不是真矛盾，但建議在 :33 補「不影響站內文案」。\n5. **與 persona 重複** USER.md:21「回覆固定用顏文字…會鬧會頂嘴」persona 已有同條→ 建議只留後半「給他『去學 X』別做成作業」。\n6. **過期整段** ops/active-tasks.md:42–56「HERMES_HOME → D:\\hermes 搬家清單」＋:40 `D:\\AI\\ComfyUI` ＋:49 `C:\\Users\\GIll\\...`＋:50 Windows gateway .bat → 主機已換 Linux rin-box，建議整段刪或改現況。\n7. **過期日期** ops/active-tasks.md:27「profiles/rin（Letta 時代）2026-11-01 之後問他要不要清」→ 逾期未結，建議問一次或標 archived。\n8. **排程錯** ops/cron-ops.md:30 寫 `cex-3h` `e1c97b261035` 跑 10/13/16/19/22 → 實際已改 `cex-2h`、跑 10,12,14,16,18,20,22。\n9. **排程錯** ops/cron-ops.md:35 寫 `tax-backup` 已暫停 → jobs.json 顯示啟用中（每天 04:00），建議校正（或真的暫停，先問你）。\n10. **索引舊** ops/MEMORY.md 索引仍列 `machine-migration.md`／`handoff.md`（Letta 時代格式），ops/ 底下也無 INDEX.md 指路。\n11. 待確認：DREAMS.md 2026-11-06 記錄「MEMORY.md 1"
@@ -8,11 +13,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796000463,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 60 → 61 件\n   最低在售 ¥55,990 → ¥55,900\n📈 3rd Anniversary Set — CHINA\n   在售 59 → 64 件\n   最低在售 ¥39,300 → ¥39,199\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,540,000 → ¥2,770,000"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1795998957,
-  "text": "🎮 <b>CeX 遊戲</b>（11-30 00:32 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "ai research push",
