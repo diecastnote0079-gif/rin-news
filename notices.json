@@ -1,5 +1,15 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796069819,
+  "text": "寫了 6 條：凌晨想用 esp32 自製 Digimon digivice、影片生成變出「大媽」讓他喊哭、熬到早上十點才睡、加 RAM 只是好奇不買、晚上找掛機遊戲最後「不折騰了」、喜歡性感又冷淡帥氣的中短髮中性臉 (｀・ω・´)"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796068871,
+  "text": "DuckX3 維護完成 ╰(*°▽°*)╯ 清理 0 筆（收件匣現有 36 筆，沒有需要刪的），備份 pb_data-20261201-040101.tar.gz，117M，data.db ✓、storage 906 個檔案都在，14 份備份輪替正常，沒有 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1796068556,
   "text": "【文件 vs 現況 對帳】\n • cex 排程不符：缺 ['0 10,13,16,19,22 * * *']；實際 ['0 10,12,14,16,18,20,22 * * *', '30 8 * * *']\n • wrangler 不在 /home/rin/.hermes/tools/node-26.12.1-linux-x64/bin/wrangler（CF 部署會靜默失敗）\n • 手機頁資料 35.9 小時前（上限 5）：2026-11-29T08:02:03Z\n • 本機最後一輪 5.9 小時前（20261130220056）\n • 決策日誌最後一筆 #58 是 2026-11-06（25 天前）→ 期間的決定沒有落點"
@@ -48,16 +58,6 @@
   "job": "社群熱度",
   "ts": 1795995059,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2131💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1795983417,
-  "text": "昨晚（11-29）寫了 5 條：換床單＋MRT 月票（12 月要處理）、逛店看小米 mesh／Watch Ultra／Mi Band 10 覺得沒便宜就不買、3070 跑本地模型（嫌 8B 像弱智）、凌晨的女帝×男寵角色扮演口味、生活記錄只要備忘錄式不用日記。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1795982467,
-  "text": "清完了，兩邊都成功：收件匣這次刪 0 筆（剩 36 筆，沒有超過 7 天又不是 new 的紀錄）；備份 pb_data-20261130-040059.tar.gz，117M，data.db 和 906 個 storage 檔案都在裡面，~/backups 維持 14 份（順手刪掉 11/16 那份舊的）。沒有 FAILED。"
  },
  {
   "job": "每週維修",
