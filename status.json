@@ -1,19 +1,19 @@
 {
- "updated": 1795995056,
+ "updated": 1796002256,
  "quota": {
-  "rolling": 99,
-  "weekly": 59,
+  "rolling": 100,
+  "weekly": 100,
   "monthly": 70,
-  "reset_rolling": "33m",
-  "reset_weekly": "29m",
-  "reset_monthly": "17d 17h"
+  "reset_rolling": "3h 40m",
+  "reset_weekly": "6d 22h",
+  "reset_monthly": "17d 15h"
  },
  "host": {
-  "load": 0.11,
-  "mem_pct": 20,
+  "load": 0.0,
+  "mem_pct": 21,
   "disk_pct": 23,
-  "disk_free_gb": 326,
-  "uptime_h": 317
+  "disk_free_gb": 327,
+  "uptime_h": 319
  },
  "memory": {
   "memory": {
@@ -29,9 +29,10 @@
  },
  "cron": {
   "enabled": 38,
-  "failed": 1,
+  "failed": 2,
   "failed_names": [
-   "cex-2h"
+   "cex-2h",
+   "cex-0830"
   ]
  },
  "reminders": []
