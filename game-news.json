@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T03:04:42+08:00",
- "count": 188,
+ "updated": "2026-12-01T05:08:17+08:00",
+ "count": 190,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Phantom Blade Zero》開發中新遊戲內容",
+   "note": "S-GAME 確認「新的遊玩內容」正在製作，沒有給日期也沒給平台，只說開發中。",
+   "source": "Gematsu",
+   "ts": 1796066471,
+   "added": "2026-12-01T05:08:17+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Nothing Ear (note) 耳機充電盒內建收音咪",
+   "note": "耳機同充電盒都有咪，配 Essential AI app 幫你整理錄音，主打會議紀錄。",
+   "source": "Unwire HK",
+   "ts": 1796061783,
+   "added": "2026-12-01T05:08:17+08:00"
+  },
   {
    "cat": "game",
    "title": "《進擊的巨人3》試玩版 12 月 1 日推出",
