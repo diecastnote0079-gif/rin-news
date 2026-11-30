@@ -1,49 +1,49 @@
 {
-  "date": "2026-11-29",
-  "updated": "2026-11-29T20:00:00+08:00",
+  "date": "2026-11-30",
+  "updated": "2026-11-30T20:00:00+08:00",
   "items": [
     {
-      "text": "GTA6 開賣一週，有實況主 PS5 玩到冒煙",
-      "link": "https://www.kocpc.com.tw/archives/705048",
-      "source": "電腦王阿達",
-      "ts": 1795937509
+      "text": "NVIDIA 第四季遊戲顯卡供貨再砍兩三成，卡價只會更硬",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "ts": 1796000007
     },
     {
-      "text": "星街彗星要跟《名偵探光之美少女》出聯動片，12/6 公開",
-      "link": "https://www.4gamers.com.tw/news/detail/83578/hoshimachi-suisei-collab-with-star-detective-precure-hololive-vtuber",
+      "text": "《異塵餘生》新作交黑曜石，Bethesda 強調沒人被迫開發",
+      "link": "https://www.4gamers.com.tw/news/detail/83605/obsidian-fallout-game-bethesda-zenimax-renaming",
       "source": "4Gamers",
-      "ts": 1795946205
+      "ts": 1796030201
     },
     {
-      "text": "Steam 主動警告開發者：遊戲有台灣國旗可能上不了中國",
-      "link": "https://www.kocpc.com.tw/archives/705046",
-      "source": "電腦王阿達",
-      "ts": 1795940741
+      "text": "《Soulframe》12/11 TGA 放實機影片，序幕測試已全開",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=315822",
+      "source": "巴哈 GNN",
+      "ts": 1796030072
     },
     {
-      "text": "Razer 音效軟體也被爆狂寫 SSD，而且關不掉",
-      "link": "https://www.4gamers.com.tw/news/detail/83575/razer-audio-software-ssd-overwirte",
-      "source": "4Gamers",
-      "ts": 1795935212
+      "text": "薩爾達 TotK 林克寫實模型＋紋章杯，12 月再販",
+      "link": "https://hobby.dengeki.com/news/3210842/",
+      "source": "電撃Hobby",
+      "ts": 1796032800
     },
     {
-      "text": "Claude 被用戶罵太保守，安全防護反過來卡住工作",
-      "link": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
-      "source": "科技新報",
-      "ts": 1795948452
+      "text": "SEED FREEDOM ZERO HG 村雨改 12 月開賣，一番賞排 2027/1",
+      "link": "https://hjweb.jp/article/2899380/",
+      "source": "Hobby Japan",
+      "ts": 1796029200
     },
     {
-      "text": "今早 10:10 全馬手機同時響，MySiren 首次全國測試",
-      "link": "https://www.lowyat.net/2026/410568/mysiren-goes-off-first-nationwide-test/",
+      "text": "政府要 NVIDIA 交代 Megaspeed 關係，後者已遭美封殺",
+      "link": "https://www.lowyat.net/2026/410619/transparency-nvidia-corporate-partners/",
       "source": "Lowyat",
-      "ts": 1795924676
+      "ts": 1796032429
     },
     {
-      "text": "中國麥當勞聯乘 EVA，薯條桶可變形公仔被搶",
-      "link": "https://hypebeast.com/zh/2026/11/mcdonalds-china-neon-genesis-evangelion-toy-collaboration-release-info",
-      "source": "Hypebeast",
-      "ts": 1795946411
+      "text": "ChatGPT 15% 對話在問人生建議，近半談人際關係",
+      "link": "https://technews.tw/2026/11/30/growing-reliance-on-chatgpt-and-claude-for-relationship-advice-raises-concerns-over-emotional-well-being/",
+      "source": "科技新報",
+      "ts": 1796031883
     }
   ],
-  "discussion": "馬來西亞的 X 熱搜整頁幾乎都是泰國 BL 圈在打應援，GMMTV 年度運動會和幾對當紅螢幕情侶的企劃輪流霸榜。"
+  "discussion": "娛樂盤洗版：泰國 BL／GL 的 GMMTV 運動會、Becky 個唱、JossGawin 粉絲都在刷，K-pop 那邊 GOT7、Taeyeon 和 BTS 吉隆坡場接力，另外 Arsenal 球迷在罵陣容。"
 }
