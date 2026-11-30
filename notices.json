@@ -1,8 +1,13 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796034957,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（11-30 10:02 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Rapala Fishing Pro Series（PS4: R2 ENG）　售RM55／回RM27"
+  "ts": 1796042157,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（11-30 12:02 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Kingdom Hearts Collection I–III（Switch 2: R3 ENG）　售RM340／回RM170\n\n<b>RESTOCK 其餘 3 件</b>\n・Disgaea 1 Complete（PS4: R2 ENG）　售RM65／回RM32\n・Nike Plus Kinect Training（Xbox 360: R2 ENG）　售RM40／回RM13\n・Worms Battlegrounds（PS4: R2 ENG）　售RM70／回RM35"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796040220,
+  "text": "📰 今天值得看的\n・NVIDIA 第四季遊戲顯卡供貨再砍兩三成，卡價只會更硬\n・《異塵餘生》新作交黑曜石，Bethesda 強調沒人被迫開發\n・《Soulframe》12/11 TGA 放實機影片，序幕測試已全開\n・薩爾達 TotK 林克寫實模型＋紋章杯，12 月再販\n・SEED FREEDOM ZERO HG 村雨改 12 月開賣，一番賞排 2027/1\n・政府要 NVIDIA 交代 Megaspeed 關係，後者已遭美封殺\n・ChatGPT 15% 對話在問人生建議，近半談人際關係\n\n🔥 今天在討論\n娛樂盤洗版：泰國 BL／GL 的 GMMTV 運動會、Becky 個唱、JossGawin 粉絲都在刷，K-pop 那邊 GOT7、Taeyeon 和 BTS 吉隆坡場接力，另外 Arsenal 球迷在罵陣容。\n\n前端資料已覆寫到 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對應）(๑•̀ㅂ•́)و"
  },
  {
   "job": "記憶審計",
@@ -53,11 +58,6 @@
   "job": "nightly reflection",
   "ts": 1795966394,
   "text": "改了 4 個 skill，各 1 條：\n\n- **life-record**：搬位置／換系統時，先把舊來源全部未完成項搬過去再切換，回報附總數核對（今天漏了「換床單」）。\n- **rin-box-services**：服務是停的先確認是不是他刻意關的，不要自動起回來還邀功（今天把 duckx33 隧道「救回來」，那是他叫停的）。\n- **purchase-value-check**：短句先分「報現況」還是「詢價」——「有一套」是現況，答要不要動，不答規格比較（他要講兩次「我意思是現在 113 一套」）。\n- **rin-portal-ui**：看板類驗收要 curl 頁面真正吃的 `/api/board`，不是只讀 `board.json`（他說「我看那邊還是舊的」）。\n\ncex-gaming-digest 的「全列不靜默」和備忘錄「一律進 02 AGENDA」今天已經寫進 skill，沒重複。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1795953713,
-  "text": "📰 今天值得看的\n・GTA6 開賣一週，有實況主把 PS5 玩到冒煙，玩家開始怕自己的主機\n・星街彗星要跟《名偵探光之美少女》出聯動片，12/6 公開\n・Steam 主動警告開發者：遊戲有台灣國旗，可能上不了中國\n・Razer 音效軟體也被爆狂寫 SSD，而且關不掉，硬碟要多留意\n・Claude 被用戶罵太保守，安全防護反過來卡住工作\n・今早 10:10 全馬手機同時響，那是 MySiren 首次全國測試，不是出事\n・中國麥當勞聯乘 EVA，薯條桶可變形公仔，收藏黨在搶\n\n🔥 今天在討論\n馬來西亞的 X 熱搜整頁幾乎都是泰國 BL 圈在打應援，GMMTV 年度運動會和幾對當紅螢幕情侶的企劃輪流霸榜。\n\n寫好了：`/home/rin/AI/news/digest.json`（7 條，對齊上面順序，link 都是原文真連結）。"
  },
  {
   "job": "每週維修",
