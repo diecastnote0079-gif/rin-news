@@ -1,5 +1,10 @@
 [
  {
+  "job": "社群熱度",
+  "ts": 1796081459,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2132💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "生活記錄",
   "ts": 1796069819,
   "text": "寫了 6 條：凌晨想用 esp32 自製 Digimon digivice、影片生成變出「大媽」讓他喊哭、熬到早上十點才睡、加 RAM 只是好奇不買、晚上找掛機遊戲最後「不折騰了」、喜歡性感又冷淡帥氣的中短髮中性臉 (｀・ω・´)"
@@ -53,11 +58,6 @@
   "job": "AI 工具日報",
   "ts": 1795996945,
   "text": "**AI 工具 ＋ 新奇專案日報｜11/30**\n\n**【⚡ 建議動手】**\n・在 3070 Ti 上跑 Inkling 2 Mini 的 IQ2_S 量化（檔案 8.98GB，扣掉 0.93GB embedding 後剩 8.05GB 給 GPU）— 下載＋設 llama.cpp 約 40 分鐘。它是 26.4B 的 MoE、每 token 只算 3B，壓到 2.75 bits 還保住 94.3% 原分數；這是你那張 8GB 卡目前能碰到最大顆的東西，跟你嫌「像弱智」的 8B 不同量級 (｀・ω・´)\n\n**【第一節｜AI 工具】**\n**Hermes Agent v0.23.5 canary（11/29）**\n・修的是：loop 被停掉或換掉時排隊中的 tick 會掉、token 有效期要從取得那刻起算、折疊的插件名會讀到舊快取的權限檢查。\n・你整天排 cron，tick 掉一次就是某個任務靜靜沒跑，這種錯不報警只會少東西。\n・觀察就好，等穩定版；canary 別碰你的排程。\n\n**Claude Code 2.1.332**\n・MCP server 現在能帶自己的 skill 進 `/` 選單（beta，顯示成 server:skill），另外修了一批凍結。\n・你主力是 Hermes，這條沒直接好處；但「hook 一直輸出、MCP 灌爆 stdout 就卡死」的修法跟我們偶爾撞到的卡死同病因。\n・觀察就好。\n\n**autoclip（約 1.3 萬星）**\n・開源版 OpusClip：餵一條長片（播客、訪談、課程）自動切短影音，附字幕、封面、發佈文案，本地跑不用訂閱。\n・你的 reel 是官方預告直接剪，不是長片裡找亮點，重疊低。\n・不用管。\n\n**【第二節｜🔧 新奇專案】**\n**Leonida — GTA6 Xbox 版的靜態重編譯**\n・把主機版「翻譯」成原生 PC 程式而不是模擬：x86-64 直接跑、RDNA2 shader 轉 SPIR-V 走 Vulkan，遊戲檔要你自己有；破萬 commit、文件很硬，但現在還開不了機。\n・有趣：這是把主機遊戲拆回 PC 原生，跑順會遠快於模擬器，等於一群人隔空逆向一款沒人跑過的遊戲。\n\n**RuView（十萬星級）**\n・用普通 WiFi 的 CSI 訊號做空間感測：有人沒人、呼吸心跳、位置，一顆鏡頭都不用。\n・有趣：牆後也看得到，而且是把「家裡已經有的 WiFi」變成感測器 — 你 HA 那兩顆溫濕度只知道某個點的溫度，這個是整間房的動靜。\n\n**minimind（約 7 萬星）**\n・兩小時從零訓出一個 64M 參數的小語言模型，含完整流程與資料。\n・有趣：不是拿來用的，是拿來看模型怎麼長出來 — 花兩小時盯著 loss 往下掉，比讀十篇教學有感覺。"
- },
- {
-  "job": "社群熱度",
-  "ts": 1795995059,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2131💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
