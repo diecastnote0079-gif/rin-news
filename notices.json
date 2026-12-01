@@ -1,13 +1,18 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1796121357,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-01 10:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Hogwarts Legacy (No DLC)（Xbox One: R2 ENG）　售RM140／回RM70\n・Tales Of Hearts R（PS Vita: R3 ENG）　售RM120／回RM60"
+  "job": "cex 2h",
+  "ts": 1796133759,
+  "text": "健康檢查：20261201220057（範圍 web，78625 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78625（與上次 78611 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78625 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261201200057 → 20261201220057）\n\n全部正常"
  },
  {
-  "job": "cex 2h",
-  "ts": 1796119355,
-  "text": "健康檢查：20261201180057（範圍 web，78603 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78603（與上次 78590 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78603 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261201160057 → 20261201180057）\n\n全部正常"
+  "job": "cex gaming digest",
+  "ts": 1796128557,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-01 12:02 UTC）\n\n<b>NEW 1 件</b>\n・Absolute Drift: Zen Edition (w/ Poster, Art Card & Stickers)（Switch: R2 ENG）　RM140／回RM70\n\n<b>RESTOCK 其餘 1 件</b>\n・Eternights（Switch: R2 ENG）　售RM160／回RM80"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796126664,
+  "text": "📰 今天值得看的\n・Nexon 抓到前員工故意拖慢《蔚藍檔案》，準備追究出走團隊。\n・《上古卷軸6》確認舞台在落錘省，Todd Howard 說開發順利。\n・小島秀夫說《OD》會嚇到玩家失禁，還考慮特別版送尿布。\n・中國團隊讓 AI 自己玩《GTA 6》，開車逃警戰鬥全自動，直播 21 小時。\n・Claude 幫研究員找到破後量子密碼的方法，一口氣發四篇論文。\n・Google 要把搜尋改成會主動辦事的「個人知識 Agent」。\n・有人媽媽手繪了一張梵谷皮卡丘，網友說比鑑定卡更無價。\n\n🔥 今天在討論\n馬來西亞 X 今天幾乎被粉絲佔滿：BTS 吉隆坡場加上一整排泰國 BL／GL 劇的新企劃，穿插 EXO、GOT7、少女時代老粉的週年刷版；非娛樂只剩聖誕、Galaxy S26 Ultra 預熱和零星國會話題。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`（7 條，連結全部回查過 items.json，沒有編造）。"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -53,11 +58,6 @@
   "job": "nightly reflection",
   "ts": 1796052894,
   "text": "anima-image 3 條（指定方法只給那條／影片交付前驗臉驗衣著是 gate／估時 >5 分鐘先報 ETA）、game-afk-automation 1 條（rin-box 不再試 Wine，裝大套件先測速）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796040220,
-  "text": "📰 今天值得看的\n・NVIDIA 第四季遊戲顯卡供貨再砍兩三成，卡價只會更硬\n・《異塵餘生》新作交黑曜石，Bethesda 強調沒人被迫開發\n・《Soulframe》12/11 TGA 放實機影片，序幕測試已全開\n・薩爾達 TotK 林克寫實模型＋紋章杯，12 月再販\n・SEED FREEDOM ZERO HG 村雨改 12 月開賣，一番賞排 2027/1\n・政府要 NVIDIA 交代 Megaspeed 關係，後者已遭美封殺\n・ChatGPT 15% 對話在問人生建議，近半談人際關係\n\n🔥 今天在討論\n娛樂盤洗版：泰國 BL／GL 的 GMMTV 運動會、Becky 個唱、JossGawin 粉絲都在刷，K-pop 那邊 GOT7、Taeyeon 和 BTS 吉隆坡場接力，另外 Arsenal 球迷在罵陣容。\n\n前端資料已覆寫到 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對應）(๑•̀ㅂ•́)و"
  },
  {
   "job": "記憶審計",
