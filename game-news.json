@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-02T00:46:53+08:00",
- "count": 196,
+ "updated": "2026-12-02T02:51:12+08:00",
+ "count": 194,
  "items": [
+  {
+   "cat": "tech",
+   "title": "Wine 原生支援 Apple Silicon 效能升 20%",
+   "note": "Mac 跑 Windows 遊戲／程式不再經 Rosetta 2 轉譯",
+   "source": "電腦王阿達",
+   "ts": 1796149983,
+   "added": "2026-12-02T02:51:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Game Pass 12 月上中旬新陣容公開",
+   "note": "加入 There Are No Ghosts at the Grand、Schedule I、Doki Doki Literature Club Plus! 等作",
+   "source": "Gematsu",
+   "ts": 1796145544,
+   "added": "2026-12-02T02:51:12+08:00"
+  },
   {
    "cat": "game",
    "title": "《雷頓教授與蒸氣新世界》完成發表會 宣布全新三部曲",
@@ -1537,38 +1553,6 @@
    "source": "Gematsu",
    "ts": 1795543313,
    "added": "2026-11-25T03:54:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Demon Tides》2027/1/21 登 PS5、Switch 2",
-   "note": "《Demon Turf》團隊 Fabraz 的開放世界 3D 平台跳躍作，這次補上主機版，同日連 Switch 一起出。",
-   "source": "Gematsu",
-   "ts": 1795539882,
-   "added": "2026-11-25T01:51:47+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Paper Shredder》2027/1/12 登 Xbox、Steam",
-   "note": "增量型放置遊戲，靠累積一路輾過去，年底前還有兩個月可以慢慢等。",
-   "source": "Gematsu",
-   "ts": 1795537702,
-   "added": "2026-11-25T01:51:47+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Atomic Heart: The CUBE》首支預告曝光",
-   "note": "Mundfish 2025 年發表的多人 RPG，放出「Archive File #1」檔案式預告，仍未給發售日。",
-   "source": "Gematsu",
-   "ts": 1795537174,
-   "added": "2026-11-25T01:51:47+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "EVO Japan 2027 比賽項目公布 7 款",
-   "note": "4/29–5/1 東京 Big Sight；快打 6、鐵拳 8、GG Strive、餓狼 CotW 之外，MARVEL Tokon 首次入選、VF5 REVO 也在列。",
-   "source": "Gematsu",
-   "ts": 1795524349,
-   "added": "2026-11-25T01:51:47+08:00"
   }
  ]
 }
