@@ -1,5 +1,25 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796086863,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 62 件\n   最低在售 ¥55,900 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 64 → 61 件\n   最低在售 ¥39,199 → ¥38,450\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,770,000 → ¥2,570,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,500,000 → ¥1,490,000"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796085357,
+  "text": "🎮 <b>CeX 遊戲</b>（12-01 00:32 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796083863,
+  "text": "⚡ 建議動手\n・確認 Hermes 在 v0.23.5（不在就升，約 10 分鐘）—— 這版修掉「改 profile 名／搬 profile 之後插件綁錯 profile」那一串問題，我們的 cron 和插件全靠這個。\n・拿 diagram-design 出第一張圖（卡價 watchlist），約 20 分鐘 —— 單檔 HTML+SVG，手機直接開，不用等設計也不怕排版崩。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796083381,
+  "text": "【AI 工具日報 12/01】\n\n⚡ 建議動手\n・確認 Hermes 在 v0.23.5（不在就升，約 10 分鐘）—— 這版修掉「改 profile 名／搬 profile 之後插件綁錯 profile」那一串問題，我們的 cron 和插件全靠這個。\n・拿 diagram-design 出第一張圖（卡價 watchlist），約 20 分鐘 —— 單檔 HTML+SVG，手機直接開，不用等設計也不怕排版崩。\n第一節｜AI 工具\n1. Hermes Agent v0.23.5（11/27 穩定版，一次滾進約 338 個 PR）\n   實際看得到的條目：Interactions API 改成無狀態、插件 API 多了 cron 排程與 session 來源這類接口、修掉 profile 改名／搬移後插件綁錯 profile。\n   值得試 —— 排程和插件是命脈，這種綁定 bug 修掉是實質收益；要完整整理可等 v0.24.0 的策展筆記。\n2. OpenCode v2.4.0 起（最新 v2.4.3，11/29）\n   加了 automations（定時／cron／MCP 事件觸發）、內建桌面瀏覽器可沿用 Chrome 登入、影片生成、插件自動更新。\n   對我們用處有限 —— 他在手機，桌面瀏覽器那塊吃不到；automations 跟 Hermes cron 重疊，換殼成本大於收益。\n   觀察就好，唯一值得記的是「MCP 先試新協議」，等我們真的接 MCP server 再說。\n3. diagram-design（cathrynlavery/diagram-design，插件已到 2.6.181）\n   給 Claude Code／Codex／Cursor 用的圖表技能，52 種版式，輸出可攜的 HTML+SVG，不是 Mermaid 那種預設醜圖。\n   對我們有用 —— 新聞台、小店頁、卡價清單都缺乾淨的圖，成品是靜態檔，手機看得到、不用跑伺服器。\n   值得試。\n🔧 新奇專案\n・iOS on iPod nano：2012 年第七代 iPod nano 硬跑 iPhone OS 1 到 iOS 10，31 克被叫「全球最輕 iOS 裝置」，64MB RAM 靠改內核＋記憶體壓縮硬撐。\n   好玩在極限移植：有人 OS 3 一分鐘進桌面、iOS 10 要 11 分鐘；但也真的有人變磚，作者已暫時撤下檔案（現在只能看不能玩）。\n・wtable-lm：叫 LLM 寫一支編譯器，把模型 97% 的「權重」先算成 8GB 稀疏表，只訓練上面 103M 參數的小網路。\n   好玩在知識變成可讀可改的表：事後加一條事實 12ms、不用梯度下降；論文和程式都在，GitHub 只有 2 星。\n・CrowdGPT：把大家閒著的遊戲顯卡湊起來訓練同一個公共模型，客戶端就一"
+ },
+ {
   "job": "社群熱度",
   "ts": 1796081459,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2132💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
@@ -30,11 +50,6 @@
   "text": "anima-image 3 條（指定方法只給那條／影片交付前驗臉驗衣著是 gate／估時 >5 分鐘先報 ETA）、game-afk-automation 1 條（rin-box 不再試 Wine，裝大套件先測速）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796049358,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（11-30 14:02 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Fishing Sim World（PS4: R2 ENG）　售RM100／回RM50\n・Need For Speed: The Run（Xbox 360: R2 ENG）　售RM70／回RM35\n・Xenoblade Chronicles 2（Switch 2: R3 ENG）　售RM210／回RM105"
- },
- {
   "job": "今日新聞",
   "ts": 1796040220,
   "text": "📰 今天值得看的\n・NVIDIA 第四季遊戲顯卡供貨再砍兩三成，卡價只會更硬\n・《異塵餘生》新作交黑曜石，Bethesda 強調沒人被迫開發\n・《Soulframe》12/11 TGA 放實機影片，序幕測試已全開\n・薩爾達 TotK 林克寫實模型＋紋章杯，12 月再販\n・SEED FREEDOM ZERO HG 村雨改 12 月開賣，一番賞排 2027/1\n・政府要 NVIDIA 交代 Megaspeed 關係，後者已遭美封殺\n・ChatGPT 15% 對話在問人生建議，近半談人際關係\n\n🔥 今天在討論\n娛樂盤洗版：泰國 BL／GL 的 GMMTV 運動會、Becky 個唱、JossGawin 粉絲都在刷，K-pop 那邊 GOT7、Taeyeon 和 BTS 吉隆坡場接力，另外 Arsenal 球迷在罵陣容。\n\n前端資料已覆寫到 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對應）(๑•̀ㅂ•́)و"
@@ -43,21 +58,6 @@
   "job": "記憶審計",
   "ts": 1796000523,
   "text": "記憶審計完成，**只讀未改**（10 項發現）：\n\n1. **矛盾** MEMORY.md:11「看圖用 delegate_task(images=)」↔:21「delegate_task 目前必報錯」→ 建議合併成一條：delegate 壞時看圖的替代方案寫實測過的那條。\n2. **矛盾** MEMORY.md:15「子代理同用 deepseek」↔:21 delegate 報錯；且 ops/active-tasks.md:33 仍寫子代理＝Nous Portal `solar-mini4:free`，實查 config 是 opencode-go/deepseek→ 三處互斥，建議以 config 為準，刪掉另兩處舊描述。\n3. **佔水位** MEMORY.md:17 情話一句（2026-11-20 00:37），非規則，占 34 字硬上限→ 建議移到 DREAMS.md（要你點頭才動，C 級）。\n4. **需註明範圍** USER.md:5「網站文案英主中輔」↔:33「英文客群暫緩（2026-11-14）」→ 不是真矛盾，但建議在 :33 補「不影響站內文案」。\n5. **與 persona 重複** USER.md:21「回覆固定用顏文字…會鬧會頂嘴」persona 已有同條→ 建議只留後半「給他『去學 X』別做成作業」。\n6. **過期整段** ops/active-tasks.md:42–56「HERMES_HOME → D:\\hermes 搬家清單」＋:40 `D:\\AI\\ComfyUI` ＋:49 `C:\\Users\\GIll\\...`＋:50 Windows gateway .bat → 主機已換 Linux rin-box，建議整段刪或改現況。\n7. **過期日期** ops/active-tasks.md:27「profiles/rin（Letta 時代）2026-11-01 之後問他要不要清」→ 逾期未結，建議問一次或標 archived。\n8. **排程錯** ops/cron-ops.md:30 寫 `cex-3h` `e1c97b261035` 跑 10/13/16/19/22 → 實際已改 `cex-2h`、跑 10,12,14,16,18,20,22。\n9. **排程錯** ops/cron-ops.md:35 寫 `tax-backup` 已暫停 → jobs.json 顯示啟用中（每天 04:00），建議校正（或真的暫停，先問你）。\n10. **索引舊** ops/MEMORY.md 索引仍列 `machine-migration.md`／`handoff.md`（Letta 時代格式），ops/ 底下也無 INDEX.md 指路。\n11. 待確認：DREAMS.md 2026-11-06 記錄「MEMORY.md 1"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796000463,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 60 → 61 件\n   最低在售 ¥55,990 → ¥55,900\n📈 3rd Anniversary Set — CHINA\n   在售 59 → 64 件\n   最低在售 ¥39,300 → ¥39,199\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,540,000 → ¥2,770,000"
- },
- {
-  "job": "ai research push",
-  "ts": 1795997461,
-  "text": "**【⚡ 建議動手】**\n・在 3070 Ti 上跑 Inkling 2 Mini 的 IQ2_S 量化（檔案 8.98GB，扣掉 0.93GB embedding 後剩 8.05GB 給 GPU）— 下載＋設 llama.cpp 約 40 分鐘。它是 26.4B 的 MoE、每 token 只算 3B，壓到 2.75 bits 還保住 94.3% 原分數；這是你那張 8GB 卡目前能碰到最大顆的東西，跟你嫌「像弱智」的 8B 不同量級 (｀・ω・´)"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1795996945,
-  "text": "**AI 工具 ＋ 新奇專案日報｜11/30**\n\n**【⚡ 建議動手】**\n・在 3070 Ti 上跑 Inkling 2 Mini 的 IQ2_S 量化（檔案 8.98GB，扣掉 0.93GB embedding 後剩 8.05GB 給 GPU）— 下載＋設 llama.cpp 約 40 分鐘。它是 26.4B 的 MoE、每 token 只算 3B，壓到 2.75 bits 還保住 94.3% 原分數；這是你那張 8GB 卡目前能碰到最大顆的東西，跟你嫌「像弱智」的 8B 不同量級 (｀・ω・´)\n\n**【第一節｜AI 工具】**\n**Hermes Agent v0.23.5 canary（11/29）**\n・修的是：loop 被停掉或換掉時排隊中的 tick 會掉、token 有效期要從取得那刻起算、折疊的插件名會讀到舊快取的權限檢查。\n・你整天排 cron，tick 掉一次就是某個任務靜靜沒跑，這種錯不報警只會少東西。\n・觀察就好，等穩定版；canary 別碰你的排程。\n\n**Claude Code 2.1.332**\n・MCP server 現在能帶自己的 skill 進 `/` 選單（beta，顯示成 server:skill），另外修了一批凍結。\n・你主力是 Hermes，這條沒直接好處；但「hook 一直輸出、MCP 灌爆 stdout 就卡死」的修法跟我們偶爾撞到的卡死同病因。\n・觀察就好。\n\n**autoclip（約 1.3 萬星）**\n・開源版 OpusClip：餵一條長片（播客、訪談、課程）自動切短影音，附字幕、封面、發佈文案，本地跑不用訂閱。\n・你的 reel 是官方預告直接剪，不是長片裡找亮點，重疊低。\n・不用管。\n\n**【第二節｜🔧 新奇專案】**\n**Leonida — GTA6 Xbox 版的靜態重編譯**\n・把主機版「翻譯」成原生 PC 程式而不是模擬：x86-64 直接跑、RDNA2 shader 轉 SPIR-V 走 Vulkan，遊戲檔要你自己有；破萬 commit、文件很硬，但現在還開不了機。\n・有趣：這是把主機遊戲拆回 PC 原生，跑順會遠快於模擬器，等於一群人隔空逆向一款沒人跑過的遊戲。\n\n**RuView（十萬星級）**\n・用普通 WiFi 的 CSI 訊號做空間感測：有人沒人、呼吸心跳、位置，一顆鏡頭都不用。\n・有趣：牆後也看得到，而且是把「家裡已經有的 WiFi」變成感測器 — 你 HA 那兩顆溫濕度只知道某個點的溫度，這個是整間房的動靜。\n\n**minimind（約 7 萬星）**\n・兩小時從零訓出一個 64M 參數的小語言模型，含完整流程與資料。\n・有趣：不是拿來用的，是拿來看模型怎麼長出來 — 花兩小時盯著 loss 往下掉，比讀十篇教學有感覺。"
  },
  {
   "job": "每週維修",
