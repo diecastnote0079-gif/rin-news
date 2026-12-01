@@ -1,13 +1,18 @@
 [
  {
-  "job": "cex 2h",
-  "ts": 1796133759,
-  "text": "健康檢查：20261201220057（範圍 web，78625 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78625（與上次 78611 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78625 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261201200057 → 20261201220057）\n\n全部正常"
+  "job": "nightly reflection",
+  "ts": 1796139355,
+  "text": "今天改了 2 個 skill，共 3 條：\n\n- **hermes-runtime-ops** 1 條：快取裡沒有的 key ≠ vault 沒有——先跑 `hermes secrets bitwarden sync` 刷新 `bws_cache.json`，才可以說「讀不到」（今天 Civitai key 明明在，我卻報拿不到，被你罵）。\n- **comfyui** 2 條：`SKILL.md` ——他問「哪支／最大／有沒有現成」時，答案只從本機兩個 models 目錄＋`models-inventory.md` 挑（今天把「最大」當成待下載清單最大，抓錯支）；`references/z-image-realism.md` ——人物／身體 LoRA 會連臉一起帶進，疊上去臉變就是它蓋掉 xhs888，先定臉再壓身體，回報要主動講臉有沒有變。"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796128557,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-01 12:02 UTC）\n\n<b>NEW 1 件</b>\n・Absolute Drift: Zen Edition (w/ Poster, Art Card & Stickers)（Switch: R2 ENG）　RM140／回RM70\n\n<b>RESTOCK 其餘 1 件</b>\n・Eternights（Switch: R2 ENG）　售RM160／回RM80"
+  "ts": 1796135758,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-01 14:02 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Assassin's Creed Valhalla (No DLC)（PS5: R3 CHI）　售RM90／回RM23"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796133759,
+  "text": "健康檢查：20261201220057（範圍 web，78625 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78625（與上次 78611 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78625 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261201200057 → 20261201220057）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -53,11 +58,6 @@
   "job": "pending review nightly",
   "ts": 1796068051,
   "text": "這輪記憶佇列處理完，3 筆全都沒落地、也都沒掉東西：\n\n- 落 0 條：三筆都是「3070 Ti／16GB RAM／32GB 才可用」那組，跟現有記憶和 `ops/local-llm-test-2026-11-30.md` 完全重疊；如果再加上去，只會浪費字數，而且那份檔案裡的細節更完整。\n- 丟 3 條：兩筆只是把 Carousell／CeX 條目換句話說，另一筆是把 desktop 主機條目加字，沒有新資訊。\n- 先壓著 1 條沒動：三份建議都在刪一句 11-20 的親密留言（那句不在 MEMORY.md，刪了也是空動作）。因為碰到關係內容，我沒有動手，要你點頭才行；不過背景審查已經連續幾天提這件事了，你想留著，我就讓它閉嘴。\n- 3 個檔案已移到 `memory.archive/`，pending 清空、sweep 跑過沒殘留，水位 2153/2200（97.9%）——沒有新增，所以不需要合併。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796052894,
-  "text": "anima-image 3 條（指定方法只給那條／影片交付前驗臉驗衣著是 gate／估時 >5 分鐘先報 ETA）、game-afk-automation 1 條（rin-box 不再試 Wine，裝大套件先測速）。"
  },
  {
   "job": "記憶審計",
