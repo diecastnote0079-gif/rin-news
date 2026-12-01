@@ -1,13 +1,18 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796092557,
+  "text": "🎮 <b>CeX 遊戲</b>（12-01 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796090555,
+  "text": "健康檢查：20261201100057（範圍 web，78552 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78552（與上次 78552 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78552 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261201083057 → 20261201100057）\n\n全部正常"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1796086863,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 62 件\n   最低在售 ¥55,900 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 64 → 61 件\n   最低在售 ¥39,199 → ¥38,450\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,770,000 → ¥2,570,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,500,000 → ¥1,490,000"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796085357,
-  "text": "🎮 <b>CeX 遊戲</b>（12-01 00:32 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "ai research push",
