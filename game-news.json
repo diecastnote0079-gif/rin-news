@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:51:12+08:00",
- "count": 194,
+ "updated": "2026-12-02T04:53:43+08:00",
+ "count": 193,
  "items": [
   {
    "cat": "tech",
@@ -9,6 +9,14 @@
    "source": "電腦王阿達",
    "ts": 1796149983,
    "added": "2026-12-02T02:51:12+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Intel 預告 CES 2027 發表 Core Ultra Series 4（Nova Lake）",
+   "note": "先放活動預告再放處理器預告，次世代 Nova Lake 平台很可能在 1 月 CES 登場。",
+   "source": "4Gamers",
+   "ts": 1796148000,
+   "added": "2026-12-02T04:53:43+08:00"
   },
   {
    "cat": "game",
@@ -1537,22 +1545,6 @@
    "source": "4Gamers",
    "ts": 1795572382,
    "added": "2026-11-25T14:07:18+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Lords of the Fallen II》2027 年 4 月發售，確切日在 12 月公布",
-   "note": "墮落之王續作，PS5／Xbox Series／Switch 2／PC 同步，日期 12 月才給，等於還沒鎖死。",
-   "source": "Gematsu",
-   "ts": 1795546910,
-   "added": "2026-11-25T03:54:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《The Wolf Among Us Remastered》11/29 Switch 上架",
-   "note": "Telltale 狼人偵探重製版，這次只走 Switch eShop 數位版，四天後就上。",
-   "source": "Gematsu",
-   "ts": 1795543313,
-   "added": "2026-11-25T03:54:56+08:00"
   }
  ]
 }
