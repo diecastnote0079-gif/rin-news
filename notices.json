@@ -1,13 +1,13 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1796198554,
-  "text": "健康檢查：20261202160057（範圍 web，78650 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78650（與上次 78639 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78650 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202140056 → 20261202160057）\n\n全部正常"
+  "ts": 1796205752,
+  "text": "健康檢查：20261202180057（範圍 web，78669 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78669（與上次 78650 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78669 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202160057 → 20261202180057）\n\n全部正常"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796193357,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 06:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Pro Evolution Soccer 2018（PS4: R3 CHI）　售RM30／回RM9\n・Rollercoaster Tycoon Adventures（Switch: R2 ENG）　售RM170／回RM85"
+  "ts": 1796200557,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 08:02 UTC）\n\n<b>RESTOCK 其餘 10 件</b>\n・Beatles Rock Band (Game Only)（PS3: R2 ENG）　售RM45／回RM14\n・Devil May Cry 5 (No DLC)（Xbox One: R3 ENG）　售RM70／回RM35\n・FIFA 17（PS3: R3 ENG）　售RM60／回RM19\n・Forza Horizon 3（Xbox One: R3 ENG）　售RM150／回RM75\n・Guitar Hero Greatest Hits（PS3: R2 ENG）　售RM80／回RM26\n・Guitar Hero Metallica (Solus)（PS3: R2 ENG）　售RM60／回RM19\n・Guitar Hero Van Halen - Game Only（PS3: R2 ENG）　售RM30／回RM7\n・Senran Kagura Peach Ball（Switch: R2 ENG）　售RM150／回RM75\n・Stellar Blade (No DLC)（Switch 2: R2 ENG）　售RM190／回RM95\n・Sunset Overdrive（Xbox One: R3 ENG）　售RM60／回RM30"
  },
  {
   "job": "SNKRDUNK 卡價",
