@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-02T21:16:30+08:00",
- "count": 190,
+ "updated": "2026-12-02T23:19:34+08:00",
+ "count": 189,
  "items": [
+  {
+   "cat": "game",
+   "title": "Smilegate 簽下 Dan Houser 新作發行權",
+   "note": "《GTA》之父的 Absurd Ventures 要在自家 Absurdaverse 宇宙做一款 AAA 開放世界諷刺動作遊戲，細節 2027 年才公布。",
+   "source": "Gematsu",
+   "ts": 1796222114,
+   "added": "2026-12-02T23:19:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Pokemon Pokopia》擴充票第 2 彈",
+   "note": "「閃耀裝飾」公布新功能與 3.0.0 版更新細節，慢活建設本繼續加內容。",
+   "source": "Gematsu",
+   "ts": 1796221316,
+   "added": "2026-12-02T23:19:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《原神》台灣官方 Threads 帳號被列為詐騙",
+   "note": "11/27 才開的官方帳號、1 萬追蹤，被數發部列進詐騙通報網要求 Meta 移除；今晚 22:30 改口「不是詐騙」，但 Meta 還沒解封。",
+   "source": "4Gamers",
+   "ts": 1796217935,
+   "added": "2026-12-02T23:19:34+08:00"
+  },
   {
    "cat": "game",
    "title": "《克蘇魯圍棋教學》Steam 首發好評",
@@ -1489,38 +1513,6 @@
    "source": "巴哈 GNN",
    "ts": 1795618801,
    "added": "2026-11-26T00:24:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Digimon Alysion》免費制卡牌手遊上線",
-   "note": "以數碼寶貝卡牌遊戲為底的 F2P 手遊，現已可下載。",
-   "source": "Gematsu",
-   "ts": 1795615200,
-   "added": "2026-11-25T22:21:44+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《信長之野望 飛翔》2027/3/12 日本與亞洲發售",
-   "note": "光榮歷史模擬新作，PS5／Switch 2／PC 同日。",
-   "source": "Gematsu",
-   "ts": 1795608900,
-   "added": "2026-11-25T22:21:44+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《英雄聯盟》Zeus 重返 T1，簽到 2029",
-   "note": "2024 離隊風波由 T1 執行長親自道歉化解，回歸首日就談當年為什麼走。",
-   "source": "巴哈 GNN",
-   "ts": 1795608614,
-   "added": "2026-11-25T22:21:44+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Melty Blood: Twi-Lumina》主預告公開",
-   "note": "Aniplex × French-Bread 新作格鬥，弓塚さつき參戰、支援跨平台連線。",
-   "source": "Gematsu",
-   "ts": 1795608000,
-   "added": "2026-11-25T22:21:44+08:00"
   }
  ]
 }
