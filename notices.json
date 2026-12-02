@@ -1,8 +1,13 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1796212957,
-  "text": "健康檢查：20261202200057（範圍 web，78685 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78685（與上次 78669 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78685 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202180057 → 20261202200057）\n\n全部正常"
+  "ts": 1796220163,
+  "text": "健康檢查：20261202220057（範圍 web，78692 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78692（與上次 78685 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78692 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202200057 → 20261202220057）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796214957,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 12:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Absolute Drift: Zen Edition (w/ Poster, Art Card & Stickers)（Switch: R2 ENG）　售RM140／回RM70\n・Fruit Ninja VR (PSVR)（PS4: R2 ENG）　售RM50／回RM25"
  },
  {
   "job": "今日新聞",
@@ -13,11 +18,6 @@
   "job": "Samsung 監控",
   "ts": 1796212377,
   "text": "✅ *補貨了*：27\" Essential Monitor G3 G31H（LS27HG310EEXXS）RM 420.00"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796207757,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 10:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Bridge Curse 2 The Extrication（PS4: R3 CHI）　售RM170／回RM85\n・Marvel vs. Capcom Fighting Collection: Arcade Classics（PS4: R3 ENG）　售RM190／回RM95"
  },
  {
   "job": "SNKRDUNK 卡價",
