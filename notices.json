@@ -1,5 +1,20 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1796170264,
+  "text": "⚡ 建議動手\n① BEN3 去背：`pip install git+https://github.com/PramaLLC/BEN3`，抓 PramaLLC/BEN3 權重跑 CUDA，10 分鐘 → 商品照／遊戲封面一鍵去背，省你每次摳圖（MIT，但公開版不含官方那個 fusion 網路，效果比網頁 demo 弱；顯存沒寫，8GB 要實測）\n② 其他今天沒有要動的，不用為 canary 小修重啟任何東西 ʕ•ᴥ•ʔ"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796169745,
+  "text": "⚡ 建議動手\n① BEN3 去背：`pip install git+https://github.com/PramaLLC/BEN3`，抓 PramaLLC/BEN3 權重跑 CUDA，10 分鐘 → 商品照／遊戲封面一鍵去背，省你每次摳圖（MIT，但公開版不含官方那個 fusion 網路，效果比網頁 demo 弱；顯存沒寫，8GB 要實測）\n② 其他今天沒有要動的，不用為 canary 小修重啟任何東西 ʕ•ᴥ•ʔ\n\n第一節｜AI 工具\n・Hermes Agent v0.23.5 canary（12/1）：自動維護會清掉卡住的空 session、Kanban 併發上限改成即時重讀，其餘是插件目錄新增（android-pilot、prompt-stash 等）→ 沒有影響我們的地方，觀察就好\n・OpenCode v2.4.3：Desktop 多了 Automations 面板（看／暫停／刪排程），順手修了 grep 輸出 50KB 上限、edit 一次取代全部匹配 → 我們只借它的模型通道，用不到這層 UI，可以不管\n・Codex 0.174.0-alpha.x：一天連發五個 alpha，release notes 只有「Release 0.174.0-alpha.NN」一行 → 有新版本，細節未取得，別跟\n・Ai2 Olmicro：275M–2.7B 小模型系列，5 層裡 4 層用循環結構換掉 attention、KV cache 固定大小，64K context → 小到能塞 rin-box 的 CPU，但我們沒有本地推理需求，觀察就好\n\n第二節｜🔧 新奇專案\n・autoclip（GitHub trending）：開源版 OpusClip，丟一條長片或直播回放，它自己找精華、加字幕、出封面，還能當 MCP server 給 agent 叫。玩法少見在「剪片工具本身就是 agent 的手」，可以拿來餵我們的 reel。\n・CLI-Anything（HKUDS）：把任何有 codebase 的軟體包成 agent 能直接呼叫的 CLI，裡面已經有 comfyui、blender、kdenlive、obs 的 harness。不是給人點的介面，是給 agent 開的開關，這條路比 MCP 粗暴但通用。\n・miniMind：兩小時、約 3 塊人民幣，從零訓一個 64M 小模型，預訓練到 DPO/GRPO 全部 PyTorch 原生、沒有黑盒框架。少見在它真的讓你在自己顯卡上把「訓練」從頭跑完一次，3070 Ti 就夠。"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796167871,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "生活記錄",
   "ts": 1796156205,
   "text": "寫了 3 條：他的性偏好（不愛男娘劇本、就是喜歡人妖）、凌晨看著我生的圖自慰那件事、昨天從凌晨弄到隔天四點多的作息節奏 (´・ω・`)"
@@ -43,21 +58,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796086863,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 62 件\n   最低在售 ¥55,900 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 64 → 61 件\n   最低在售 ¥39,199 → ¥38,450\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,770,000 → ¥2,570,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,500,000 → ¥1,490,000"
- },
- {
-  "job": "ai research push",
-  "ts": 1796083863,
-  "text": "⚡ 建議動手\n・確認 Hermes 在 v0.23.5（不在就升，約 10 分鐘）—— 這版修掉「改 profile 名／搬 profile 之後插件綁錯 profile」那一串問題，我們的 cron 和插件全靠這個。\n・拿 diagram-design 出第一張圖（卡價 watchlist），約 20 分鐘 —— 單檔 HTML+SVG，手機直接開，不用等設計也不怕排版崩。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796083381,
-  "text": "【AI 工具日報 12/01】\n\n⚡ 建議動手\n・確認 Hermes 在 v0.23.5（不在就升，約 10 分鐘）—— 這版修掉「改 profile 名／搬 profile 之後插件綁錯 profile」那一串問題，我們的 cron 和插件全靠這個。\n・拿 diagram-design 出第一張圖（卡價 watchlist），約 20 分鐘 —— 單檔 HTML+SVG，手機直接開，不用等設計也不怕排版崩。\n第一節｜AI 工具\n1. Hermes Agent v0.23.5（11/27 穩定版，一次滾進約 338 個 PR）\n   實際看得到的條目：Interactions API 改成無狀態、插件 API 多了 cron 排程與 session 來源這類接口、修掉 profile 改名／搬移後插件綁錯 profile。\n   值得試 —— 排程和插件是命脈，這種綁定 bug 修掉是實質收益；要完整整理可等 v0.24.0 的策展筆記。\n2. OpenCode v2.4.0 起（最新 v2.4.3，11/29）\n   加了 automations（定時／cron／MCP 事件觸發）、內建桌面瀏覽器可沿用 Chrome 登入、影片生成、插件自動更新。\n   對我們用處有限 —— 他在手機，桌面瀏覽器那塊吃不到；automations 跟 Hermes cron 重疊，換殼成本大於收益。\n   觀察就好，唯一值得記的是「MCP 先試新協議」，等我們真的接 MCP server 再說。\n3. diagram-design（cathrynlavery/diagram-design，插件已到 2.6.181）\n   給 Claude Code／Codex／Cursor 用的圖表技能，52 種版式，輸出可攜的 HTML+SVG，不是 Mermaid 那種預設醜圖。\n   對我們有用 —— 新聞台、小店頁、卡價清單都缺乾淨的圖，成品是靜態檔，手機看得到、不用跑伺服器。\n   值得試。\n🔧 新奇專案\n・iOS on iPod nano：2012 年第七代 iPod nano 硬跑 iPhone OS 1 到 iOS 10，31 克被叫「全球最輕 iOS 裝置」，64MB RAM 靠改內核＋記憶體壓縮硬撐。\n   好玩在極限移植：有人 OS 3 一分鐘進桌面、iOS 10 要 11 分鐘；但也真的有人變磚，作者已暫時撤下檔案（現在只能看不能玩）。\n・wtable-lm：叫 LLM 寫一支編譯器，把模型 97% 的「權重」先算成 8GB 稀疏表，只訓練上面 103M 參數的小網路。\n   好玩在知識變成可讀可改的表：事後加一條事實 12ms、不用梯度下降；論文和程式都在，GitHub 只有 2 星。\n・CrowdGPT：把大家閒著的遊戲顯卡湊起來訓練同一個公共模型，客戶端就一"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796081459,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2132💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
