@@ -1,18 +1,18 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1796176952,
-  "text": "健康檢查：20261202100056（範圍 web，78626 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78626（與上次 78626 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78626 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261202083057 → 20261202100056）\n\n全部正常"
+  "ts": 1796184152,
+  "text": "健康檢查：20261202120057（範圍 web，78631 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78631（與上次 78626 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78631 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202100056 → 20261202120057）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796178957,
+  "text": "🎮 <b>CeX 遊戲</b>（12-02 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "SNKRDUNK 卡價",
   "ts": 1796173262,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 61 → 63 件\n📈 Luffy SEC-SP EB04-061\n   A ¥1,080,000 → ¥1,070,000\n   PSA10 ¥1,490,000 → ¥1,460,000"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796171757,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 00:32 UTC）\n\n<b>NEW 1 件</b>\n・Ghost of Yotei Complete Edition（PS5: R3 ENG）　RM320／回RM160"
  },
  {
   "job": "cex 0830",
