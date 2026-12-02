@@ -1,49 +1,43 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T20:00:00+08:00",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T20:00:00+08:00",
   "items": [
     {
-      "text": "Nexon 抓到前員工故意拖慢《蔚藍檔案》，準備追究出走團隊。",
-      "link": "https://game.udn.com/game/story/122089/9913606",
-      "source": "udn 遊戲角落",
-      "ts": 1796119065
-    },
-    {
-      "text": "《上古卷軸6》確認舞台在落錘省，Todd Howard 說開發順利。",
-      "link": "https://www.4gamers.com.tw/news/detail/83634/the-elder-scrolls-6-sentinel-hammerfell-todd-howard-bethesda-new-logo",
+      "text": "GTA6 熱潮下，Steam 11 月營收首次同比下滑",
+      "link": "https://www.4gamers.com.tw/news/detail/83685/gta-6-causes-first-year-on-year-drop-in-steam-revenue-for-november",
       "source": "4Gamers",
-      "ts": 1796110706
+      "ts": 1796207334
     },
     {
-      "text": "小島秀夫說《OD》會嚇到玩家失禁，還考慮特別版送尿布。",
-      "link": "https://www.4gamers.com.tw/news/detail/83639/kojima-od-horror-game-diaper-special-edition-unknown-fear",
-      "source": "4Gamers",
-      "ts": 1796116055
+      "text": "遊戲多到爆，Valve 取消這屆 Steam Next Fest",
+      "link": "https://www.lowyat.net/2026/410719/valve-cancels-upcoming-steam-next-fest/",
+      "source": "Lowyat",
+      "ts": 1796190960
     },
     {
-      "text": "中國團隊讓 AI 自己玩《GTA 6》，開車逃警戰鬥全自動，直播 21 小時。",
-      "link": "https://www.kocpc.com.tw/archives/705328",
+      "text": "Amazon 開源 1.1 兆參數 Ergo，嗆美國最強",
+      "link": "https://www.kocpc.com.tw/archives/705484",
       "source": "電腦王阿達",
-      "ts": 1796117637
+      "ts": 1796203930
     },
     {
-      "text": "Claude 幫研究員找到破後量子密碼的方法，一口氣發四篇論文。",
-      "link": "https://www.inside.com.tw/article/43057-anthropic-claude-lattice-cryptography-breakthrough-bitcoin-ethereum-safe",
+      "text": "南韓 12/15 全國免費 AI，連報稅都能代辦",
+      "link": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao",
       "source": "INSIDE",
-      "ts": 1796106000
+      "ts": 1796182140
     },
     {
-      "text": "Google 要把搜尋改成會主動辦事的「個人知識 Agent」。",
-      "link": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
-      "source": "科技新報",
-      "ts": 1796114394
+      "text": "反貪會立案查本地導航 App TuJu",
+      "link": "https://www.lowyat.net/2026/410734/macc-investigation-tuju/",
+      "source": "Lowyat",
+      "ts": 1796201112
     },
     {
-      "text": "有人媽媽手繪了一張梵谷皮卡丘，網友說比鑑定卡更無價。",
-      "link": "https://www.4gamers.com.tw/news/detail/83633/pokemon-tcg-mom-paints-van-gogh-pikachu-reddit",
-      "source": "4Gamers",
-      "ts": 1796108765
+      "text": "LEGO 出 $150《沙丘》沙蟲擺設",
+      "link": "https://hypebeast.com/zh/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
+      "source": "Hypebeast",
+      "ts": 1796203794
     }
   ],
-  "discussion": "馬來西亞 X 今天幾乎被粉絲佔滿：BTS 吉隆坡場加上一整排泰國 BL／GL 劇的新企劃，穿插 EXO、GOT7、少女時代老粉的週年刷版；非娛樂只剩聖誕、Galaxy S26 Ultra 預熱和零星國會話題。"
+  "discussion": "大馬熱搜半邊是追星（BTS 吉隆坡場、泰國 BL 的 DMD 應援、SEVENTEEN Hoshi），另一邊是 #SPM2026 同 Warren Buffett，Zelda、Pokémon 都有人在聊。"
 }

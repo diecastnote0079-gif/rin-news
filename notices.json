@@ -1,13 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1796205752,
-  "text": "健康檢查：20261202180057（範圍 web，78669 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78669（與上次 78650 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78669 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202160057 → 20261202180057）\n\n全部正常"
+  "ts": 1796212957,
+  "text": "健康檢查：20261202200057（範圍 web，78685 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78685（與上次 78669 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78685 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202180057 → 20261202200057）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796212943,
+  "text": "📰 今天值得看的\n・GTA6 熱潮下，Steam 11 月營收首次同比下滑\n・遊戲多到爆，Valve 取消這屆 Steam Next Fest\n・Amazon 開源 1.1 兆參數 Ergo，嗆美國最強\n・南韓 12/15 全國免費 AI，連報稅都能代辦\n・反貪會立案查本地導航 App TuJu\n・LEGO 出 $150《沙丘》沙蟲擺設\n🔥 今天在討論\n大馬熱搜半邊是追星：BTS 吉隆坡場、泰國 BL 的 DMD 應援、SEVENTEEN Hoshi；另一邊是 #SPM2026 同 Warren Buffett，Zelda、Pokémon 都有人在聊 ( ˘ω˘ )\ndigest 已更新：/home/rin/AI/news/digest.json"
+ },
+ {
+  "job": "Samsung 監控",
+  "ts": 1796212377,
+  "text": "✅ *補貨了*：27\" Essential Monitor G3 G31H（LS27HG310EEXXS）RM 420.00"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796200557,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 08:02 UTC）\n\n<b>RESTOCK 其餘 10 件</b>\n・Beatles Rock Band (Game Only)（PS3: R2 ENG）　售RM45／回RM14\n・Devil May Cry 5 (No DLC)（Xbox One: R3 ENG）　售RM70／回RM35\n・FIFA 17（PS3: R3 ENG）　售RM60／回RM19\n・Forza Horizon 3（Xbox One: R3 ENG）　售RM150／回RM75\n・Guitar Hero Greatest Hits（PS3: R2 ENG）　售RM80／回RM26\n・Guitar Hero Metallica (Solus)（PS3: R2 ENG）　售RM60／回RM19\n・Guitar Hero Van Halen - Game Only（PS3: R2 ENG）　售RM30／回RM7\n・Senran Kagura Peach Ball（Switch: R2 ENG）　售RM150／回RM75\n・Stellar Blade (No DLC)（Switch 2: R2 ENG）　售RM190／回RM95\n・Sunset Overdrive（Xbox One: R3 ENG）　售RM60／回RM30"
+  "ts": 1796207757,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 10:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Bridge Curse 2 The Extrication（PS4: R3 CHI）　售RM170／回RM85\n・Marvel vs. Capcom Fighting Collection: Arcade Classics（PS4: R3 ENG）　售RM190／回RM95"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -58,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796139355,
   "text": "今天改了 2 個 skill，共 3 條：\n\n- **hermes-runtime-ops** 1 條：快取裡沒有的 key ≠ vault 沒有——先跑 `hermes secrets bitwarden sync` 刷新 `bws_cache.json`，才可以說「讀不到」（今天 Civitai key 明明在，我卻報拿不到，被你罵）。\n- **comfyui** 2 條：`SKILL.md` ——他問「哪支／最大／有沒有現成」時，答案只從本機兩個 models 目錄＋`models-inventory.md` 挑（今天把「最大」當成待下載清單最大，抓錯支）；`references/z-image-realism.md` ——人物／身體 LoRA 會連臉一起帶進，疊上去臉變就是它蓋掉 xhs888，先定臉再壓身體，回報要主動講臉有沒有變。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796126664,
-  "text": "📰 今天值得看的\n・Nexon 抓到前員工故意拖慢《蔚藍檔案》，準備追究出走團隊。\n・《上古卷軸6》確認舞台在落錘省，Todd Howard 說開發順利。\n・小島秀夫說《OD》會嚇到玩家失禁，還考慮特別版送尿布。\n・中國團隊讓 AI 自己玩《GTA 6》，開車逃警戰鬥全自動，直播 21 小時。\n・Claude 幫研究員找到破後量子密碼的方法，一口氣發四篇論文。\n・Google 要把搜尋改成會主動辦事的「個人知識 Agent」。\n・有人媽媽手繪了一張梵谷皮卡丘，網友說比鑑定卡更無價。\n\n🔥 今天在討論\n馬來西亞 X 今天幾乎被粉絲佔滿：BTS 吉隆坡場加上一整排泰國 BL／GL 劇的新企劃，穿插 EXO、GOT7、少女時代老粉的週年刷版；非娛樂只剩聖誕、Galaxy S26 Ultra 預熱和零星國會話題。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`（7 條，連結全部回查過 items.json，沒有編造）。"
  },
  {
   "job": "記憶審計",
