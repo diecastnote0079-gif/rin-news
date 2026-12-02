@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-02T23:19:34+08:00",
- "count": 189,
+ "updated": "2026-12-03T01:23:05+08:00",
+ "count": 188,
  "items": [
+  {
+   "cat": "game",
+   "title": "《漫威鋼鐵人》正式公布，PS5／Xbox／PC",
+   "note": "EA 與 Motive 的單人第三人稱動作冒險，2022 年就立項，今晚只放前導預告，完整預告要到 12/4 凌晨 00:00（+08）才首播",
+   "source": "Gematsu",
+   "ts": 1796227812,
+   "added": "2026-12-03T01:23:05+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《AKIBA LOST》真人互動遊戲登陸 Xbox",
+   "note": "IzanagiGames 那片 20 小時、10 萬張劇照的真人懸疑劇，Xbox 版 24.99 美元；PS5／Switch 九月就上了，PC 十月",
+   "source": "Gematsu",
+   "ts": 1796225746,
+   "added": "2026-12-03T01:23:05+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《腐朽之都 3》2027/3/2 PC 搶先體驗",
+   "note": "Undead Labs 7 月被微軟剝離後改由 Secret Mode 發行；PC 先跑 Early Access，PS5／Xbox Series 版要等正式版才同步上",
+   "source": "Gematsu",
+   "ts": 1796224359,
+   "added": "2026-12-03T01:23:05+08:00"
+  },
   {
    "cat": "game",
    "title": "Smilegate 簽下 Dan Houser 新作發行權",
@@ -1481,38 +1505,6 @@
    "source": "Gematsu",
    "ts": 1795624358,
    "added": "2026-11-26T02:27:17+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《大戰略 SSB2》西方版正式推出",
-   "note": "系統軟體的大戰略新作，六角格回合制、300 多種現代兵器、58 張免費地圖，分標準／Ultimate EX／Power-Up 三版開賣。",
-   "source": "Gematsu",
-   "ts": 1795622122,
-   "added": "2026-11-26T00:24:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Sentimental Graffiti Re》2027/3/25 日本發售",
-   "note": "1998 年 Saturn 戀愛模擬名作重製，PS5／Switch，¥9,878；另有 ¥29,700 限定版，內含 12 張角色 CD 與廣播劇。",
-   "source": "Gematsu",
-   "ts": 1795620599,
-   "added": "2026-11-26T00:24:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Silksong》免費擴充「Sea of Sorrow」11/27 直播公開",
-   "note": "Team Cherry 明天（我們時間 11/27 晚 11 點）開 Cherry Time! 直播，會講擴充內容與「一堆令人興奮的公告」。",
-   "source": "Gematsu",
-   "ts": 1795619711,
-   "added": "2026-11-26T00:24:56+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《冥獄戰術》11/26 登陸 Switch",
-   "note": "巴西雙人工作室的 Roguelike 牌組構築＋即時自走棋，今天上 Switch。",
-   "source": "巴哈 GNN",
-   "ts": 1795618801,
-   "added": "2026-11-26T00:24:56+08:00"
   }
  ]
 }
