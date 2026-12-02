@@ -1,19 +1,19 @@
 {
- "updated": 1796221856,
+ "updated": 1796229056,
  "quota": {
-  "rolling": 99,
-  "weekly": 90,
+  "rolling": 100,
+  "weekly": 89,
   "monthly": 64,
-  "reset_rolling": "38m",
-  "reset_weekly": "4d 9h",
-  "reset_monthly": "15d 2h"
+  "reset_rolling": "3h 47m",
+  "reset_weekly": "4d 7h",
+  "reset_monthly": "15d 0h"
  },
  "host": {
-  "load": 0.05,
-  "mem_pct": 18,
+  "load": 0.02,
+  "mem_pct": 19,
   "disk_pct": 28,
   "disk_free_gb": 306,
-  "uptime_h": 380
+  "uptime_h": 382
  },
  "memory": {
   "memory": {

@@ -1,23 +1,23 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1796225644,
+  "text": "今天改了 2 個 skill，共 3 條：\n\n- **comfyui** 2 條：`SKILL.md` 交付習慣 —— 他問「這種圖怎麼出」先把角色／造型 tag 寫進 prompt 生一張成品，同方向連問兩三次就是打槍；`references/sdxl-line.md` 固定流程加第 0 步 —— 姿勢先寫死（鏡頭、身體朝向、雙手落點、雙腿角度），情緒詞不算姿勢，壓不住就上骨架＋ControlNet (๑•̀ㅂ•́)✧\n- **figure-prices** 1 條：貨架照流程 —— 回報先寫「N 張照片、去重後 M 個編號」，整張表（約 1,600 列）一次讀完再開口，只抓一段就下結論會被「都看完，不可能那麼少」打回。"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796222157,
+  "text": "🎮 <b>CeX 遊戲</b>（12-02 14:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
   "job": "cex 2h",
   "ts": 1796220163,
   "text": "健康檢查：20261202220057（範圍 web，78692 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78692（與上次 78685 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78692 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202200057 → 20261202220057）\n\n全部正常"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796214957,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-02 12:02 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Absolute Drift: Zen Edition (w/ Poster, Art Card & Stickers)（Switch: R2 ENG）　售RM140／回RM70\n・Fruit Ninja VR (PSVR)（PS4: R2 ENG）　售RM50／回RM25"
- },
- {
   "job": "今日新聞",
   "ts": 1796212943,
   "text": "📰 今天值得看的\n・GTA6 熱潮下，Steam 11 月營收首次同比下滑\n・遊戲多到爆，Valve 取消這屆 Steam Next Fest\n・Amazon 開源 1.1 兆參數 Ergo，嗆美國最強\n・南韓 12/15 全國免費 AI，連報稅都能代辦\n・反貪會立案查本地導航 App TuJu\n・LEGO 出 $150《沙丘》沙蟲擺設\n🔥 今天在討論\n大馬熱搜半邊是追星：BTS 吉隆坡場、泰國 BL 的 DMD 應援、SEVENTEEN Hoshi；另一邊是 #SPM2026 同 Warren Buffett，Zelda、Pokémon 都有人在聊 ( ˘ω˘ )\ndigest 已更新：/home/rin/AI/news/digest.json"
- },
- {
-  "job": "Samsung 監控",
-  "ts": 1796212377,
-  "text": "✅ *補貨了*：27\" Essential Monitor G3 G31H（LS27HG310EEXXS）RM 420.00"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +63,6 @@
   "job": "pending review nightly",
   "ts": 1796154515,
   "text": "本輪記憶佇列處理完成：\n\n- 寫入 2 條：生圖主線改成 SDXL（bigLust16 加 Asian Beauty XL 臉 LoRA 0.9，Z-Image 退為備用）；出圖標準補上「網紅臉美女、不要路人臉、不偏西方、手只能不入鏡」。\n- 另外同步：主機那條補上 ComfyUI 在 desktop-akpf18q，並壓掉三句同義話換空間。\n- 丟掉 7 條：5 條是同一件事的舊版本或斷句（還把 Z-Image 當主線、修手說法互相矛盾），1 條重複，1 條想刪掉「CeX 原版頁不准改」這種規則——不動。\n- 水位：記憶 97%（2,142/2,200），你的人設檔 99%（1,374/1,375，已滿，下次寫入前得先合併一條）。\n- 佇列已清空，pending_sweep 跑完畢。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796139355,
-  "text": "今天改了 2 個 skill，共 3 條：\n\n- **hermes-runtime-ops** 1 條：快取裡沒有的 key ≠ vault 沒有——先跑 `hermes secrets bitwarden sync` 刷新 `bws_cache.json`，才可以說「讀不到」（今天 Civitai key 明明在，我卻報拿不到，被你罵）。\n- **comfyui** 2 條：`SKILL.md` ——他問「哪支／最大／有沒有現成」時，答案只從本機兩個 models 目錄＋`models-inventory.md` 挑（今天把「最大」當成待下載清單最大，抓錯支）；`references/z-image-realism.md` ——人物／身體 LoRA 會連臉一起帶進，疊上去臉變就是它蓋掉 xhs888，先定臉再壓身體，回報要主動講臉有沒有變。"
  },
  {
   "job": "記憶審計",
