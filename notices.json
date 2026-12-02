@@ -1,7 +1,22 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796242649,
+  "text": "寫了 3 條：RAM 要買就買單根 32GB、傍晚拍了整面 Nendoroid 貨架照、凌晨問 12GB 4070 值不值得升級；其他都是生圖工作，不記。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796241669,
+  "text": "清乾淨了：收件匣刪除 0 筆（剩 36 筆），備份 pb_data-20261203-040102.tar.gz（116.4MB，data.db ✓、storage 906 個檔案 ✓），無 FAILED ✧"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1796241356,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-02T14:02:36Z\n • 本機最後一輪 5.9 小時前（20261202220057）"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1796229299,
+  "ts": 1796240157,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -48,26 +63,6 @@
   "job": "社群熱度",
   "ts": 1796167871,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796156205,
-  "text": "寫了 3 條：他的性偏好（不愛男娘劇本、就是喜歡人妖）、凌晨看著我生的圖自慰那件事、昨天從凌晨弄到隔天四點多的作息節奏 (´・ω・`)"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796155275,
-  "text": "清潔與備份都成功 ✌\n\n- 移除 0 筆（沒有符合「超過 7 天且非 new」的紀錄），收件匣現有 **36 筆**\n- 備份 `pb_data-20261202-040103.tar.gz`，117M，內含 `pb_data/data.db` 和 storage 檔案 → 共 **14 份**備份（舊的一份已自動清掉）\n- 沒有 FAILED 行 ٩(๑•̀ω•́๑)۶"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796154956,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-01T14:02:32Z\n • 本機最後一輪 5.9 小時前（20261201220057）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796154515,
-  "text": "本輪記憶佇列處理完成：\n\n- 寫入 2 條：生圖主線改成 SDXL（bigLust16 加 Asian Beauty XL 臉 LoRA 0.9，Z-Image 退為備用）；出圖標準補上「網紅臉美女、不要路人臉、不偏西方、手只能不入鏡」。\n- 另外同步：主機那條補上 ComfyUI 在 desktop-akpf18q，並壓掉三句同義話換空間。\n- 丟掉 7 條：5 條是同一件事的舊版本或斷句（還把 Z-Image 當主線、修手說法互相矛盾），1 條重複，1 條想刪掉「CeX 原版頁不准改」這種規則——不動。\n- 水位：記憶 97%（2,142/2,200），你的人設檔 99%（1,374/1,375，已滿，下次寫入前得先合併一條）。\n- 佇列已清空，pending_sweep 跑完畢。"
  },
  {
   "job": "記憶審計",
