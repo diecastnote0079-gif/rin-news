@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T01:23:05+08:00",
- "count": 188,
+ "updated": "2026-12-03T05:27:24+08:00",
+ "count": 187,
  "items": [
   {
    "cat": "game",
@@ -36,11 +36,35 @@
   },
   {
    "cat": "game",
+   "title": "Dan Houser 新作由 Smilegate 發行，未定名 AAA 開放世界",
+   "note": "GTA 之父 Dan Houser 的 Absurd Ventures 首款大作，諷刺題材開放世界動作冒險，平台與日期全部未定",
+   "source": "Gematsu",
+   "ts": 1796222114,
+   "added": "2026-12-03T05:27:24+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《Pokemon Pokopia》擴充票第 2 彈",
    "note": "「閃耀裝飾」公布新功能與 3.0.0 版更新細節，慢活建設本繼續加內容。",
    "source": "Gematsu",
    "ts": 1796221316,
    "added": "2026-12-02T23:19:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Pokemon Pokopia》擴充票第2彈「閃耀裝飾」",
+   "note": "公布新裝飾與功能細節，同步釋出 3.0.0 版本更新內容",
+   "source": "Gematsu",
+   "ts": 1796221316,
+   "added": "2026-12-03T05:27:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《GTA6》12 種結局條件整理",
+   "note": "主線第五章「Top of the World Ma」收尾，攻略列出已知 12 個結局與觸發條件",
+   "source": "4Gamers",
+   "ts": 1796220289,
+   "added": "2026-12-03T05:27:24+08:00"
   },
   {
    "cat": "game",
@@ -1473,38 +1497,6 @@
    "source": "4Gamers",
    "ts": 1795644000,
    "added": "2026-11-26T08:36:08+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Mello & Omega》放置採礦＋鍛造工房遊戲 2027 春上 Steam",
-   "note": "少女鐵匠 Mello 與機器人 Omega：挖礦→打武器→賣冒險者，四層共 91 種升級，後期解鎖助手機器人自動生產，人不動生意照跑。",
-   "source": "Gematsu",
-   "ts": 1795633213,
-   "added": "2026-11-26T04:30:16+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Yooka-Laylee》確定版 12/15 登 PS5／Switch 2",
-   "note": "2019 年橫向平台作加強版，PS5 支援 4K 120fps、Switch 2 有 120fps 模式，加收兩張管弦樂原聲與 DLC；舊玩家免費升級。",
-   "source": "Gematsu",
-   "ts": 1795626910,
-   "added": "2026-11-26T02:27:17+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Rayman Legends Retold》故事預告曝光",
-   "note": "Ubisoft 重製版新增第六國度與四首音樂關卡，PS5／Xbox／Switch 2／PC 12/3 同日發售。",
-   "source": "Gematsu",
-   "ts": 1795626305,
-   "added": "2026-11-26T02:27:17+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "PS Plus 12 月免費遊戲公布",
-   "note": "12/1 起 Essential 會員可領《東尼霍克 3+4》《七龍珠 XV2》《Amnesia: The Bunker》，XV2 二手價要留意。",
-   "source": "Gematsu",
-   "ts": 1795624358,
-   "added": "2026-11-26T02:27:17+08:00"
   }
  ]
 }
