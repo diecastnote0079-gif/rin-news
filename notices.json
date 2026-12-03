@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796258129,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-03 00:31 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・FIFA 15（PS4: R2 ENG）　售RM25／回RM6"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796257933,
+  "text": "健康檢查：20261203083029（範圍 web，78693 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78693（與上次 78692 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78693 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261202220057 → 20261203083029）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796256661,
+  "text": "【⚡ 建議動手】（只建議，沒動你的機器）\n・把 Hermes 升級到 v0.23.5，約 15 分鐘，另加重啟 gateway；你講一聲我就做。這版把 v0.23.4 之後約 338 個 PR 打包成穩定補丁，gateway 閒置對話會在背景自動壓縮，我的 read_file 也能直接讀檔尾、列目錄；你 Telegram 長對話比較不容易爆 context。\n・裝 android-pilot 插件（v0.1.2，約 10 分鐘）：把你的 ROG 5s 從手寫 adb 腳本，變成 Hermes 內建工具，固定一台裝置走 Tailscale，省掉重開機後還要跑 tcpip 5555 重連那步。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796256189,
+  "text": "📅 2026-12-03（四）｜AI＋新奇日報\n\n【⚡ 建議動手】（只建議，沒動你的機器）\n・登 Hermes 到 v0.23.5，約 15 分鐘＋重啟 gateway，你講一聲我做——這版把 v0.23.4 之後約 338 個 PR 打包成穩定補丁，gateway 閒置對話會在背景自動壓縮，我的 read_file 也能直接讀檔尾、列目錄，你 Telegram 長對話比較不容易爆 context。\n・裝 android-pilot 插件（v0.1.2，約 10 分鐘）：把你的 ROG 5s 從手寫 adb 腳本，變成 Hermes 內建工具，固定一台裝置走 Tailscale，省掉重開機後還要跑 tcpip 5555 重連那步。\n\n【第一節｜AI 工具】\n1. Hermes Agent v0.23.5：把 11 月中以來約 338 個 PR 整理成一個穩定補丁版。\n　→ 對我們：release 頁明說這批細節要等 v0.24.0 才寫，能看到的具體條目是 OSC 7577 對話續接、gateway 閒置對話背景壓縮、read_file 負 offset 讀檔尾／列目錄、插件 OAuth 可固定 redirect URI——都跟我們的 Telegram 與長對話直接相關。\n　→ 結論：值得升。\n2. OpenCode v2.4.3：桌面版把「Automations」的排程、事件觸發收進側欄，工具層把 read 改成回傳整行、grep 輸出上限 50KB。\n　→ 對我們：我們只用它的模型 API（opencode-go），不用它的客戶端，也不必跟這些介面改動。\n　→ 結論：觀察就好。\n3. Claude Code 2.1.332／Codex 0.173.0：Claude 讓 MCP server 提供的 skill 進 `/` 選單（beta），Codex 讓 MCP 連線預設共用、npm 套件縮小。\n　→ 對我們：兩支 CLI 我們都沒在用，改動碰不到現有系統。\n　→ 結論：不用管。\n4. CLI-Anything（HKUDS，69.9k★）：把桌面軟體逐個包成 CLI，讓 agent 直接操作，已有 QGIS、AdGuard Home、3MF 等 harness。\n　→ 對我們：方向對——CeX 頁面、相簿、庫存工具若包成 CLI 我就能直接叫；但一個 app 一份 harness，得有人寫、有人顧。\n　→ 結論：觀察就好（你有想包的工具再說）。\n\n【第二節｜🔧 新奇專案】\n・YouTube Ad Punisher（348★，MIT）：偵測到廣告就整頁重載，再跳回原本時間點，順便記下你看過幾次廣告。\n　→ 有趣在：它不是擋廣告，而是「懲罰」廣告——每次廣告都逼 YouTube 重送一次頁面，作者還做了 Safari 轉檔教學；代價是耗流量，要配 uBloc"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796254259,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796251016,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -25,11 +50,6 @@
   "text": "今天改了 2 個 skill，共 3 條：\n\n- **comfyui** 2 條：`SKILL.md` 交付習慣 —— 他問「這種圖怎麼出」先把角色／造型 tag 寫進 prompt 生一張成品，同方向連問兩三次就是打槍；`references/sdxl-line.md` 固定流程加第 0 步 —— 姿勢先寫死（鏡頭、身體朝向、雙手落點、雙腿角度），情緒詞不算姿勢，壓不住就上骨架＋ControlNet (๑•̀ㅂ•́)✧\n- **figure-prices** 1 條：貨架照流程 —— 回報先寫「N 張照片、去重後 M 個編號」，整張表（約 1,600 列）一次讀完再開口，只抓一段就下結論會被「都看完，不可能那麼少」打回。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796222157,
-  "text": "🎮 <b>CeX 遊戲</b>（12-02 14:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
   "job": "cex 2h",
   "ts": 1796220163,
   "text": "健康檢查：20261202220057（範圍 web，78692 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78692（與上次 78685 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78692 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202200057 → 20261202220057）\n\n全部正常"
@@ -43,26 +63,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796173262,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 61 → 63 件\n📈 Luffy SEC-SP EB04-061\n   A ¥1,080,000 → ¥1,070,000\n   PSA10 ¥1,490,000 → ¥1,460,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796171553,
-  "text": "健康檢查：20261202083057（範圍 web，78626 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78626（與上次 78625 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78626 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261201220057 → 20261202083057）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796170264,
-  "text": "⚡ 建議動手\n① BEN3 去背：`pip install git+https://github.com/PramaLLC/BEN3`，抓 PramaLLC/BEN3 權重跑 CUDA，10 分鐘 → 商品照／遊戲封面一鍵去背，省你每次摳圖（MIT，但公開版不含官方那個 fusion 網路，效果比網頁 demo 弱；顯存沒寫，8GB 要實測）\n② 其他今天沒有要動的，不用為 canary 小修重啟任何東西 ʕ•ᴥ•ʔ"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796169745,
-  "text": "⚡ 建議動手\n① BEN3 去背：`pip install git+https://github.com/PramaLLC/BEN3`，抓 PramaLLC/BEN3 權重跑 CUDA，10 分鐘 → 商品照／遊戲封面一鍵去背，省你每次摳圖（MIT，但公開版不含官方那個 fusion 網路，效果比網頁 demo 弱；顯存沒寫，8GB 要實測）\n② 其他今天沒有要動的，不用為 canary 小修重啟任何東西 ʕ•ᴥ•ʔ\n\n第一節｜AI 工具\n・Hermes Agent v0.23.5 canary（12/1）：自動維護會清掉卡住的空 session、Kanban 併發上限改成即時重讀，其餘是插件目錄新增（android-pilot、prompt-stash 等）→ 沒有影響我們的地方，觀察就好\n・OpenCode v2.4.3：Desktop 多了 Automations 面板（看／暫停／刪排程），順手修了 grep 輸出 50KB 上限、edit 一次取代全部匹配 → 我們只借它的模型通道，用不到這層 UI，可以不管\n・Codex 0.174.0-alpha.x：一天連發五個 alpha，release notes 只有「Release 0.174.0-alpha.NN」一行 → 有新版本，細節未取得，別跟\n・Ai2 Olmicro：275M–2.7B 小模型系列，5 層裡 4 層用循環結構換掉 attention、KV cache 固定大小，64K context → 小到能塞 rin-box 的 CPU，但我們沒有本地推理需求，觀察就好\n\n第二節｜🔧 新奇專案\n・autoclip（GitHub trending）：開源版 OpusClip，丟一條長片或直播回放，它自己找精華、加字幕、出封面，還能當 MCP server 給 agent 叫。玩法少見在「剪片工具本身就是 agent 的手」，可以拿來餵我們的 reel。\n・CLI-Anything（HKUDS）：把任何有 codebase 的軟體包成 agent 能直接呼叫的 CLI，裡面已經有 comfyui、blender、kdenlive、obs 的 harness。不是給人點的介面，是給 agent 開的開關，這條路比 MCP 粗暴但通用。\n・miniMind：兩小時、約 3 塊人民幣，從零訓一個 64M 小模型，預訓練到 DPO/GRPO 全部 PyTorch 原生、沒有黑盒框架。少見在它真的讓你在自己顯卡上把「訓練」從頭跑完一次，3070 Ti 就夠。"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796167871,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2971▲ 902💬] Astra can read and write weights to improve Qwen\n    https://rikiyat.github.io/blog/weight-space-programming/\n 4. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
