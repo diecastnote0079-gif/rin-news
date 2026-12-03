@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796258129,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-03 00:31 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・FIFA 15（PS4: R2 ENG）　售RM25／回RM6"
+  "ts": 1796265330,
+  "text": "🎮 <b>CeX 遊戲</b>（12-03 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796263328,
+  "text": "健康檢查：20261203100029（範圍 web，78693 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78693（與上次 78693 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78693 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261203083029 → 20261203100029）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796261848,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796259635,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 62 → 63 件\n   最低在售 ¥53,900 → ¥53,700\n📈 3rd Anniversary Set — CHINA\n   在售 63 → 71 件\n   最低在售 ¥38,450 → ¥38,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,570,000 → ¥2,580,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,460,000 → ¥1,450,000"
  },
  {
   "job": "cex 0830",
@@ -25,11 +40,6 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796251016,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "生活記錄",
   "ts": 1796242649,
   "text": "寫了 3 條：RAM 要買就買單根 32GB、傍晚拍了整面 Nendoroid 貨架照、凌晨問 12GB 4070 值不值得升級；其他都是生圖工作，不記。"
@@ -50,19 +60,9 @@
   "text": "今天改了 2 個 skill，共 3 條：\n\n- **comfyui** 2 條：`SKILL.md` 交付習慣 —— 他問「這種圖怎麼出」先把角色／造型 tag 寫進 prompt 生一張成品，同方向連問兩三次就是打槍；`references/sdxl-line.md` 固定流程加第 0 步 —— 姿勢先寫死（鏡頭、身體朝向、雙手落點、雙腿角度），情緒詞不算姿勢，壓不住就上骨架＋ControlNet (๑•̀ㅂ•́)✧\n- **figure-prices** 1 條：貨架照流程 —— 回報先寫「N 張照片、去重後 M 個編號」，整張表（約 1,600 列）一次讀完再開口，只抓一段就下結論會被「都看完，不可能那麼少」打回。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1796220163,
-  "text": "健康檢查：20261202220057（範圍 web，78692 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78692（與上次 78685 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78692 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261202200057 → 20261202220057）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796212943,
   "text": "📰 今天值得看的\n・GTA6 熱潮下，Steam 11 月營收首次同比下滑\n・遊戲多到爆，Valve 取消這屆 Steam Next Fest\n・Amazon 開源 1.1 兆參數 Ergo，嗆美國最強\n・南韓 12/15 全國免費 AI，連報稅都能代辦\n・反貪會立案查本地導航 App TuJu\n・LEGO 出 $150《沙丘》沙蟲擺設\n🔥 今天在討論\n大馬熱搜半邊是追星：BTS 吉隆坡場、泰國 BL 的 DMD 應援、SEVENTEEN Hoshi；另一邊是 #SPM2026 同 Warren Buffett，Zelda、Pokémon 都有人在聊 ( ˘ω˘ )\ndigest 已更新：/home/rin/AI/news/digest.json"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796173262,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 61 → 63 件\n📈 Luffy SEC-SP EB04-061\n   A ¥1,080,000 → ¥1,070,000\n   PSA10 ¥1,490,000 → ¥1,460,000"
  },
  {
   "job": "記憶審計",
