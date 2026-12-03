@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796294428,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1796294129,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-03 10:01 UTC）\n\n<b>NEW 1 件</b>\n・Pokemon Legends: Z-A + Mega Dimension - Nintendo Switch 2 Edition（Switch 2: R2 ENG）　RM300／回RM150\n\n<b>RESTOCK 其餘 2 件</b>\n・Alone in the Dark: Inferno（PS3: R3 ENG）　售RM60／回RM19\n・F1 2016（PS4: R3 ENG）　售RM100／回RM50"
+  "ts": 1796301330,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-03 12:01 UTC）\n\n<b>NEW 3 件</b>\n・Coffee Talk Tokyo（PS5: R3 ENG）　RM100／回RM50\n・Gal Guardians: Servants of the Dark（PS5: R3 CHI）　RM100／回RM50\n・Noctuary（PS5: R3 CHI）　RM160／回RM80\n\n<b>RESTOCK 其餘 2 件</b>\n・Momotaro Dentetsu: Showa, Heisei, Reiwa mo Teiban!（Switch: R3 CHI）　售RM200／回RM100\n・Rabbids: Party of Legends（PS4: R2 ENG）　售RM130／回RM65"
  },
  {
   "job": "cex 2h",
-  "ts": 1796292131,
-  "text": "健康檢查：20261203180029（範圍 web，78734 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78734（與上次 78717 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78734 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261203160029 → 20261203180029）\n\n全部正常"
+  "ts": 1796299330,
+  "text": "健康檢查：20261203200030（範圍 web，78750 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78750（與上次 78734 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78750 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261203180029 → 20261203200030）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796299286,
+  "text": "📰 今天值得看的\n・德國玩家連署，要任天堂每款遊戲都出實體卡\n・1.4萬件遊戲藏品整批拍賣，競標喊到1億美元\n・GTA6成史上評分最高遊戲，擠下時之笛\n・卡比新作定2027/3/4，同步出Joy-Con\n・黏土人一次公開初音、P5、咒術新作與再販\n・Amazon開源1.1兆參數模型Ergo，便宜又快\n\n🔥 今天在討論\n泰國兩對 BL CP 開演唱會、韓團 Jungkook 和 Jimin、Jin 刷整晚；另一邊是英超足球、聖誕和 Spotify 年度回顧洗版，Luffy 也上榜。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`，其中 6 條與上文逐條對應，link 全部取自 items.json。（今天 getdaytrends 的 class 從 `trend-link` 改成 `string`，我改用表格列解析，抓到 50 條。）"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796294428,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1796225644,
   "text": "今天改了 2 個 skill，共 3 條：\n\n- **comfyui** 2 條：`SKILL.md` 交付習慣 —— 他問「這種圖怎麼出」先把角色／造型 tag 寫進 prompt 生一張成品，同方向連問兩三次就是打槍；`references/sdxl-line.md` 固定流程加第 0 步 —— 姿勢先寫死（鏡頭、身體朝向、雙手落點、雙腿角度），情緒詞不算姿勢，壓不住就上骨架＋ControlNet (๑•̀ㅂ•́)✧\n- **figure-prices** 1 條：貨架照流程 —— 回報先寫「N 張照片、去重後 M 個編號」，整張表（約 1,600 列）一次讀完再開口，只抓一段就下結論會被「都看完，不可能那麼少」打回。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796212943,
-  "text": "📰 今天值得看的\n・GTA6 熱潮下，Steam 11 月營收首次同比下滑\n・遊戲多到爆，Valve 取消這屆 Steam Next Fest\n・Amazon 開源 1.1 兆參數 Ergo，嗆美國最強\n・南韓 12/15 全國免費 AI，連報稅都能代辦\n・反貪會立案查本地導航 App TuJu\n・LEGO 出 $150《沙丘》沙蟲擺設\n🔥 今天在討論\n大馬熱搜半邊是追星：BTS 吉隆坡場、泰國 BL 的 DMD 應援、SEVENTEEN Hoshi；另一邊是 #SPM2026 同 Warren Buffett，Zelda、Pokémon 都有人在聊 ( ˘ω˘ )\ndigest 已更新：/home/rin/AI/news/digest.json"
  },
  {
   "job": "記憶審計",
