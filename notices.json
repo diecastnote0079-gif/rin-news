@@ -1,7 +1,27 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796328995,
+  "text": "寫了 2 條：作息（12-03 凌晨調圖到早上八點、下午近兩點才回，日夜顛倒）、代購態度（專輯改單後「錢給了代購自己想」，付了就不追）。專輯訂單本身 12-03 已由 #125 記過，沒重複。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796328044,
+  "text": "2026-12-04 的維護已跑完，各步驟都成功，沒有 FAILED：收件匣清理移除 0 筆，剩 36 筆；備份是 pb_data-20261204-040033.tar.gz，117MB，裡面包含 data.db 與 906 個 storage 檔案，舊的 11-20 那份已刪，總共保留 14 份。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1796327728,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-03T14:02:02Z\n • 本機最後一輪 5.9 小時前（20261203220029）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1796327430,
+  "text": "落了 2 條：生圖線改成「照片線 Z-Image Turbo／動漫線 AniSee-V2-Aesthetic」取代已過時的 SDXL 主線，並補「Qwen-Edit 轉真人跑不動」。 丟了 5 條：BrownDust 2 無實證（紀錄還停在他 11-30 說不折騰掛機遊戲）、3 條同一個 desktopＲＡＭ 規格的互相重複版、1 條會把 approve.once 寫法改差的。 記憶水位 95%（2,097/2,200），順手壓縮了 delegate 與許可邊界兩條(´･ω･`)"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1796316148,
+  "ts": 1796327008,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -48,21 +68,6 @@
   "job": "社群熱度",
   "ts": 1796254259,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796242649,
-  "text": "寫了 3 條：RAM 要買就買單根 32GB、傍晚拍了整面 Nendoroid 貨架照、凌晨問 12GB 4070 值不值得升級；其他都是生圖工作，不記。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796241669,
-  "text": "清乾淨了：收件匣刪除 0 筆（剩 36 筆），備份 pb_data-20261203-040102.tar.gz（116.4MB，data.db ✓、storage 906 個檔案 ✓），無 FAILED ✧"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796241356,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-02T14:02:36Z\n • 本機最後一輪 5.9 小時前（20261202220057）"
  },
  {
   "job": "記憶審計",
