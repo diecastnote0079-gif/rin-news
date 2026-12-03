@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T11:35:06+08:00",
- "count": 187,
+ "updated": "2026-12-03T13:37:34+08:00",
+ "count": 186,
  "items": [
+  {
+   "cat": "tech",
+   "title": "舊款 AirPods Pro 解鎖自訂等化器",
+   "note": "秋季韌體更新默默下放，不用換新耳機就能自己調 EQ",
+   "source": "電腦王阿達",
+   "ts": 1796273958,
+   "added": "2026-12-03T13:37:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "itch.io 接手二月新品節 宣布拒收 AI 垃圾",
+   "note": "Valve 取消 Steam 新品節後，itch.io 直接在同月份自己辦試玩節，還明講不收 AI 生成的東西",
+   "source": "4Gamers",
+   "ts": 1796271891,
+   "added": "2026-12-03T13:37:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《D1AL+ogue : Hardwire》Steam 頁面上線",
+   "note": "賽博龐克維修解謎續作，八位客人、靠聞味道調香解謎，韓國四人團隊做、日本 Alliance Arts 發行",
+   "source": "4Gamers",
+   "ts": 1796271090,
+   "added": "2026-12-03T13:37:34+08:00"
+  },
   {
    "cat": "game",
    "title": "《GTA6》PC 盜版狂吃 73GB 記憶體",
@@ -1465,38 +1489,6 @@
    "source": "巴哈 GNN",
    "ts": 1795668748,
    "added": "2026-11-26T14:44:25+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Nothing 新款 AI 耳機 Ear (note) 12/8 亮相",
-   "note": "發表前先放細節：主打錄音、轉錄、自動生成摘要，等於把 AI 助理塞進耳機。",
-   "source": "科技新報",
-   "ts": 1795665622,
-   "added": "2026-11-26T12:42:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《沒有屍體，就沒有問題！》四人藏屍派對登 Steam",
-   "note": "3 名嫌犯聯手搬運藏匿屍體、對抗 1 名警察的 4 人非對稱派對作，今天在 Steam 上架。",
-   "source": "4Gamers",
-   "ts": 1795664645,
-   "added": "2026-11-26T12:42:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《GTA6》讓十年前的歌串流暴漲 940%",
-   "note": "Spotify 給 IGN 的數據：Carly Rae Jepsen 的 Run Away With Me 十年舊歌收聽成長 940%，遊戲上市前月聽眾已 2,900 萬。",
-   "source": "4Gamers",
-   "ts": 1795663895,
-   "added": "2026-11-26T12:42:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Funghi Days 宣布推出主機新作",
-   "note": "SUCCESS 的《滑菇》系列紀念企劃，只公布名字，平台與發售日都還沒講。",
-   "source": "Gematsu",
-   "ts": 1795663348,
-   "added": "2026-11-26T12:42:12+08:00"
   }
  ]
 }
