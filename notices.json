@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796337868,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1796328995,
   "text": "寫了 2 條：作息（12-03 凌晨調圖到早上八點、下午近兩點才回，日夜顛倒）、代購態度（專輯改單後「錢給了代購自己想」，付了就不追）。專輯訂單本身 12-03 已由 #125 記過，沒重複。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1796327430,
   "text": "落了 2 條：生圖線改成「照片線 Z-Image Turbo／動漫線 AniSee-V2-Aesthetic」取代已過時的 SDXL 主線，並補「Qwen-Edit 轉真人跑不動」。 丟了 5 條：BrownDust 2 無實證（紀錄還停在他 11-30 說不折騰掛機遊戲）、3 條同一個 desktopＲＡＭ 規格的互相重複版、1 條會把 approve.once 寫法改差的。 記憶水位 95%（2,097/2,200），順手壓縮了 delegate 與許可邊界兩條(´･ω･`)"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796327008,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
