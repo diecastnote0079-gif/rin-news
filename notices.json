@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796344529,
+  "text": "🎮 <b>CeX 遊戲</b>（12-04 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796344329,
+  "text": "健康檢查：20261204083029（範圍 web，78765 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78765（與上次 78762 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78765 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261203220029 → 20261204083029）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796343033,
+  "text": "⚡ 建議動手\n・補 kernel：CVE-2026-139281，IPv6 conntrack 可被特製封包繞過防火牆（Red Hat 評 9.1，Ubuntu 評 6.9、仍在評估回補）。跑 `sudo apt update && sudo apt full-upgrade`，約 10 分鐘＋重開機；rin-box 有 SMB／:8790 對外，鎖有洞就補。\n・`hermes update` 上 v0.23.6，5 分鐘；排程結果之後能在 cron Inbox 直接續跑，`/usage` 會告訴你快取是冷是熱。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796342550,
+  "text": "📅 12/04 AI 工具＋新奇專案日報\n\n⚡ 建議動手\n・補 kernel：CVE-2026-139281，IPv6 conntrack 可被特製封包繞過防火牆（Red Hat 評 9.1，Ubuntu 評 6.9、仍在評估回補）。跑 `sudo apt update && sudo apt full-upgrade`，約 10 分鐘＋重開機；rin-box 有 SMB／:8790 對外，鎖有洞就補。\n・`hermes update` 上 v0.23.6，5 分鐘；排程結果之後能在 cron Inbox 直接續跑，`/usage` 會告訴你快取是冷是熱。\n\n第一節｜AI 工具\n1. Hermes Agent v0.23.6（12/1）＝把 v0.23.5 之後 586 個 PR 收成的穩定版。\n2. 對我們有用的是桌面／網頁的 cron Inbox（排程結果可就地續跑）與 `/usage` 顯示 prompt cache 冷熱＋剩餘時間；Feishu／QQ／釘釘／微信改插件（不影響 Telegram），ByteRover／RetainDB 記憶供應商移除。\n3. 值得試，升上去。\n\n1. AutoClip＝本地版 OpusClip，長片自動切短片，順出字幕、封面、發布文案，還能當 MCP server。\n2. 我們的 reels 是官方預告短片直拼，手上沒有長片可切，除非哪天要剪直播存檔。\n3. 觀察就好。\n\n1. MiniMax-M4＝原生多模態的開源 MoE，主打長流程 coding／agent 任務。\n2. README 寫權重「即將釋出」，而且 8GB 的 3070 Ti 根本放不下，只能走它家 API。\n3. 觀察就好。\n\n1. Claude Code 2.1.336＝大半是企業 Admin Console（hooks／SSO／Bedrock 連線）的更新。\n2. 剩下是大型 repo 的卡頓修復（超大 diff 凍結、worktree 離不開）；我們不用 Claude Code 也不用 Anthropic。\n3. 不用管。\n\n第二節｜🔧 新奇專案\n・Laravel for COBOL＝有人真的用 COBOL 寫了一套 Laravel 風格框架，`./cobtisan serve` 就能開網站。\n　好玩在它很認真：程式碼要守 8–72 欄、關鍵字全大寫，README 自己承認是諷刺專案。\n\n・Microsoft FreeHand＝極簡 agent harness，200 字 prompt、只給一個 bash 工具、context 由模型自己改一個檔。\n　有趣在它把「harness 該幫模型做多少決定」整條反過來，12/3 才發 v0.1.0，宣稱比 Codex／Claude Code 更省更準（自家測試）。\n\n・minimind＝兩小時從零訓一隻"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796340634,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796337868,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -30,11 +55,6 @@
   "text": "改了 2 個 skill，共 4 條：\n\n**comfyui（3 條）**\n- 同一張卡一次只跑一條線，換線前先清 ComfyUI 隊列（今天 AniSee 被 Z-Image 插隊卡住）\n- 交圖前先列出產出目錄確認實際檔名（今天憑命名規則猜，害你去錯資料夾）\n- 做法不確定先搜攻略／官方範本，不要自己換 seed 硬試（你今天講了兩次）\n\n**windows-remote-admin（1 條）**\n- SSH 起 GUI exe 回 `0xC0000409` 就是 session 0，停手叫他雙擊，不要重試、不要查程式\n\n價格那兩條（搜尋摘要容量、WMI 插槽數）skill 裡已經有了，沒重寫 (｡•̀ᴗ-)"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796308528,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-03 14:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・F1 2020（PS4: R3 ENG）　售RM90／回RM45"
- },
- {
   "job": "cex 2h",
   "ts": 1796306530,
   "text": "健康檢查：20261203220029（範圍 web，78762 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78762（與上次 78750 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78762 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261203200030 → 20261203220029）\n\n全部正常"
@@ -48,26 +68,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796259635,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 62 → 63 件\n   最低在售 ¥53,900 → ¥53,700\n📈 3rd Anniversary Set — CHINA\n   在售 63 → 71 件\n   最低在售 ¥38,450 → ¥38,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,570,000 → ¥2,580,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,460,000 → ¥1,450,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796257933,
-  "text": "健康檢查：20261203083029（範圍 web，78693 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78693（與上次 78692 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78693 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261202220057 → 20261203083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796256661,
-  "text": "【⚡ 建議動手】（只建議，沒動你的機器）\n・把 Hermes 升級到 v0.23.5，約 15 分鐘，另加重啟 gateway；你講一聲我就做。這版把 v0.23.4 之後約 338 個 PR 打包成穩定補丁，gateway 閒置對話會在背景自動壓縮，我的 read_file 也能直接讀檔尾、列目錄；你 Telegram 長對話比較不容易爆 context。\n・裝 android-pilot 插件（v0.1.2，約 10 分鐘）：把你的 ROG 5s 從手寫 adb 腳本，變成 Hermes 內建工具，固定一台裝置走 Tailscale，省掉重開機後還要跑 tcpip 5555 重連那步。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796256189,
-  "text": "📅 2026-12-03（四）｜AI＋新奇日報\n\n【⚡ 建議動手】（只建議，沒動你的機器）\n・登 Hermes 到 v0.23.5，約 15 分鐘＋重啟 gateway，你講一聲我做——這版把 v0.23.4 之後約 338 個 PR 打包成穩定補丁，gateway 閒置對話會在背景自動壓縮，我的 read_file 也能直接讀檔尾、列目錄，你 Telegram 長對話比較不容易爆 context。\n・裝 android-pilot 插件（v0.1.2，約 10 分鐘）：把你的 ROG 5s 從手寫 adb 腳本，變成 Hermes 內建工具，固定一台裝置走 Tailscale，省掉重開機後還要跑 tcpip 5555 重連那步。\n\n【第一節｜AI 工具】\n1. Hermes Agent v0.23.5：把 11 月中以來約 338 個 PR 整理成一個穩定補丁版。\n　→ 對我們：release 頁明說這批細節要等 v0.24.0 才寫，能看到的具體條目是 OSC 7577 對話續接、gateway 閒置對話背景壓縮、read_file 負 offset 讀檔尾／列目錄、插件 OAuth 可固定 redirect URI——都跟我們的 Telegram 與長對話直接相關。\n　→ 結論：值得升。\n2. OpenCode v2.4.3：桌面版把「Automations」的排程、事件觸發收進側欄，工具層把 read 改成回傳整行、grep 輸出上限 50KB。\n　→ 對我們：我們只用它的模型 API（opencode-go），不用它的客戶端，也不必跟這些介面改動。\n　→ 結論：觀察就好。\n3. Claude Code 2.1.332／Codex 0.173.0：Claude 讓 MCP server 提供的 skill 進 `/` 選單（beta），Codex 讓 MCP 連線預設共用、npm 套件縮小。\n　→ 對我們：兩支 CLI 我們都沒在用，改動碰不到現有系統。\n　→ 結論：不用管。\n4. CLI-Anything（HKUDS，69.9k★）：把桌面軟體逐個包成 CLI，讓 agent 直接操作，已有 QGIS、AdGuard Home、3MF 等 harness。\n　→ 對我們：方向對——CeX 頁面、相簿、庫存工具若包成 CLI 我就能直接叫；但一個 app 一份 harness，得有人寫、有人顧。\n　→ 結論：觀察就好（你有想包的工具再說）。\n\n【第二節｜🔧 新奇專案】\n・YouTube Ad Punisher（348★，MIT）：偵測到廣告就整頁重載，再跳回原本時間點，順便記下你看過幾次廣告。\n　→ 有趣在：它不是擋廣告，而是「懲罰」廣告——每次廣告都逼 YouTube 重送一次頁面，作者還做了 Safari 轉檔教學；代價是耗流量，要配 uBloc"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796254259,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2133💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
