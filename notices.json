@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796381308,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "cex gaming digest",
+  "ts": 1796387730,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-04 12:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Legend Of Spyro: Dawn Of The Dragon（PS3: R2 ENG）　售RM150／回RM49\n・NBA 2K14（PS4: R2 ENG）　售RM25／回RM6"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796380529,
-  "text": "🎮 <b>CeX 遊戲</b>（12-04 10:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "job": "今日新聞",
+  "ts": 1796385750,
+  "text": "📰 今天值得看的\n・GTA6 旗幟牆遭舉報，內地直播收緊\n・G-EIGHT 開鑼，260 款獨立遊戲參展\n・JOJO 飆馬野郎聯名賽馬，等身馬可騎\n・SEED FREEDOM 一番くじ，新角首度立體化\n・Qwen4 首個開源模型，單卡可跑贏上代\n・Gemini 4 進搜尋 AI Mode\n\n🔥 今天在討論\n泰國 BL／GL 圈在刷好幾個新劇和 CP 活動，BTS Jin 生日、Jimin 和 Spotify Wrapped 也霸著幾個位；另一邊 Bitcoin 大跌跟 Cloudflare 也在熱搜上。\n\ndigest.json 已覆寫（/home/rin/AI/news/digest.json），六條同上面一一對應，link 全部核對過 items.json ✓"
  },
  {
   "job": "cex 2h",
-  "ts": 1796378529,
-  "text": "健康檢查：20261204180029（範圍 web，78794 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78794（與上次 78787 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78794 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261204160029 → 20261204180029）\n\n全部正常"
+  "ts": 1796385728,
+  "text": "健康檢查：20261204200029（範圍 web，78814 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78814（與上次 78794 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78814 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261204180029 → 20261204200029）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796381308,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796312018,
   "text": "改了 2 個 skill，共 4 條：\n\n**comfyui（3 條）**\n- 同一張卡一次只跑一條線，換線前先清 ComfyUI 隊列（今天 AniSee 被 Z-Image 插隊卡住）\n- 交圖前先列出產出目錄確認實際檔名（今天憑命名規則猜，害你去錯資料夾）\n- 做法不確定先搜攻略／官方範本，不要自己換 seed 硬試（你今天講了兩次）\n\n**windows-remote-admin（1 條）**\n- SSH 起 GUI exe 回 `0xC0000409` 就是 session 0，停手叫他雙擊，不要重試、不要查程式\n\n價格那兩條（搜尋摘要容量、WMI 插槽數）skill 裡已經有了，沒重寫 (｡•̀ᴗ-)"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796299286,
-  "text": "📰 今天值得看的\n・德國玩家連署，要任天堂每款遊戲都出實體卡\n・1.4萬件遊戲藏品整批拍賣，競標喊到1億美元\n・GTA6成史上評分最高遊戲，擠下時之笛\n・卡比新作定2027/3/4，同步出Joy-Con\n・黏土人一次公開初音、P5、咒術新作與再販\n・Amazon開源1.1兆參數模型Ergo，便宜又快\n\n🔥 今天在討論\n泰國兩對 BL CP 開演唱會、韓團 Jungkook 和 Jimin、Jin 刷整晚；另一邊是英超足球、聖誕和 Spotify 年度回顧洗版，Luffy 也上榜。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`，其中 6 條與上文逐條對應，link 全部取自 items.json。（今天 getdaytrends 的 class 從 `trend-link` 改成 `string`，我改用表格列解析，抓到 50 條。）"
  },
  {
   "job": "記憶審計",

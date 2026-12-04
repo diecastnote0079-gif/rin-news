@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T20:00:00+08:00",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T20:00:00+08:00",
   "items": [
     {
-      "text": "德國玩家連署，要任天堂每款遊戲都出實體卡",
-      "link": "https://www.4gamers.com.tw/news/detail/83714/german-game-collector-petitions-nintendo-to-release-physical-and-key-cards-for-every-game",
+      "text": "GTA6 旗幟牆遭舉報，內地直播收緊",
+      "link": "https://unwire.hk/2026/12/04/gta-6-flag-wall-china-livestream-review/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-flag-wall-china-livestream-review",
+      "source": "Unwire HK",
+      "ts": 1796381325
+    },
+    {
+      "text": "G-EIGHT 開鑼，260 款獨立遊戲參展",
+      "link": "https://game.udn.com/game/story/122089/9920869",
+      "source": "udn 遊戲角落",
+      "ts": 1796382222
+    },
+    {
+      "text": "JOJO 飆馬野郎聯名賽馬，等身馬可騎",
+      "link": "https://www.4gamers.com.tw/news/detail/83737/jojo-steel-ball-run-collab-with-jra-arima-kinen-2026-slow-dancer-valkyrie-horse-statues",
       "source": "4Gamers",
-      "ts": 1796293437
+      "ts": 1796375979
     },
     {
-      "text": "1.4萬件遊戲藏品整批拍賣，競標喊到1億美元",
-      "link": "https://www.4gamers.com.tw/news/detail/83712/gamestop-to-auction-off-the-game-informer-vault-collection",
-      "source": "4Gamers",
-      "ts": 1796293225
-    },
-    {
-      "text": "GTA6成史上評分最高遊戲，擠下時之笛",
-      "link": "https://www.4gamers.com.tw/news/detail/83708/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever",
-      "source": "4Gamers",
-      "ts": 1796285307
-    },
-    {
-      "text": "卡比新作定2027/3/4，同步出Joy-Con",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YMGVSbzZZajhOX2hnTS1LU29oSlVsUXI2cXNQX0RMVW9LZk5mU0lNaDJDeEZFNkFIWVNXTG9ZdEVJYnRqV3g4b1RJRFZpQjNQVkJGQlUtaXJwV0V0aW1nNG5QeURDZGRZejU2d3ZCLVZzVE0?oc=5",
-      "source": "Nintendo",
-      "ts": 1796192141
-    },
-    {
-      "text": "黏土人一次公開初音、P5、咒術新作與再販",
-      "link": "https://hobby.dengeki.com/event/3253636/",
+      "text": "SEED FREEDOM 一番くじ，新角首度立體化",
+      "link": "https://hobby.dengeki.com/news/3256815/",
       "source": "電撃Hobby",
-      "ts": 1796293800
+      "ts": 1796382000
     },
     {
-      "text": "Amazon開源1.1兆參數模型Ergo，便宜又快",
-      "link": "https://cyberq.tw/2026/12/02/amazon-launches-ergo-open-weights-model/",
-      "source": "CyberQ",
-      "ts": 1796172600
+      "text": "Qwen4 首個開源模型，單卡可跑贏上代",
+      "link": "https://www.kocpc.com.tw/archives/705752",
+      "source": "電腦王阿達",
+      "ts": 1796359902
+    },
+    {
+      "text": "Gemini 4 進搜尋 AI Mode",
+      "link": "https://www.kocpc.com.tw/archives/705894",
+      "source": "電腦王阿達",
+      "ts": 1796376311
     }
   ],
-  "discussion": "泰國兩對 BL CP 在開演唱會、韓團 Jungkook／Jimin／Jin 刷整晚，另一邊是英超足球、聖誕和 Spotify 年度回顧洗版，Luffy 也上榜。"
+  "discussion": "泰國 BL／GL 圈在刷好幾個新劇和 CP 活動，BTS Jin 生日、Jimin 和 Spotify Wrapped 也霸著幾個位；另一邊 Bitcoin 大跌跟 Cloudflare 也在熱搜上。"
 }
