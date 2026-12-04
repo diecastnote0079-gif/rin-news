@@ -147,7 +147,9 @@ def clean(s: str) -> str:
 def parse_date(s: str):
     if not s:
         return None
-    s = s.strip().replace("GMT", "+0000")
+    # 2026-12-04: iThome 的 pubDate 是 "2026-12-04  12:12:02"（雙空格、無時區）,
+    # strptime/fromisoformat 都會 None → 整天 12 條 ts=0 沉到頁尾。先壓成單空格。
+    s = " ".join(s.split()).replace("GMT", "+0000")
     for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%Y-%m-%dT%H:%M:%S%z",
                 "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d"):
         try:
