@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796403028,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1796398423,
+  "text": "改了 2 個 skill、共 3 條規則：\n\n- **comfyui**（`references/z-image-realism.md`）2 條：QC 清單加「布料變形」（內褲／裙邊／罩杯邊緣）；每批圖一律標明底模＋LoRA＋步數。\n- **purchase-value-check** 1 條：談 RAM 前先認哪一台（SER5 = SO-DIMM、桌機 = desktop DIMM），價格當場查、不報腦裡舊價，他拍過的規格照先翻。\n\n（LoRA 鎖臉失敗、「點名哪個模型就測哪個」兩條今天已當場寫進去，不重複。）"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1796394930,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-04 14:01 UTC）\n\n<b>NEW 1 件</b>\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　RM620／回RM310\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Folklore（PS3: R3 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 2 件</b>\n・Tales of the World: Radiant Mythology（PSP: R2 ENG）　售RM90／回RM45\n・Tearaway（PS Vita: R2 ENG）　售RM60／回RM30"
@@ -8,11 +18,6 @@
   "job": "cex 2h",
   "ts": 1796392928,
   "text": "健康檢查：20261204220029（範圍 web，78815 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78815（與上次 78814 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78815 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261204200029 → 20261204220029）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796392168,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1796327430,
   "text": "落了 2 條：生圖線改成「照片線 Z-Image Turbo／動漫線 AniSee-V2-Aesthetic」取代已過時的 SDXL 主線，並補「Qwen-Edit 轉真人跑不動」。 丟了 5 條：BrownDust 2 無實證（紀錄還停在他 11-30 說不折騰掛機遊戲）、3 條同一個 desktopＲＡＭ 規格的互相重複版、1 條會把 approve.once 寫法改差的。 記憶水位 95%（2,097/2,200），順手壓縮了 delegate 與許可邊界兩條(´･ω･`)"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796312018,
-  "text": "改了 2 個 skill，共 4 條：\n\n**comfyui（3 條）**\n- 同一張卡一次只跑一條線，換線前先清 ComfyUI 隊列（今天 AniSee 被 Z-Image 插隊卡住）\n- 交圖前先列出產出目錄確認實際檔名（今天憑命名規則猜，害你去錯資料夾）\n- 做法不確定先搜攻略／官方範本，不要自己換 seed 硬試（你今天講了兩次）\n\n**windows-remote-admin（1 條）**\n- SSH 起 GUI exe 回 `0xC0000409` 就是 session 0，停手叫他雙擊，不要重試、不要查程式\n\n價格那兩條（搜尋摘要容量、WMI 插槽數）skill 裡已經有了，沒重寫 (｡•̀ᴗ-)"
  },
  {
   "job": "記憶審計",
