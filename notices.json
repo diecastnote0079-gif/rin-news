@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796344529,
-  "text": "🎮 <b>CeX 遊戲</b>（12-04 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1796351729,
+  "text": "🎮 <b>CeX 遊戲</b>（12-04 00:31 UTC）\n這輪沒有變化（沒有 NEW，也沒有 RESTOCK）。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796349728,
+  "text": "健康檢查：20261204100029（範圍 web，78765 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78765（與上次 78765 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78765 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261204083029 → 20261204100029）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796348728,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796346035,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,700 → ¥52,400\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥38,300 → ¥37,399\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,580,000 → ¥2,990,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,070,000 → ¥1,000,000"
  },
  {
   "job": "cex 0830",
@@ -23,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1796340634,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796337868,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -55,19 +65,9 @@
   "text": "改了 2 個 skill，共 4 條：\n\n**comfyui（3 條）**\n- 同一張卡一次只跑一條線，換線前先清 ComfyUI 隊列（今天 AniSee 被 Z-Image 插隊卡住）\n- 交圖前先列出產出目錄確認實際檔名（今天憑命名規則猜，害你去錯資料夾）\n- 做法不確定先搜攻略／官方範本，不要自己換 seed 硬試（你今天講了兩次）\n\n**windows-remote-admin（1 條）**\n- SSH 起 GUI exe 回 `0xC0000409` 就是 session 0，停手叫他雙擊，不要重試、不要查程式\n\n價格那兩條（搜尋摘要容量、WMI 插槽數）skill 裡已經有了，沒重寫 (｡•̀ᴗ-)"
  },
  {
-  "job": "cex 2h",
-  "ts": 1796306530,
-  "text": "健康檢查：20261203220029（範圍 web，78762 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78762（與上次 78750 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78762 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261203200030 → 20261203220029）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796299286,
   "text": "📰 今天值得看的\n・德國玩家連署，要任天堂每款遊戲都出實體卡\n・1.4萬件遊戲藏品整批拍賣，競標喊到1億美元\n・GTA6成史上評分最高遊戲，擠下時之笛\n・卡比新作定2027/3/4，同步出Joy-Con\n・黏土人一次公開初音、P5、咒術新作與再販\n・Amazon開源1.1兆參數模型Ergo，便宜又快\n\n🔥 今天在討論\n泰國兩對 BL CP 開演唱會、韓團 Jungkook 和 Jimin、Jin 刷整晚；另一邊是英超足球、聖誕和 Spotify 年度回顧洗版，Luffy 也上榜。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`，其中 6 條與上文逐條對應，link 全部取自 items.json。（今天 getdaytrends 的 class 從 `trend-link` 改成 `string`，我改用表格列解析，抓到 50 條。）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796259635,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 62 → 63 件\n   最低在售 ¥53,900 → ¥53,700\n📈 3rd Anniversary Set — CHINA\n   在售 63 → 71 件\n   最低在售 ¥38,450 → ¥38,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,570,000 → ¥2,580,000\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,460,000 → ¥1,450,000"
  },
  {
   "job": "記憶審計",
