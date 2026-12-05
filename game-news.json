@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-06T01:03:01+08:00",
- "count": 216,
+ "updated": "2026-12-06T03:05:37+08:00",
+ "count": 222,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Merky Bay》人魚療癒冒險",
+   "note": "《Wytchwood》團隊 Alientrap 新作，海底探索兼撿破爛，PC。",
+   "source": "Gematsu",
+   "ts": 1796491715,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Everbloom》追加 PS5／Xbox 版",
+   "note": "2027 春季跟 Switch 2／PC 同步，首日就進 Game Pass，Fictions 發行。",
+   "source": "Gematsu",
+   "ts": 1796491669,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Kitaria Fables 2》2027/4/22 上市",
+   "note": "PQube 發行的貓咪動作 RPG 續作，PS5／Xbox／Switch 2／PC 同日，雙人合作全程可玩。",
+   "source": "Gematsu",
+   "ts": 1796491212,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Forager: Kingdoms》放置型城建",
+   "note": "HopFrog 發行、Pataleo 開發，把《Forager》那套拆成放置玩法，PC。",
+   "source": "Gematsu",
+   "ts": 1796490616,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Mononoke Inn》妖怪旅館復原遊戲",
+   "note": "No More Robots 發行、Teenage Astronauts 開發，修一間妖怪旅館，PC。",
+   "source": "Gematsu",
+   "ts": 1796490237,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《仙劍奇俠傳四：重製版》2027/5/28 中國上市",
+   "note": "方塊遊戲同場宣布《仙劍三：重製版》立案開發，兩款重製一起動。",
+   "source": "巴哈 GNN",
+   "ts": 1796488465,
+   "added": "2026-12-06T03:05:37+08:00"
+  },
   {
    "cat": "game",
    "title": "《詭域深行》G-Eight 試玩亮相 一人開發的多人恐怖探索",
