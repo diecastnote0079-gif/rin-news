@@ -1,18 +1,23 @@
 [
  {
   "job": "gadgetbridge to ha",
-  "ts": 1796468188,
+  "ts": 1796479048,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796466928,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-05 10:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Disaster Report 4 Plus: Summer Memories（PS4: R3 CHI）　售RM140／回RM70\n・Yooka-Laylee（PS4: R2 ENG）　售RM90／回RM45"
+  "ts": 1796474130,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-05 12:01 UTC）\n\n<b>RESTOCK 其餘 5 件</b>\n・Gears Of War 4（Xbox One: R2 ENG）　售RM110／回RM55\n・Minecraft: Story Mode (Episode 1 Only)（Xbox One: R2 ENG）　售RM60／回RM30\n・Naruto to Boruto: Shinobi Striker（Xbox One: R2 ENG）　售RM50／回RM25\n・Red Dead Redemption (No DLC)（PS5: R3 ENG）　售RM120／回RM60\n・Shin Sangoku Musou 7 Empires（PS4: R3 CHI）　售RM110／回RM55"
  },
  {
   "job": "cex 2h",
-  "ts": 1796464927,
-  "text": "健康檢查：20261205180029（範圍 web，78933 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78933（與上次 78919 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78933 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205160029 → 20261205180029）\n\n全部正常"
+  "ts": 1796472128,
+  "text": "健康檢查：20261205200029（範圍 web，78939 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78939（與上次 78933 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78939 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205180029 → 20261205200029）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796472100,
+  "text": "📰 今天值得看的\n・BOOKOFF 台灣首店開在北門，專收二手動漫\n・香港荔枝角 7 千呎玩具開倉，$10 起掃貨\n・吉伊卡哇登上 NHK 紅白，今年日本票房冠軍\n・Anthropic 主動押後新模型六週，業界談減速\n・Amazon 下架未認證 AI 玩具，兔仔亂教危險事\n・TREVO 共享汽車也收攤，馬國共享車全面退場\n・開源 autoclip 一鍵長片變短片，代替 OpusClip\n\n🔥 今天在討論\n馬來西亞今天的 X 幾乎被泰星佔滿：WilliamEst 演唱會 Day1、Joong Dunk 香港場、Lovers and Gangsters 新一集，粉絲一邊刷 Becky 生日、Charlotte 回歸，旁邊還有韓團 Soobin 和幾場泰國商演。政治今天完全沒聲音，娛樂獨佔。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`（7 條，順序與上文一致，link／ts 全部取自 items.json 原條目）(๑•̀ㅂ•́)و✧"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796398423,
   "text": "改了 2 個 skill、共 3 條規則：\n\n- **comfyui**（`references/z-image-realism.md`）2 條：QC 清單加「布料變形」（內褲／裙邊／罩杯邊緣）；每批圖一律標明底模＋LoRA＋步數。\n- **purchase-value-check** 1 條：談 RAM 前先認哪一台（SER5 = SO-DIMM、桌機 = desktop DIMM），價格當場查、不報腦裡舊價，他拍過的規格照先翻。\n\n（LoRA 鎖臉失敗、「點名哪個模型就測哪個」兩條今天已當場寫進去，不重複。）"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796385750,
-  "text": "📰 今天值得看的\n・GTA6 旗幟牆遭舉報，內地直播收緊\n・G-EIGHT 開鑼，260 款獨立遊戲參展\n・JOJO 飆馬野郎聯名賽馬，等身馬可騎\n・SEED FREEDOM 一番くじ，新角首度立體化\n・Qwen4 首個開源模型，單卡可跑贏上代\n・Gemini 4 進搜尋 AI Mode\n\n🔥 今天在討論\n泰國 BL／GL 圈在刷好幾個新劇和 CP 活動，BTS Jin 生日、Jimin 和 Spotify Wrapped 也霸著幾個位；另一邊 Bitcoin 大跌跟 Cloudflare 也在熱搜上。\n\ndigest.json 已覆寫（/home/rin/AI/news/digest.json），六條同上面一一對應，link 全部核對過 items.json ✓"
  },
  {
   "job": "記憶審計",
