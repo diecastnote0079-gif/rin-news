@@ -1,29 +1,29 @@
 {
- "updated": 1796493628,
+ "updated": 1796500829,
  "quota": {
-  "rolling": 100,
+  "rolling": 99,
   "weekly": 76,
   "monthly": 58,
-  "reset_rolling": "4h 2m",
-  "reset_weekly": "1d 5h",
-  "reset_monthly": "11d 23h"
+  "reset_rolling": "2h 2m",
+  "reset_weekly": "1d 3h",
+  "reset_monthly": "11d 21h"
  },
  "host": {
-  "load": 0.63,
-  "mem_pct": 20,
-  "disk_pct": 21,
+  "load": 0.82,
+  "mem_pct": 22,
+  "disk_pct": 22,
   "disk_free_gb": 335,
-  "uptime_h": 456
+  "uptime_h": 458
  },
  "memory": {
   "memory": {
-   "pct": 95,
-   "chars": 2097,
+   "pct": 92,
+   "chars": 2019,
    "limit": 2200
   },
   "user": {
-   "pct": 96,
-   "chars": 1321,
+   "pct": 95,
+   "chars": 1312,
    "limit": 1375
   }
  },
