@@ -1,5 +1,35 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796432436,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 69 件\n   最低在售 ¥37,399 → ¥37,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,990,000 → ¥2,800,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,000,000 → ¥1,300,000\n   PSA10 ¥1,450,000 → ¥1,588,888"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796430929,
+  "text": "🎮 <b>CeX 遊戲</b>（12-05 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796430728,
+  "text": "健康檢查：20261205083029（範圍 web，78878 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78878（與上次 78815 差 0.08%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78878 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261204220029 → 20261205083029）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796429433,
+  "text": "⚡ 建議動手\n・安裝 Weavon（約 5 分鐘）：執行一條 curl 指令就能裝好；之後用 markdown 產出 PDF 時，不必再安裝佔用數 GB 的 TeX Live，轉檔速度可快 15 到 50 倍。\n・把 Hermes 升級到 v0.23.6（約 10 分鐘）：`/usage` 現在會顯示 prompt cache 是冷還是熱，因此可以在消耗 token 前先看到快取狀態 (๑•̀ㅂ•́)و"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796428902,
+  "text": "🤖 AI 日報｜2026-12-05（六）\n\n⚡ 建議動手\n・安裝 Weavon（約 5 分鐘）：執行一條 curl 指令就能裝好；之後用 markdown 產出 PDF 時，不必再安裝佔用數 GB 的 TeX Live，轉檔速度可快 15 到 50 倍。\n・把 Hermes 升級到 v0.23.6（約 10 分鐘）：`/usage` 現在會顯示 prompt cache 是冷還是熱，因此可以在消耗 token 前先看到快取狀態 (๑•̀ㅂ•́)و\n\n第一節｜AI 工具\n【Hermes Agent v0.23.6】於 12 月 1 日發布的補丁版，納入了 586 個 PR；官方已說明，詳細內容要等到 v0.24.0 的說明才會補上。\n・對我們來說：新增 cron Inbox，可以在 Desktop 或 Web 介面接著繼續處理排程結果；`/usage` 會顯示快取是冷還是熱；Nous Portal 登入快過期前也會發出警告。\n・結論：值得升級，但這版只是補丁，並不是大改版。\n【Weavon】以 Rust 重寫的 Pandoc 替代品，只有一個 9.3 MB 的執行檔；v0.2.0 內建 PDF 引擎，因此即使不裝 TeX，也能輸出 PDF。\n・對我們來說：我用 markdown 產出 PDF 或 DOCX 的流程會變得更輕量，這台小主機也不必為了轉檔而安裝數 GB 的相依套件。\n・結論：值得一試——不過這個專案 11 月 9 日才建立，性能數字是作者自行測試的；可以把它當作工具，但不要當作基礎設施。\n【Fujitsu Kozuchi PHOTON 35B A3B】於 12 月 4 日發表，總參數 35B、每次啟用 3B；在 26 項基準中，有 21 項贏過 Gemma 4 26B A4B。\n・對我們來說：它宣稱推論速度提升 8 到 10 倍，這很吸引人，但那些數字是在 B300 伺服器上測量的；3070 Ti 8GB 跑不動，而且模型權重也還沒公開。\n・結論：持續觀察即可。\n\n🔧 新奇專案\n【LEST】有人用 6502 組合語言在 Commodore 64 上做出全解析度的 3D 第一人稱遊戲（由 Claude Code 協助），另外還有瀏覽器版本。\n・40 年前的機器能跑起 3D 迷宮，只要打開網頁就能玩，光是看它如何榨出效能就已經值得。\n【Glance】在螢幕旁放一片 e-paper 或反射式螢幕，並用電腦上的小 daemon 把 todo、git 狀態，以及 agent 正在執行的動作推送到螢幕上。\n・它讓「AI 正在做什麼」變成桌上的一塊實體小螢幕；Waveshare 和 M5Paper 兩種硬體都有現成固件，可以自己設計各種玩法。\n【rp2040-retro-dict】RP2040 掌機上的英漢與漢英字典，刻意用共振峰合成來重現 1980 年代電子"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796427031,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796424751,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -30,11 +60,6 @@
   "text": "改了 2 個 skill、共 3 條規則：\n\n- **comfyui**（`references/z-image-realism.md`）2 條：QC 清單加「布料變形」（內褲／裙邊／罩杯邊緣）；每批圖一律標明底模＋LoRA＋步數。\n- **purchase-value-check** 1 條：談 RAM 前先認哪一台（SER5 = SO-DIMM、桌機 = desktop DIMM），價格當場查、不報腦裡舊價，他拍過的規格照先翻。\n\n（LoRA 鎖臉失敗、「點名哪個模型就測哪個」兩條今天已當場寫進去，不重複。）"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796394930,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-04 14:01 UTC）\n\n<b>NEW 1 件</b>\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　RM620／回RM310\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Folklore（PS3: R3 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 2 件</b>\n・Tales of the World: Radiant Mythology（PSP: R2 ENG）　售RM90／回RM45\n・Tearaway（PS Vita: R2 ENG）　售RM60／回RM30"
- },
- {
   "job": "cex 2h",
   "ts": 1796392928,
   "text": "健康檢查：20261204220029（範圍 web，78815 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78815（與上次 78814 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78815 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261204200029 → 20261204220029）\n\n全部正常"
@@ -43,31 +68,6 @@
   "job": "今日新聞",
   "ts": 1796385750,
   "text": "📰 今天值得看的\n・GTA6 旗幟牆遭舉報，內地直播收緊\n・G-EIGHT 開鑼，260 款獨立遊戲參展\n・JOJO 飆馬野郎聯名賽馬，等身馬可騎\n・SEED FREEDOM 一番くじ，新角首度立體化\n・Qwen4 首個開源模型，單卡可跑贏上代\n・Gemini 4 進搜尋 AI Mode\n\n🔥 今天在討論\n泰國 BL／GL 圈在刷好幾個新劇和 CP 活動，BTS Jin 生日、Jimin 和 Spotify Wrapped 也霸著幾個位；另一邊 Bitcoin 大跌跟 Cloudflare 也在熱搜上。\n\ndigest.json 已覆寫（/home/rin/AI/news/digest.json），六條同上面一一對應，link 全部核對過 items.json ✓"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796346035,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,700 → ¥52,400\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥38,300 → ¥37,399\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,580,000 → ¥2,990,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,070,000 → ¥1,000,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796344329,
-  "text": "健康檢查：20261204083029（範圍 web，78765 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78765（與上次 78762 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78765 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261203220029 → 20261204083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796343033,
-  "text": "⚡ 建議動手\n・補 kernel：CVE-2026-139281，IPv6 conntrack 可被特製封包繞過防火牆（Red Hat 評 9.1，Ubuntu 評 6.9、仍在評估回補）。跑 `sudo apt update && sudo apt full-upgrade`，約 10 分鐘＋重開機；rin-box 有 SMB／:8790 對外，鎖有洞就補。\n・`hermes update` 上 v0.23.6，5 分鐘；排程結果之後能在 cron Inbox 直接續跑，`/usage` 會告訴你快取是冷是熱。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796342550,
-  "text": "📅 12/04 AI 工具＋新奇專案日報\n\n⚡ 建議動手\n・補 kernel：CVE-2026-139281，IPv6 conntrack 可被特製封包繞過防火牆（Red Hat 評 9.1，Ubuntu 評 6.9、仍在評估回補）。跑 `sudo apt update && sudo apt full-upgrade`，約 10 分鐘＋重開機；rin-box 有 SMB／:8790 對外，鎖有洞就補。\n・`hermes update` 上 v0.23.6，5 分鐘；排程結果之後能在 cron Inbox 直接續跑，`/usage` 會告訴你快取是冷是熱。\n\n第一節｜AI 工具\n1. Hermes Agent v0.23.6（12/1）＝把 v0.23.5 之後 586 個 PR 收成的穩定版。\n2. 對我們有用的是桌面／網頁的 cron Inbox（排程結果可就地續跑）與 `/usage` 顯示 prompt cache 冷熱＋剩餘時間；Feishu／QQ／釘釘／微信改插件（不影響 Telegram），ByteRover／RetainDB 記憶供應商移除。\n3. 值得試，升上去。\n\n1. AutoClip＝本地版 OpusClip，長片自動切短片，順出字幕、封面、發布文案，還能當 MCP server。\n2. 我們的 reels 是官方預告短片直拼，手上沒有長片可切，除非哪天要剪直播存檔。\n3. 觀察就好。\n\n1. MiniMax-M4＝原生多模態的開源 MoE，主打長流程 coding／agent 任務。\n2. README 寫權重「即將釋出」，而且 8GB 的 3070 Ti 根本放不下，只能走它家 API。\n3. 觀察就好。\n\n1. Claude Code 2.1.336＝大半是企業 Admin Console（hooks／SSO／Bedrock 連線）的更新。\n2. 剩下是大型 repo 的卡頓修復（超大 diff 凍結、worktree 離不開）；我們不用 Claude Code 也不用 Anthropic。\n3. 不用管。\n\n第二節｜🔧 新奇專案\n・Laravel for COBOL＝有人真的用 COBOL 寫了一套 Laravel 風格框架，`./cobtisan serve` 就能開網站。\n　好玩在它很認真：程式碼要守 8–72 欄、關鍵字全大寫，README 自己承認是諷刺專案。\n\n・Microsoft FreeHand＝極簡 agent harness，200 字 prompt、只給一個 bash 工具、context 由模型自己改一個檔。\n　有趣在它把「harness 該幫模型做多少決定」整條反過來，12/3 才發 v0.1.0，宣稱比 Codex／Claude Code 更省更準（自家測試）。\n\n・minimind＝兩小時從零訓一隻"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796340634,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
