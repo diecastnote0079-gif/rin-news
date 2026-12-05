@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796438129,
+  "text": "🎮 <b>CeX 遊戲</b>（12-05 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796436127,
+  "text": "健康檢查：20261205100029（範圍 web，78878 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78878（與上次 78878 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78878 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261205083029 → 20261205100029）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796435609,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1796432436,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 69 件\n   最低在售 ¥37,399 → ¥37,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,990,000 → ¥2,800,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,000,000 → ¥1,300,000\n   PSA10 ¥1,450,000 → ¥1,588,888"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796430929,
-  "text": "🎮 <b>CeX 遊戲</b>（12-05 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -28,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1796427031,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796424751,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1796398423,
   "text": "改了 2 個 skill、共 3 條規則：\n\n- **comfyui**（`references/z-image-realism.md`）2 條：QC 清單加「布料變形」（內褲／裙邊／罩杯邊緣）；每批圖一律標明底模＋LoRA＋步數。\n- **purchase-value-check** 1 條：談 RAM 前先認哪一台（SER5 = SO-DIMM、桌機 = desktop DIMM），價格當場查、不報腦裡舊價，他拍過的規格照先翻。\n\n（LoRA 鎖臉失敗、「點名哪個模型就測哪個」兩條今天已當場寫進去，不重複。）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796392928,
-  "text": "健康檢查：20261204220029（範圍 web，78815 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78815（與上次 78814 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78815 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261204200029 → 20261204220029）\n\n全部正常"
  },
  {
   "job": "今日新聞",
