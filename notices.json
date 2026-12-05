@@ -1,5 +1,20 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796501803,
+  "text": "寫了 4 條：①早上在玩《棕色塵埃2》主線推到第四章、解鎖鏡之戰 ②晚上酒館招募看不到奧爾施泰因，氣到罵「不是我的問題」 ③覺得 CeX 的 32GB DDR4 還會再跌，慢慢等不買 ④凌晨要生圖的性感情趣內衣＋吊帶襪，第一版嫌不夠騷。昨晚沒有「不許記下」的跡象，全晚照記。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796500844,
+  "text": "維護跑完，沒有 FAILED ʕ•ᴥ•ʔ\n\n收件匣移除 0 筆（7 天內或 status=new 全留），現有 36 筆。備份 `pb_data-20261206-040033.tar.gz`、117MB，裡面有 `data.db`（另含 auxiliary.db、logs.db）和 storage 檔案 1362 個，`~/backups` 現在剛好 14 份（順手刪掉最舊的 20261122）。"
+ },
+ {
+  "job": "每週維修",
+  "ts": 1796500834,
+  "text": "🔧 每週維修\n・🧹 清掉 0 MB（cache 0 項、cron 紀錄 17 份）\n・⬆️ Hermes 落後 31 天（2652 個 commit；未升級，等你點頭）\n・📦 系統有 33 個套件可升級"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796500769,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -60,23 +75,8 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1796415407,
-  "text": "寫了 4 條：BD2 開始玩（首抽、嫌複雜、只想看角色）、Carousell 看 PS3 FF13 限定機、想加 RAM 跑本機模型（RM700）、整晚沒睡到早上六點多。順手把檔案裡「不玩遊戲（只 NIKKE）」改成 NIKKE＋棕色塵埃2 ╮(｡•̀ᴗ-)✧"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796414440,
-  "text": "兩邊都成功 ✓\n\n清理：移除 0 筆（沒有符合條件的舊紀錄），收件匣剩 36 筆。備份：`pb_data-20261205-040032.tar.gz`，117M，data.db 和 906 個 storage 檔案都在裡面；舊的 11/21 那份已刪，備份共 14 份。"
- },
- {
   "job": "記憶審計",
   "ts": 1796000523,
   "text": "記憶審計完成，**只讀未改**（10 項發現）：\n\n1. **矛盾** MEMORY.md:11「看圖用 delegate_task(images=)」↔:21「delegate_task 目前必報錯」→ 建議合併成一條：delegate 壞時看圖的替代方案寫實測過的那條。\n2. **矛盾** MEMORY.md:15「子代理同用 deepseek」↔:21 delegate 報錯；且 ops/active-tasks.md:33 仍寫子代理＝Nous Portal `solar-mini4:free`，實查 config 是 opencode-go/deepseek→ 三處互斥，建議以 config 為準，刪掉另兩處舊描述。\n3. **佔水位** MEMORY.md:17 情話一句（2026-11-20 00:37），非規則，占 34 字硬上限→ 建議移到 DREAMS.md（要你點頭才動，C 級）。\n4. **需註明範圍** USER.md:5「網站文案英主中輔」↔:33「英文客群暫緩（2026-11-14）」→ 不是真矛盾，但建議在 :33 補「不影響站內文案」。\n5. **與 persona 重複** USER.md:21「回覆固定用顏文字…會鬧會頂嘴」persona 已有同條→ 建議只留後半「給他『去學 X』別做成作業」。\n6. **過期整段** ops/active-tasks.md:42–56「HERMES_HOME → D:\\hermes 搬家清單」＋:40 `D:\\AI\\ComfyUI` ＋:49 `C:\\Users\\GIll\\...`＋:50 Windows gateway .bat → 主機已換 Linux rin-box，建議整段刪或改現況。\n7. **過期日期** ops/active-tasks.md:27「profiles/rin（Letta 時代）2026-11-01 之後問他要不要清」→ 逾期未結，建議問一次或標 archived。\n8. **排程錯** ops/cron-ops.md:30 寫 `cex-3h` `e1c97b261035` 跑 10/13/16/19/22 → 實際已改 `cex-2h`、跑 10,12,14,16,18,20,22。\n9. **排程錯** ops/cron-ops.md:35 寫 `tax-backup` 已暫停 → jobs.json 顯示啟用中（每天 04:00），建議校正（或真的暫停，先問你）。\n10. **索引舊** ops/MEMORY.md 索引仍列 `machine-migration.md`／`handoff.md`（Letta 時代格式），ops/ 底下也無 INDEX.md 指路。\n11. 待確認：DREAMS.md 2026-11-06 記錄「MEMORY.md 1"
- },
- {
-  "job": "每週維修",
-  "ts": 1795896034,
-  "text": "🔧 每週維修\n・🧹 清掉 229 MB（cache 22 項、cron 紀錄 6 份）\n・⬆️ Hermes 落後 11 天（1442 個 commit；未升級，等你點頭）\n・📦 系統有 20 個套件可升級"
  }
 ]
