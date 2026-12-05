@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796479048,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "nightly reflection",
+  "ts": 1796484770,
+  "text": "改了 2 個 skill、共 4 條：\n\n- **brown-dust-2**（3 條）— ①回報「看不到」先搜同症狀玩家案例，他講第二次就停手改搜，不再叫他重做已做過的步驟；②任務欄有進行中任務時「保證登場」角色不出現，解法是放棄任務再進酒館；③評每日模式值不值得打前先查代幣商店換什麼，不用通則下結論。\n- **image-text-recovery**（1 條）— 遊戲／App 截圖整張送 vision 會 timeout，先裁單一面板再送。\n\n（CeX 不查本地庫那條今天已寫進 hunting-cex 頂部三行，不重複。）"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796474130,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-05 12:01 UTC）\n\n<b>RESTOCK 其餘 5 件</b>\n・Gears Of War 4（Xbox One: R2 ENG）　售RM110／回RM55\n・Minecraft: Story Mode (Episode 1 Only)（Xbox One: R2 ENG）　售RM60／回RM30\n・Naruto to Boruto: Shinobi Striker（Xbox One: R2 ENG）　售RM50／回RM25\n・Red Dead Redemption (No DLC)（PS5: R3 ENG）　售RM120／回RM60\n・Shin Sangoku Musou 7 Empires（PS4: R3 CHI）　售RM110／回RM55"
+  "ts": 1796481330,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-05 14:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Arcana Heart 3（PS3: R2 ENG）　售RM50／回RM16\n・Minecraft Story Mode The Complete Adventure（Switch: R2 ENG）　售RM190／回RM95\n・Record of Agarest War 2（PS3: R2 ENG）　售RM60／回RM19"
  },
  {
   "job": "cex 2h",
-  "ts": 1796472128,
-  "text": "健康檢查：20261205200029（範圍 web，78939 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78939（與上次 78933 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78939 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205180029 → 20261205200029）\n\n全部正常"
+  "ts": 1796479334,
+  "text": "健康檢查：20261205220030（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78939 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205200029 → 20261205220030）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796479048,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1796413658,
   "text": "處理完了，這批沒有值得寫入的內容 (´・ω・`)\n\n- 本次寫入 0 條：8 筆建議全是換句話說、抽掉細節，或已被現有 skill 吸收（WinError 1455、Z-Image 配方 0.8／NSFW 0.6、desktop 規格、Qwen4 只 1 tok/s、SDXL rank16）——這些在 comfyui／windows-remote-admin／local-inference 裡都查得到。\n- 唯一有點新的是「妝只收淡韓妝、紅唇煙燻不要」這條出圖標準，但我全庫搜不到出處，先沒落——你要就說一聲，我加進你的出圖標準。\n- 水位 95%（2097/2200），這輪沒動所以沒變；超過 92% 了，但現有條目沒同義可合併，等你下次要我精簡時再處理。\n- 佇列已清空，8 個檔移到 memory.archive，pending_sweep.py 跑完無殘留。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796398423,
-  "text": "改了 2 個 skill、共 3 條規則：\n\n- **comfyui**（`references/z-image-realism.md`）2 條：QC 清單加「布料變形」（內褲／裙邊／罩杯邊緣）；每批圖一律標明底模＋LoRA＋步數。\n- **purchase-value-check** 1 條：談 RAM 前先認哪一台（SER5 = SO-DIMM、桌機 = desktop DIMM），價格當場查、不報腦裡舊價，他拍過的規格照先翻。\n\n（LoRA 鎖臉失敗、「點名哪個模型就測哪個」兩條今天已當場寫進去，不重複。）"
  },
  {
   "job": "記憶審計",
