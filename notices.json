@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796576788,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1796571170,
   "text": "改了 3 個 skill、共 4 條：\n\n- **figure-prices**（2 條）— ①「查不到 ≠ 不值錢」從內文深處提到檔頭 ⛔（今天又犯一次，位置錯了等於沒寫），舊的日期敘述刪掉只留指路；② 他用編號問就第一行先答那一隻，再講照片裡其他款（今天「982 呢」被漏掉才補）。\n- **windows-remote-admin**（1 條）— 他說「外面有教程」就先搜再動手；擋程式用防火牆輸出規則、不用 IFEO（會把 launcher 介面一起禁掉），講「擋好了」前要回讀規則本體貼給他。\n- **game-afk-automation**（1 條，兩句）— 模板工具的內建錨點只覆蓋作者截過的畫面，交付前先對照；截圖只取客戶區、解析度跟遊戲走（縮放模板而不是改他的設定）。\n\n（BD2 酒館／奧爾施泰因那條昨晚已寫進 brown-dust-2，不重複。）"
@@ -8,11 +13,6 @@
   "job": "cex gaming digest",
   "ts": 1796567730,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 14:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Call of Duty: Modern Warfare 2 (2022)（PS4: R2 ENG）　售RM170／回RM85\n・Halo: Campaign Evolved (No DLC)（PS5: R2 ENG）　售RM220／回RM110"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796565928,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
