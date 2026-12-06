@@ -1,5 +1,30 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796518835,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥52,400 → ¥51,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,300,000 → ¥1,250,000\n   PSA10 ¥1,588,888 → ¥1,590,000"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796517329,
+  "text": "🎮 <b>CeX 遊戲</b>（12-06 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796517124,
+  "text": "健康檢查：20261206083029（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78956 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261205220030 → 20261206083029）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796515833,
+  "text": "⚡ **建議動手**\n・今晚唯一值得動的：跑 `hermes update` 升到 v0.23.6 —— 10 分鐘，版本落後就補；官方把逐條修復留到 v0.24.0 才公開，所以升完先跑一次 `verify_open_items.sh` 對一遍。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796515336,
+  "text": "🌙 **12/06 日報｜AI 工具＋新奇專案**\n\n⚡ **建議動手**\n・今晚唯一值得動的：跑 `hermes update` 升到 v0.23.6 —— 10 分鐘，版本落後就補；官方把逐條修復留到 v0.24.0 才公開，所以升完先跑一次 `verify_open_items.sh` 對一遍。\n\n**第一節｜AI 工具**\n1. Hermes v0.23.6（12/1）：586 個 PR 打包成穩定版，明列重點是 Feishu／QQ／DingTalk／微信搬出核心變插件、slash 指令收斂成 `/verbose`、llm-wiki 多了 opt-in 的 typed-graph。\n　對我們：Telegram 線沒被動到，但幾個 slash 指令被併進父指令，腳本寫死舊指令的要改。\n　→ 值得升。\n\n2. Qwen4-35B-A3B（12/3）：阿里開的 Qwen4 首個開放權重，35B 主參數只點亮約 3.8B、1M context、直接吃圖和影片、Apache 2.0。\n　對我們：你那張 8GB 3070 Ti 吃不下（3-bit 也要 18GB RAM 走 SSD 串流），而且分數全是阿里自己的數。\n　→ 觀察就好。\n\n3. MiniCPM5-15B-A2.5B（12/3）：OpenBMB 的 15B MoE（2.5B 活躍）、524k context，Q4_K_M 只有 6.8GB，主打手機／單卡跑 agent。\n　對我們：少數真塞得進你 8GB 的新模型，也自稱相容 Codex／Claude Code 那類 harness；但 2.5B 活躍的腦子不會超過你嫌笨的 8B。\n　→ 觀察就好。\n\n4. Molmo 3（12/3）：Ai2 開的視覺模型（4B／8B），不只描述圖，還能估深度、距離、視角，權重＋訓練資料＋程式碼全開。\n　對我們：看圖你已有免費 delegate 線，本地只在「大量批次、不外傳」才有意義；4B 版才比較有機會上你這張卡。\n　→ 觀察就好。\n\n**第二節｜🔧 新奇專案**\n・jingyaogong/minimind：兩小時從零訓一個 64M 小模型，資料、訓練腳本、成品全在 repo。\n　爽點是自己當一次「預訓練作者」——看著 loss 掉、跟親手養的模型講第一句話，跟下載權重完全是兩種感覺；你的卡也夠跑。\n\n・thesysdev/openui：讓模型不回文字、直接回一組可互動介面元件的開放標準，有 TS 和 SwiftUI 兩套實作。\n　玩法很怪：dashboard 不再寫死，是每次現生成——你那種卡價清單頁可以想成「問一句就長出一個版面」。\n\n・dmtrKovalenko/fframes：用程式碼寫影片時間軸的 Rust 渲染框架，走 Skia，主打真的快（一天 +523 星）。\n　把剪輯變成寫程式，片尾、字卡、數據"
+ },
+ {
   "job": "社群熱度",
   "ts": 1796513433,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2771▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
@@ -40,11 +65,6 @@
   "text": "改了 2 個 skill、共 4 條：\n\n- **brown-dust-2**（3 條）— ①回報「看不到」先搜同症狀玩家案例，他講第二次就停手改搜，不再叫他重做已做過的步驟；②任務欄有進行中任務時「保證登場」角色不出現，解法是放棄任務再進酒館；③評每日模式值不值得打前先查代幣商店換什麼，不用通則下結論。\n- **image-text-recovery**（1 條）— 遊戲／App 截圖整張送 vision 會 timeout，先裁單一面板再送。\n\n（CeX 不查本地庫那條今天已寫進 hunting-cex 頂部三行，不重複。）"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796481330,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-05 14:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Arcana Heart 3（PS3: R2 ENG）　售RM50／回RM16\n・Minecraft Story Mode The Complete Adventure（Switch: R2 ENG）　售RM190／回RM95\n・Record of Agarest War 2（PS3: R2 ENG）　售RM60／回RM19"
- },
- {
   "job": "cex 2h",
   "ts": 1796479334,
   "text": "健康檢查：20261205220030（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78939 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205200029 → 20261205220030）\n\n全部正常"
@@ -53,26 +73,6 @@
   "job": "今日新聞",
   "ts": 1796472100,
   "text": "📰 今天值得看的\n・BOOKOFF 台灣首店開在北門，專收二手動漫\n・香港荔枝角 7 千呎玩具開倉，$10 起掃貨\n・吉伊卡哇登上 NHK 紅白，今年日本票房冠軍\n・Anthropic 主動押後新模型六週，業界談減速\n・Amazon 下架未認證 AI 玩具，兔仔亂教危險事\n・TREVO 共享汽車也收攤，馬國共享車全面退場\n・開源 autoclip 一鍵長片變短片，代替 OpusClip\n\n🔥 今天在討論\n馬來西亞今天的 X 幾乎被泰星佔滿：WilliamEst 演唱會 Day1、Joong Dunk 香港場、Lovers and Gangsters 新一集，粉絲一邊刷 Becky 生日、Charlotte 回歸，旁邊還有韓團 Soobin 和幾場泰國商演。政治今天完全沒聲音，娛樂獨佔。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`（7 條，順序與上文一致，link／ts 全部取自 items.json 原條目）(๑•̀ㅂ•́)و✧"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796432436,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 69 件\n   最低在售 ¥37,399 → ¥37,300\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,990,000 → ¥2,800,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,000,000 → ¥1,300,000\n   PSA10 ¥1,450,000 → ¥1,588,888"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796430728,
-  "text": "健康檢查：20261205083029（範圍 web，78878 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78878（與上次 78815 差 0.08%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78878 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261204220029 → 20261205083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796429433,
-  "text": "⚡ 建議動手\n・安裝 Weavon（約 5 分鐘）：執行一條 curl 指令就能裝好；之後用 markdown 產出 PDF 時，不必再安裝佔用數 GB 的 TeX Live，轉檔速度可快 15 到 50 倍。\n・把 Hermes 升級到 v0.23.6（約 10 分鐘）：`/usage` 現在會顯示 prompt cache 是冷還是熱，因此可以在消耗 token 前先看到快取狀態 (๑•̀ㅂ•́)و"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796428902,
-  "text": "🤖 AI 日報｜2026-12-05（六）\n\n⚡ 建議動手\n・安裝 Weavon（約 5 分鐘）：執行一條 curl 指令就能裝好；之後用 markdown 產出 PDF 時，不必再安裝佔用數 GB 的 TeX Live，轉檔速度可快 15 到 50 倍。\n・把 Hermes 升級到 v0.23.6（約 10 分鐘）：`/usage` 現在會顯示 prompt cache 是冷還是熱，因此可以在消耗 token 前先看到快取狀態 (๑•̀ㅂ•́)و\n\n第一節｜AI 工具\n【Hermes Agent v0.23.6】於 12 月 1 日發布的補丁版，納入了 586 個 PR；官方已說明，詳細內容要等到 v0.24.0 的說明才會補上。\n・對我們來說：新增 cron Inbox，可以在 Desktop 或 Web 介面接著繼續處理排程結果；`/usage` 會顯示快取是冷還是熱；Nous Portal 登入快過期前也會發出警告。\n・結論：值得升級，但這版只是補丁，並不是大改版。\n【Weavon】以 Rust 重寫的 Pandoc 替代品，只有一個 9.3 MB 的執行檔；v0.2.0 內建 PDF 引擎，因此即使不裝 TeX，也能輸出 PDF。\n・對我們來說：我用 markdown 產出 PDF 或 DOCX 的流程會變得更輕量，這台小主機也不必為了轉檔而安裝數 GB 的相依套件。\n・結論：值得一試——不過這個專案 11 月 9 日才建立，性能數字是作者自行測試的；可以把它當作工具，但不要當作基礎設施。\n【Fujitsu Kozuchi PHOTON 35B A3B】於 12 月 4 日發表，總參數 35B、每次啟用 3B；在 26 項基準中，有 21 項贏過 Gemma 4 26B A4B。\n・對我們來說：它宣稱推論速度提升 8 到 10 倍，這很吸引人，但那些數字是在 B300 伺服器上測量的；3070 Ti 8GB 跑不動，而且模型權重也還沒公開。\n・結論：持續觀察即可。\n\n🔧 新奇專案\n【LEST】有人用 6502 組合語言在 Commodore 64 上做出全解析度的 3D 第一人稱遊戲（由 Claude Code 協助），另外還有瀏覽器版本。\n・40 年前的機器能跑起 3D 迷宮，只要打開網頁就能玩，光是看它如何榨出效能就已經值得。\n【Glance】在螢幕旁放一片 e-paper 或反射式螢幕，並用電腦上的小 daemon 把 todo、git 狀態，以及 agent 正在執行的動作推送到螢幕上。\n・它讓「AI 正在做什麼」變成桌上的一塊實體小螢幕；Waveshare 和 M5Paper 兩種硬體都有現成固件，可以自己設計各種玩法。\n【rp2040-retro-dict】RP2040 掌機上的英漢與漢英字典，刻意用共振峰合成來重現 1980 年代電子"
  },
  {
   "job": "記憶審計",
