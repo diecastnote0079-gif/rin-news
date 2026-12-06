@@ -1,18 +1,18 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1796546128,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 08:01 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Pokemon Pokopia + Expansion Pass（Switch 2: R3 ENG）　售RM360／回RM180\n\n<b>RESTOCK 其餘 6 件</b>\n・Battle Fantasia（PS3: R3 CHI）　售RM165／回RM54\n・Dying Light: The Following（PS4: R3 ENG）　售RM50／回RM25\n・Grand Theft Auto V (2 Disc)（Xbox Series: R2 ENG）　售RM130／回RM86\n・MegaMind: Ultimate Showdown（PS3: R3 ENG）　售RM50／回RM16\n・Rainbow Six Vegas 2（PS3: R3 ENG）　售RM15／回RM3\n・Yo-Kai Watch 2: Bony Spirits（3DS: R2 ENG）　售RM140／回RM70"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1796544208,
+  "ts": 1796555069,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1796553329,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 10:01 UTC）\n\n<b>NEW 2 件</b>\n・Batsugun Saturn Tribute Boosted（PS4: R2 ENG）　RM120／回RM60\n・Emergency Call - The Attack Squad（Switch: R2 ENG）　RM100／回RM50\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Forza Horizon 5（Xbox Smart Delivery: R2 ENG）　售RM220／回RM146\n\n<b>RESTOCK 其餘 1 件</b>\n・BlazBlue Central Fiction（PS4: R2 ENG）　售RM40／回RM13"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1796544126,
-  "text": "健康檢查：20261206160029（範圍 web，78992 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78992（與上次 78973 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78992 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261206140029 → 20261206160029）\n\n全部正常"
+  "ts": 1796551328,
+  "text": "健康檢查：20261206180029（範圍 web，79005 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79005（與上次 78992 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79005 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261206160029 → 20261206180029）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
