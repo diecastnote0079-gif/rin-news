@@ -1,5 +1,10 @@
 [
  {
+  "job": "社群熱度",
+  "ts": 1796513433,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2771▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796511630,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -68,11 +73,6 @@
   "job": "AI 工具日報",
   "ts": 1796428902,
   "text": "🤖 AI 日報｜2026-12-05（六）\n\n⚡ 建議動手\n・安裝 Weavon（約 5 分鐘）：執行一條 curl 指令就能裝好；之後用 markdown 產出 PDF 時，不必再安裝佔用數 GB 的 TeX Live，轉檔速度可快 15 到 50 倍。\n・把 Hermes 升級到 v0.23.6（約 10 分鐘）：`/usage` 現在會顯示 prompt cache 是冷還是熱，因此可以在消耗 token 前先看到快取狀態 (๑•̀ㅂ•́)و\n\n第一節｜AI 工具\n【Hermes Agent v0.23.6】於 12 月 1 日發布的補丁版，納入了 586 個 PR；官方已說明，詳細內容要等到 v0.24.0 的說明才會補上。\n・對我們來說：新增 cron Inbox，可以在 Desktop 或 Web 介面接著繼續處理排程結果；`/usage` 會顯示快取是冷還是熱；Nous Portal 登入快過期前也會發出警告。\n・結論：值得升級，但這版只是補丁，並不是大改版。\n【Weavon】以 Rust 重寫的 Pandoc 替代品，只有一個 9.3 MB 的執行檔；v0.2.0 內建 PDF 引擎，因此即使不裝 TeX，也能輸出 PDF。\n・對我們來說：我用 markdown 產出 PDF 或 DOCX 的流程會變得更輕量，這台小主機也不必為了轉檔而安裝數 GB 的相依套件。\n・結論：值得一試——不過這個專案 11 月 9 日才建立，性能數字是作者自行測試的；可以把它當作工具，但不要當作基礎設施。\n【Fujitsu Kozuchi PHOTON 35B A3B】於 12 月 4 日發表，總參數 35B、每次啟用 3B；在 26 項基準中，有 21 項贏過 Gemma 4 26B A4B。\n・對我們來說：它宣稱推論速度提升 8 到 10 倍，這很吸引人，但那些數字是在 B300 伺服器上測量的；3070 Ti 8GB 跑不動，而且模型權重也還沒公開。\n・結論：持續觀察即可。\n\n🔧 新奇專案\n【LEST】有人用 6502 組合語言在 Commodore 64 上做出全解析度的 3D 第一人稱遊戲（由 Claude Code 協助），另外還有瀏覽器版本。\n・40 年前的機器能跑起 3D 迷宮，只要打開網頁就能玩，光是看它如何榨出效能就已經值得。\n【Glance】在螢幕旁放一片 e-paper 或反射式螢幕，並用電腦上的小 daemon 把 todo、git 狀態，以及 agent 正在執行的動作推送到螢幕上。\n・它讓「AI 正在做什麼」變成桌上的一塊實體小螢幕；Waveshare 和 M5Paper 兩種硬體都有現成固件，可以自己設計各種玩法。\n【rp2040-retro-dict】RP2040 掌機上的英漢與漢英字典，刻意用共振峰合成來重現 1980 年代電子"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796427031,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3007▲ 751💬] sshole\n    https://sshhole.com\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
