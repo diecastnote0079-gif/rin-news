@@ -1,23 +1,28 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1796571170,
+  "text": "改了 3 個 skill、共 4 條：\n\n- **figure-prices**（2 條）— ①「查不到 ≠ 不值錢」從內文深處提到檔頭 ⛔（今天又犯一次，位置錯了等於沒寫），舊的日期敘述刪掉只留指路；② 他用編號問就第一行先答那一隻，再講照片裡其他款（今天「982 呢」被漏掉才補）。\n- **windows-remote-admin**（1 條）— 他說「外面有教程」就先搜再動手；擋程式用防火牆輸出規則、不用 IFEO（會把 launcher 介面一起禁掉），講「擋好了」前要回讀規則本體貼給他。\n- **game-afk-automation**（1 條，兩句）— 模板工具的內建錨點只覆蓋作者截過的畫面，交付前先對照；截圖只取客戶區、解析度跟遊戲走（縮放模板而不是改他的設定）。\n\n（BD2 酒館／奧爾施泰因那條昨晚已寫進 brown-dust-2，不重複。）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1796560530,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 12:01 UTC）\n\n<b>NEW 2 件</b>\n・Alone in the Dark（PS5: R2 ENG）　RM70／回RM35\n・NHL 24（PS4: R2 ENG）　RM140／回RM70\n\n<b>RESTOCK 其餘 4 件</b>\n・NHL 20（PS4: R2 ENG）　售RM35／回RM11\n・PGA Tour 2K23（PS4: R3 CHI）　售RM120／回RM60\n・Rayman Legends（PS3: R2 ENG）　售RM60／回RM19\n・Tomb Raider Definitive Edition（Xbox One: R2 ENG）　售RM70／回RM35"
+  "ts": 1796567730,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 14:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Call of Duty: Modern Warfare 2 (2022)（PS4: R2 ENG）　售RM170／回RM85\n・Halo: Campaign Evolved (No DLC)（PS5: R2 ENG）　售RM220／回RM110"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796565928,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
-  "ts": 1796558527,
-  "text": "健康檢查：20261206200029（範圍 web，79010 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79010（與上次 79005 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79010 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261206180029 → 20261206200029）\n\n全部正常"
+  "ts": 1796565736,
+  "text": "健康檢查：20261206220029（範圍 web，79023 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79023（與上次 79010 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79023 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261206200029 → 20261206220029）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1796558524,
   "text": "📰 今天值得看的\n・GTA6 無光碟版照破紀錄，Steam 11 月營收首次下滑\n・仙劍四重製版定 2027/5/28 中國上市，仙劍三重製確認\n・One Piece 卡 11/28 起禁 6 張、5 組禁止配對\n・Anthropic 與 OpenAI 聯手：AI 找出密碼學弱點，提早轉後量子\n・YouTube 排除純 AI 音樂分潤，也開抓 AI 仿冒人聲\n・MH370 海底搜尋今重啟，南印度洋尚餘 7,400 平方公里\n\n🔥 今天在討論\n泰國 BL 圈今晚掃榜，WilliamEst 演唱會、Joong Dunk 香港場佔前排；韓團那邊 BTS 巡演、TWICE 六週年同 Jin 生日輪著上，中間夾 Galaxy S26 Ultra 爆料同英超一堆球員名。\n\ndigest.json 已覆寫到 `/home/rin/AI/news/digest.json`（6 條，link 全部對回 items.json 原連結）。另外講一句：這環境沒有 write_file 這件工具，我是用 python 寫檔，結果一樣 (๑•́ ₃ •̀๑)"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796555069,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1796500003,
   "text": "五筆建議都處理完：落了 1 條真正新的——approve.once 要在前一個 tool call 先寫好，同一個 call 內寫無效（這條重複撞牆三次，值得記）；其餘丟掉：desktop 硬體規格與 BD2 帳號屬可現查的細節，停用技能／alpaca 那條屬於搜一下就有，另有兩筆只是把現有規則改寫或想刪掉 guard 那句（無法驗證，不動）。\n順手合併壓縮三處同義冗字（動漫線配方指路、參考簿、關站狀態）。\n五個檔案已移進 memory.archive，sweep 清乾淨，殘留 0。\n現在水位 91%（2,019／2,200），比進場前 93% 還低。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796484770,
-  "text": "改了 2 個 skill、共 4 條：\n\n- **brown-dust-2**（3 條）— ①回報「看不到」先搜同症狀玩家案例，他講第二次就停手改搜，不再叫他重做已做過的步驟；②任務欄有進行中任務時「保證登場」角色不出現，解法是放棄任務再進酒館；③評每日模式值不值得打前先查代幣商店換什麼，不用通則下結論。\n- **image-text-recovery**（1 條）— 遊戲／App 截圖整張送 vision 會 timeout，先裁單一面板再送。\n\n（CeX 不查本地庫那條今天已寫進 hunting-cex 頂部三行，不重複。）"
  },
  {
   "job": "記憶審計",
