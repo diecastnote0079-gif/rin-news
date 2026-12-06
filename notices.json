@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796524529,
+  "text": "🎮 <b>CeX 遊戲</b>（12-06 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796522522,
+  "text": "健康檢查：20261206100029（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78956 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261206083029 → 20261206100029）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796522488,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1796518835,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥52,400 → ¥51,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,300,000 → ¥1,250,000\n   PSA10 ¥1,588,888 → ¥1,590,000"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796517329,
-  "text": "🎮 <b>CeX 遊戲</b>（12-06 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -28,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1796513433,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2771▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796511630,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796484770,
   "text": "改了 2 個 skill、共 4 條：\n\n- **brown-dust-2**（3 條）— ①回報「看不到」先搜同症狀玩家案例，他講第二次就停手改搜，不再叫他重做已做過的步驟；②任務欄有進行中任務時「保證登場」角色不出現，解法是放棄任務再進酒館；③評每日模式值不值得打前先查代幣商店換什麼，不用通則下結論。\n- **image-text-recovery**（1 條）— 遊戲／App 截圖整張送 vision 會 timeout，先裁單一面板再送。\n\n（CeX 不查本地庫那條今天已寫進 hunting-cex 頂部三行，不重複。）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796479334,
-  "text": "健康檢查：20261205220030（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78939 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261205200029 → 20261205220030）\n\n全部正常"
  },
  {
   "job": "今日新聞",
