@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796598508,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1796588169,
   "text": "寫了 2 條：他買了 Nendoroid 982（115）；以及深夜那場真人線親密互動。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796587648,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "duckx3 maintenance",
