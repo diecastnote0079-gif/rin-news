@@ -1,8 +1,28 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796588169,
+  "text": "寫了 2 條：他買了 Nendoroid 982（115）；以及深夜那場真人線親密互動。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1796576788,
+  "ts": 1796587648,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796587244,
+  "text": "維護跑完，兩邊都 OK ʕ•ᴥ•ʔ\n\n- **清收件匣**：移除 0 筆（36 筆裡沒有超過 7 天又不是 status=new 的），收件匣現有 **36 筆**\n- **備份**：`pb_data-20261207-040032.tar.gz`，116.4MB（122,042,475 bytes），`pb_data/data.db` 在裡面，`storage/` 檔案也有（906 個，tar 內含目錄共 1362 條）\n- 舊備份自動刪了 `pb_data-20261123-040028.tar.gz`，`~/backups` 現在正好 **14 份**\n- 沒有 FAILED"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1796586928,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-06T14:02:08Z\n • 本機最後一輪 5.9 小時前（20261206220029）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1796586359,
+  "text": "這次有兩筆建議，都不採用，共寫入 0 條。\n\n第一筆是把「內容輸出」那條縮短：它只是刪掉 skill 名稱和 queue 位置，沒有帶來新資訊，還反而少講了兩件事。\n\n第二筆是建議把 BD2/NIKKE 的路徑與 4K 尺寸記進長期記憶：我查過，這些內容技能庫裡已經有了（browndust2-helper、2304×1296、IFEO 會帶來麻煩），既屬於技能庫，又會超出長期記憶的容量，所以不寫入。\n\n檔案已移到 archive，殘留清理腳本回傳 0；長期記憶目前用了 2,019／2,200 字，佔 91.8%，還在 92% 以內，所以沒有動。"
  },
  {
   "job": "nightly reflection",
@@ -50,29 +70,9 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2771▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1796501803,
-  "text": "寫了 4 條：①早上在玩《棕色塵埃2》主線推到第四章、解鎖鏡之戰 ②晚上酒館招募看不到奧爾施泰因，氣到罵「不是我的問題」 ③覺得 CeX 的 32GB DDR4 還會再跌，慢慢等不買 ④凌晨要生圖的性感情趣內衣＋吊帶襪，第一版嫌不夠騷。昨晚沒有「不許記下」的跡象，全晚照記。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796500844,
-  "text": "維護跑完，沒有 FAILED ʕ•ᴥ•ʔ\n\n收件匣移除 0 筆（7 天內或 status=new 全留），現有 36 筆。備份 `pb_data-20261206-040033.tar.gz`、117MB，裡面有 `data.db`（另含 auxiliary.db、logs.db）和 storage 檔案 1362 個，`~/backups` 現在剛好 14 份（順手刪掉最舊的 20261122）。"
- },
- {
   "job": "每週維修",
   "ts": 1796500834,
   "text": "🔧 每週維修\n・🧹 清掉 0 MB（cache 0 項、cron 紀錄 17 份）\n・⬆️ Hermes 落後 31 天（2652 個 commit；未升級，等你點頭）\n・📦 系統有 33 個套件可升級"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796500528,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-05T14:02:06Z\n • 本機最後一輪 5.9 小時前（20261205220030）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796500003,
-  "text": "五筆建議都處理完：落了 1 條真正新的——approve.once 要在前一個 tool call 先寫好，同一個 call 內寫無效（這條重複撞牆三次，值得記）；其餘丟掉：desktop 硬體規格與 BD2 帳號屬可現查的細節，停用技能／alpaca 那條屬於搜一下就有，另有兩筆只是把現有規則改寫或想刪掉 guard 那句（無法驗證，不動）。\n順手合併壓縮三處同義冗字（動漫線配方指路、參考簿、關站狀態）。\n五個檔案已移進 memory.archive，sweep 清乾淨，殘留 0。\n現在水位 91%（2,019／2,200），比進場前 93% 還低。"
  },
  {
   "job": "記憶審計",
