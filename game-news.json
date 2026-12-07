@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-08T01:05:52+08:00",
- "count": 227,
+ "updated": "2026-12-08T03:08:12+08:00",
+ "count": 229,
  "items": [
+  {
+   "cat": "game",
+   "title": "BlizzCon 2028 年 11 月回歸安納罕",
+   "note": "暴雪嘉年華確定 2028/11/18-19 在安納罕會展中心復辦，離上一屆隔了好幾年。",
+   "source": "Gematsu",
+   "ts": 1796667945,
+   "added": "2026-12-08T03:08:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Starfinder: Afterlight》2027/1/21 搶先體驗",
+   "note": "桌遊 Starfinder 世界觀改編的回合制故事 RPG，明年 1 月進 Early Access。",
+   "source": "Gematsu",
+   "ts": 1796667298,
+   "added": "2026-12-08T03:08:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Valor Mortis》New Game+ 更新 12/10",
+   "note": "Ghostrunner 團隊 One More Level 的一戰不死題材動作遊戲，12/10 推出 NG+ 重玩模式。",
+   "source": "Gematsu",
+   "ts": 1796665447,
+   "added": "2026-12-08T03:08:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Nitro Kid》2027/1/19 登主機",
+   "note": "tinyBuild 發行的 roguelike 卡牌構築，PC 版之後一次移植 PS5、Xbox Series 與 Switch。",
+   "source": "Gematsu",
+   "ts": 1796665057,
+   "added": "2026-12-08T03:08:12+08:00"
+  },
   {
    "cat": "game",
    "title": "STRANGER THAN HEAVEN 故事預告 第四幕熱海／第五幕新宿",
@@ -1801,22 +1833,6 @@
    "source": "4Gamers",
    "ts": 1796061600,
    "added": "2026-12-01T07:11:28+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《進擊的巨人3》試玩版 12 月 1 日推出",
-   "note": "光榮特庫摩×Omega Force，試玩版今天上架，離 11/24 那支 8 分鐘實機又近一步。",
-   "source": "Gematsu",
-   "ts": 1796056526,
-   "added": "2026-12-01T03:04:42+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Devolver Direct 發表會 12 月 3 日播出",
-   "note": "這場叫「Volvy's Game Factory」，Devolver 的年度發表會，獨立遊戲新作集中在那天。",
-   "source": "Gematsu",
-   "ts": 1796055075,
-   "added": "2026-12-01T03:04:42+08:00"
   }
  ]
 }
