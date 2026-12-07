@@ -1,23 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796652808,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1796644929,
-  "text": "健康檢查：20261207200029（範圍 web，79071 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79071（與上次 79063 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79071 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207180029 → 20261207200029）\n\n全部正常"
+  "ts": 1796652127,
+  "text": "健康檢查：20261207220029（範圍 web，79083 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79083（與上次 79071 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79083 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207200029 → 20261207220029）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796646929,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 12:01 UTC）\n\n<b>NEW 1 件</b>\n・Devil May Cry 4 - Collector's Edition（PS3: R2 ENG）　RM40／回RM10"
  },
  {
   "job": "今日新聞",
   "ts": 1796644918,
   "text": "📰 今天值得看的\n・薩爾達真人電影 4/30 上映，被評史詩級改編\n・燕雲十六聲明年出「江南」，跟《底特律：變人》聯動\n・Ado 叫粉絲別發 AI 二創：這會傷害創作者\n・Anthropic：中國肯停，就支持全球暫停 AI\n・魯路修 CLAMP 版模型彩樣公開，明年開訂\n・BigPay 服務中斷未修好，官方稱資金安全\n\n🔥 今天在討論\n泰國 BL／GL 圈整排刷榜（WilliamEst 演唱會、FoolInLove 新集、吉隆坡見面會），韓國是 Wonyoung 出道六年和 TWICE 成員，F1 麥拉倫和 Verstappen 賽後也在吵。\n\n已寫進 /home/rin/AI/news/digest.json（・ω・）"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796641948,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796639729,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 10:01 UTC）\n\n<b>NEW 1 件</b>\n・Yum Yum Cookstar（PS4: R3 CHI）　RM60／回RM30\n\n<b>RESTOCK 高價 2 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・My Hero Academia: All's Justice（Switch 2: R3 ENG）　售RM240／回RM120\n・Nintendo Switch Sports Resort（Switch 2: R2 ENG）　售RM220／回RM165\n\n<b>RESTOCK 其餘 2 件</b>\n・Disgaea Mayhem（Switch 2: R3 ENG）　售RM200／回RM100\n・Makaism: Frenzy of the Netherworld（Switch 2: R3 CHI）　售RM200／回RM100"
  },
  {
   "job": "記憶審計",
