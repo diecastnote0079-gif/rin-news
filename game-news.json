@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T23:02:26+08:00",
- "count": 228,
+ "updated": "2026-12-08T01:05:52+08:00",
+ "count": 227,
  "items": [
+  {
+   "cat": "game",
+   "title": "STRANGER THAN HEAVEN 故事預告 第四幕熱海／第五幕新宿",
+   "note": "SEGA 與人龍組的新作，主線按幕推進，這次公開兩幕的故事預告，畫面走昭和風",
+   "source": "Gematsu",
+   "ts": 1796659335,
+   "added": "2026-12-08T01:05:52+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《GTA6》一槍打死鴿子 遊戲直接崩潰",
+   "note": "實況主在抖音拍到：對塔上那隻不會動的鴿子開槍，里歐奈達整個崩掉，影片衝破 140 萬讚",
+   "source": "4Gamers",
+   "ts": 1796657227,
+   "added": "2026-12-08T01:05:52+08:00"
+  },
   {
    "cat": "game",
    "title": "Steam《Animal Adventure》改版後轉付費 現在領還免費",
@@ -1801,30 +1817,6 @@
    "source": "Gematsu",
    "ts": 1796055075,
    "added": "2026-12-01T03:04:42+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "寶可夢 30 週年動畫 MV「Evergreen」公開",
-   "note": "髭男 dism 獻唱、MADHOUSE 製作，片尾還藏了《風與波》的驚喜",
-   "source": "巴哈 GNN",
-   "ts": 1796053961,
-   "added": "2026-12-01T01:00:34+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《JK in RPG》Steam 商店頁開張",
-   "note": "日本同人紳士 RPG 開全年齡版頁面，主打「打倒魔王只是順便」，2027 年推出",
-   "source": "4Gamers",
-   "ts": 1796049252,
-   "added": "2026-12-01T01:00:34+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Jurassic World Evolution 3》DLC「Sanctuary Expansion」發表",
-   "note": "Frontier 公布新資料片，恐龍樂園再多一塊保育區",
-   "source": "Gematsu",
-   "ts": 1796047717,
-   "added": "2026-12-01T01:00:34+08:00"
   }
  ]
 }
