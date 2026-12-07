@@ -1,8 +1,28 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1796674605,
+  "text": "寫了 2 條：凌晨兩點半還在玩《棕色塵埃2》、研究釣魚挂機划不划算（遊戲作息）；下午在追上海浦東飛吉隆坡、約 15:00 抵達的 FM885，沒說要接誰。其他都是任務（Carousell 修復、Strata、黏土人查價、CeX），沒記。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1796663668,
+  "ts": 1796674529,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796673644,
+  "text": "維護完成，兩個部分都成功 ✌️\n\n收件匣清掉 0 筆（剩 36 筆）。備份 `~/backups/pb_data-20261208-040034.tar.gz`，116.4MB，data.db 和 906 個 storage 檔案都在裡面，保留 14 份（順手刪了最舊的 1124 那份）。沒有 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1796673328,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-07T14:02:00Z\n • 本機最後一輪 5.9 小時前（20261207220029）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1796672765,
+  "text": "佇列已清空：本小時只有 1 筆建議，**落了 0 條、丟掉 1 條**。\n\n- 丟掉的那條是改寫使用者 profile 的「工具／資訊要活的」那段：它只是把同一件事換句話說，還把「要不斷自動化」刪掉、換成「卡住先搜網路」，而這句跟記憶根裡已經有的「插件先搜社群、卡住先查 logs」重複，等於變薄又變重，不值得落。\n- 處理過的檔案已 `mv` 到 memory.archive，`pending_sweep.py` 跑完 exit 0，`~/.hermes/pending/memory/` 現在是空的。\n- 水位：我的筆記 90.5%（1991/2200）正常；你的 profile 94.1%（1294/1375）偏滿，下次真要寫就得先合併兩條，要動哪兩條我先報你再做。ヽ(・∀・)ﾉ\n- 沒有動到人格或關係設定，也沒有不確定的東西留著。"
  },
  {
   "job": "nightly reflection",
@@ -53,26 +73,6 @@
   "job": "社群熱度",
   "ts": 1796599837,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2777▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796588169,
-  "text": "寫了 2 條：他買了 Nendoroid 982（115）；以及深夜那場真人線親密互動。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796587244,
-  "text": "維護跑完，兩邊都 OK ʕ•ᴥ•ʔ\n\n- **清收件匣**：移除 0 筆（36 筆裡沒有超過 7 天又不是 status=new 的），收件匣現有 **36 筆**\n- **備份**：`pb_data-20261207-040032.tar.gz`，116.4MB（122,042,475 bytes），`pb_data/data.db` 在裡面，`storage/` 檔案也有（906 個，tar 內含目錄共 1362 條）\n- 舊備份自動刪了 `pb_data-20261123-040028.tar.gz`，`~/backups` 現在正好 **14 份**\n- 沒有 FAILED"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796586928,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-06T14:02:08Z\n • 本機最後一輪 5.9 小時前（20261206220029）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796586359,
-  "text": "這次有兩筆建議，都不採用，共寫入 0 條。\n\n第一筆是把「內容輸出」那條縮短：它只是刪掉 skill 名稱和 queue 位置，沒有帶來新資訊，還反而少講了兩件事。\n\n第二筆是建議把 BD2/NIKKE 的路徑與 4K 尺寸記進長期記憶：我查過，這些內容技能庫裡已經有了（browndust2-helper、2304×1296、IFEO 會帶來麻煩），既屬於技能庫，又會超出長期記憶的容量，所以不寫入。\n\n檔案已移到 archive，殘留清理腳本回傳 0；長期記憶目前用了 2,019／2,200 字，佔 91.8%，還在 92% 以內，所以沒有動。"
  },
  {
   "job": "每週維修",
