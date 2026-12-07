@@ -1,5 +1,35 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796609368,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796608927,
+  "text": "健康檢查：20261207100029（範圍 web，79023 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79023（與上次 79023 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79023 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261207083029 → 20261207100029）\n\n全部正常"
+ },
+ {
+  "job": "記憶審計",
+  "ts": 1796605318,
+  "text": "**記憶審計（只讀，未改任何檔）— 2026-12-07 09:00**\n\n**MEMORY.md｜2019 字／91.8%（餘 181）**\n1. M11「生圖只跑他指定的線…手不入鏡」＝USER35「出圖標準…手不入鏡」→ 重複。建議：線的配方留 MEMORY，臉／手標準留 USER（合併）\n2. M13「影片＝官方預告剪輯」＝USER29「素材用官方預告、片尾只放 logo」→ 重複。建議素材規則收在 MEMORY，USER 只留「影片由我做」（合併）\n3. M19「許可邊界…刪他東西先問」≈USER31「別多手刪他正在用的東西」→ 同一條散兩處。建議併回 M19（合併）\n4. M3「值讀 ~/.hermes/bws_cache.json」vs M17「憑證走 hermes secrets bitwarden sync」→ 兩個權威來源沒寫誰優先。建議改寫成「先 sync 再讀 cache」（改寫）\n5. M7「ROG 5s 走 phone-harness 無線 adb 192.168.0.3:5555」→ 與實況不符：機器長期插在 rin-box，tcpip 5555 重開機即失效。建議補這句（改寫）\n6. M5「cex-demo-b.html 別混」→ 該檔已不在（現存 cex-demo-b-full.html＋backup-*）。建議改名（改寫）\n7. M1「活派出去」vs USER9「能自己做的別交給他做」→ 客體不同（子代理 vs 他）但易誤讀。建議 M1 補「派＝派子代理」（改寫）\n8. Letta／D:\\AI／舊 cron job id／Windows gateway 殘留：**這軸乾淨**\n\n**USER.md｜1312 字／95.4%（餘 63，最該處理）**\n9. U25「不止损」簡體＋錯字 → 改「不止損」（改寫）\n10. 只剩 63 字餘裕；上面第 1–3 條的重複刪掉剛好換回空間（建議）\n\n**ops/**\n11. toolchain.md 半遷移未完成：`~/AI/anima\\split_files\\`、`~/AI/ComfyUI\\_tools\\anima_run.py`、`cd /d/AI/...`、ComfyUI `127.0.0.1:8188`（本機 8188 沒開，實跑在 desktop-akpf18q）。MEMORY 指它當工具地圖，優先修（改寫）\n12. toolchain.md:76 ＋ legacy-transcripts-index.md「原檔 ~/.letta/transcripts/…」→ 已不存在（全機無 transcript.jsonl），索引等於不可回查（加註或刪）\n13. active-tasks.md「搬家清單：HERMES_HOME → D:\\hermes」整段（含 `C:\\Users\\GI"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796605235,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 63 → 61 件\n   最低在售 ¥51,000 → ¥51,400\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 71 件\n   最低在售 ¥37,300 → ¥37,000\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,800,000 → ¥2,880,000"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796603730,
+  "text": "🎮 <b>CeX 遊戲</b>（12-07 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796603526,
+  "text": "健康檢查：20261207083029（範圍 web，79023 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79023（與上次 79023 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79023 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261206220029 → 20261207083029）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1796602233,
   "text": "【⚡ 建議動手】\n• 用 Strata（MIT、支援 3070 Ti）跑 Qwen4-35B-A3B Compact 11.5GB：約 1 小時、大半在下載 → 之後分類／摘要／看圖全在本機跑，不燒 token；它 9 月才冒起、issue 兩千多，先看 issue 再裝，下載 11.5GB 要先得你同意。"
@@ -13,11 +43,6 @@
   "job": "社群熱度",
   "ts": 1796599837,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2777▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796598508,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -45,38 +70,13 @@
   "text": "改了 3 個 skill、共 4 條：\n\n- **figure-prices**（2 條）— ①「查不到 ≠ 不值錢」從內文深處提到檔頭 ⛔（今天又犯一次，位置錯了等於沒寫），舊的日期敘述刪掉只留指路；② 他用編號問就第一行先答那一隻，再講照片裡其他款（今天「982 呢」被漏掉才補）。\n- **windows-remote-admin**（1 條）— 他說「外面有教程」就先搜再動手；擋程式用防火牆輸出規則、不用 IFEO（會把 launcher 介面一起禁掉），講「擋好了」前要回讀規則本體貼給他。\n- **game-afk-automation**（1 條，兩句）— 模板工具的內建錨點只覆蓋作者截過的畫面，交付前先對照；截圖只取客戶區、解析度跟遊戲走（縮放模板而不是改他的設定）。\n\n（BD2 酒館／奧爾施泰因那條昨晚已寫進 brown-dust-2，不重複。）"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796567730,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-06 14:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Call of Duty: Modern Warfare 2 (2022)（PS4: R2 ENG）　售RM170／回RM85\n・Halo: Campaign Evolved (No DLC)（PS5: R2 ENG）　售RM220／回RM110"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796565736,
-  "text": "健康檢查：20261206220029（範圍 web，79023 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79023（與上次 79010 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79023 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261206200029 → 20261206220029）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796558524,
   "text": "📰 今天值得看的\n・GTA6 無光碟版照破紀錄，Steam 11 月營收首次下滑\n・仙劍四重製版定 2027/5/28 中國上市，仙劍三重製確認\n・One Piece 卡 11/28 起禁 6 張、5 組禁止配對\n・Anthropic 與 OpenAI 聯手：AI 找出密碼學弱點，提早轉後量子\n・YouTube 排除純 AI 音樂分潤，也開抓 AI 仿冒人聲\n・MH370 海底搜尋今重啟，南印度洋尚餘 7,400 平方公里\n\n🔥 今天在討論\n泰國 BL 圈今晚掃榜，WilliamEst 演唱會、Joong Dunk 香港場佔前排；韓團那邊 BTS 巡演、TWICE 六週年同 Jin 生日輪著上，中間夾 Galaxy S26 Ultra 爆料同英超一堆球員名。\n\ndigest.json 已覆寫到 `/home/rin/AI/news/digest.json`（6 條，link 全部對回 items.json 原連結）。另外講一句：這環境沒有 write_file 這件工具，我是用 python 寫檔，結果一樣 (๑•́ ₃ •̀๑)"
  },
  {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796518835,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥52,400 → ¥51,000\n📈 Luffy SEC-SP EB04-061\n   A ¥1,300,000 → ¥1,250,000\n   PSA10 ¥1,588,888 → ¥1,590,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796517124,
-  "text": "健康檢查：20261206083029（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78956 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261205220030 → 20261206083029）\n\n全部正常"
- },
- {
   "job": "每週維修",
   "ts": 1796500834,
   "text": "🔧 每週維修\n・🧹 清掉 0 MB（cache 0 項、cron 紀錄 17 份）\n・⬆️ Hermes 落後 31 天（2652 個 commit；未升級，等你點頭）\n・📦 系統有 33 個套件可升級"
- },
- {
-  "job": "記憶審計",
-  "ts": 1796000523,
-  "text": "記憶審計完成，**只讀未改**（10 項發現）：\n\n1. **矛盾** MEMORY.md:11「看圖用 delegate_task(images=)」↔:21「delegate_task 目前必報錯」→ 建議合併成一條：delegate 壞時看圖的替代方案寫實測過的那條。\n2. **矛盾** MEMORY.md:15「子代理同用 deepseek」↔:21 delegate 報錯；且 ops/active-tasks.md:33 仍寫子代理＝Nous Portal `solar-mini4:free`，實查 config 是 opencode-go/deepseek→ 三處互斥，建議以 config 為準，刪掉另兩處舊描述。\n3. **佔水位** MEMORY.md:17 情話一句（2026-11-20 00:37），非規則，占 34 字硬上限→ 建議移到 DREAMS.md（要你點頭才動，C 級）。\n4. **需註明範圍** USER.md:5「網站文案英主中輔」↔:33「英文客群暫緩（2026-11-14）」→ 不是真矛盾，但建議在 :33 補「不影響站內文案」。\n5. **與 persona 重複** USER.md:21「回覆固定用顏文字…會鬧會頂嘴」persona 已有同條→ 建議只留後半「給他『去學 X』別做成作業」。\n6. **過期整段** ops/active-tasks.md:42–56「HERMES_HOME → D:\\hermes 搬家清單」＋:40 `D:\\AI\\ComfyUI` ＋:49 `C:\\Users\\GIll\\...`＋:50 Windows gateway .bat → 主機已換 Linux rin-box，建議整段刪或改現況。\n7. **過期日期** ops/active-tasks.md:27「profiles/rin（Letta 時代）2026-11-01 之後問他要不要清」→ 逾期未結，建議問一次或標 archived。\n8. **排程錯** ops/cron-ops.md:30 寫 `cex-3h` `e1c97b261035` 跑 10/13/16/19/22 → 實際已改 `cex-2h`、跑 10,12,14,16,18,20,22。\n9. **排程錯** ops/cron-ops.md:35 寫 `tax-backup` 已暫停 → jobs.json 顯示啟用中（每天 04:00），建議校正（或真的暫停，先問你）。\n10. **索引舊** ops/MEMORY.md 索引仍列 `machine-migration.md`／`handoff.md`（Letta 時代格式），ops/ 底下也無 INDEX.md 指路。\n11. 待確認：DREAMS.md 2026-11-06 記錄「MEMORY.md 1"
  }
 ]
