@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-07T03:33:15+08:00",
- "count": 228,
+ "updated": "2026-12-07T11:43:16+08:00",
+ "count": 231,
  "items": [
+  {
+   "cat": "tech",
+   "title": "Intel Arc Pro B65 Super 顯卡 32GB 攻本地 AI",
+   "note": "第一個掛「Super」招牌的不是 NVIDIA 而是 Intel：32GB 記憶體、工作站定位、主打在本機跑 AI。",
+   "source": "科技新報",
+   "ts": 1796610957,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "傳 Intel Core 2000 系列 2027 年登場",
+   "note": "Raptor Lake 換個名字續命：桌機 Core 2000、筆電 Core 2000HX，爆料指 2027 年上。",
+   "source": "科技新報",
+   "ts": 1796610320,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Chrome 停止支援早期 Windows 10 版本",
+   "note": "低於 1809 版的 Win10 以後收不到 Chrome 更新，被指內建硬體偵測、順手推人換機。",
+   "source": "電腦王阿達",
+   "ts": 1796608702,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《PUBG》之父工作室破產 25 人全被解雇",
+   "note": "Brendan Greene 的 PLAYERUNKNOWN Productions 八月已破產、12/3 才曝光，三款新作停更，25 人一個不留。",
+   "source": "4Gamers",
+   "ts": 1796608558,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Intel 12～14 代 CPU 超執行緒漏洞 官方不修",
+   "note": "官方規格文件直接承認超執行緒有 bug，12／13／14 代與部分 Core Ultra 中招，Intel 表明不打算修。",
+   "source": "電腦王阿達",
+   "ts": 1796606864,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《聖火降魔錄 Fortune's Weave》DLC 第二彈 12/16 上線",
+   "note": "Expansion Pass Wave 2「Godly Aid」12 月 16 日推出。",
+   "source": "Gematsu",
+   "ts": 1796605078,
+   "added": "2026-12-07T11:43:16+08:00"
+  },
   {
    "cat": "game",
    "title": "本週日本遊戲發售 進擊的巨人3＋雷頓教授新作",
@@ -1801,30 +1849,6 @@
    "source": "電腦王阿達",
    "ts": 1796007935,
    "added": "2026-11-30T12:40:57+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《夢幻魔法公主》聯動《天穗之咲稻姬》 首度 75 折",
-   "note": "女兒養成模擬遊戲加兩款咲稻姬主題新衣和聯動漫畫，同步開賣以來第一次打折。",
-   "source": "4Gamers",
-   "ts": 1796003556,
-   "added": "2026-11-30T10:38:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Seasons of Books and Keys》2027/1/28 發售",
-   "note": "米澤穗信推理小說改編的「戲劇式冒險」遊戲，鎖定 2027 年 1 月底。",
-   "source": "Gematsu",
-   "ts": 1796000767,
-   "added": "2026-11-30T10:38:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "本週日本遊戲發售：魔物獵人荒野登Switch 2、DQ怪獸仙境新作",
-   "note": "這週日本發售表重點：《魔物獵人 荒野》Switch 2 版＋同捆機（只收日文）、DQ怪獸仙境《凋零世界》全球同步、Xenoblade 3 Switch 2 版。",
-   "source": "Gematsu",
-   "ts": 1795979361,
-   "added": "2026-11-30T04:32:30+08:00"
   }
  ]
 }
