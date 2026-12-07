@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796663668,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1796657602,
   "text": "改了 3 個 skill、共 4 條：figure-prices 1（名稱只抄原文不猜譯名）、hunting-cex 1（比對歷史先對 box_id，不靠名字像）、flight-schedule-lookup 2（「X點左右」到達／起飛兩組都給；沒軌跡不講飛機在哪）。"
@@ -8,11 +13,6 @@
   "job": "cex gaming digest",
   "ts": 1796654129,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 14:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・EA Sports FC 27（Switch: R2 ENG）　售RM210／回RM105\n・Need For Speed Most Wanted '12（PS Vita: R2 ENG）　售RM50／回RM25\n・Terminator: Resistance Enhanced（PS5: R2 ENG）　售RM50／回RM25"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796652808,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
