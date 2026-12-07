@@ -1,5 +1,20 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1796602233,
+  "text": "【⚡ 建議動手】\n• 用 Strata（MIT、支援 3070 Ti）跑 Qwen4-35B-A3B Compact 11.5GB：約 1 小時、大半在下載 → 之後分類／摘要／看圖全在本機跑，不燒 token；它 9 月才冒起、issue 兩千多，先看 issue 再裝，下載 11.5GB 要先得你同意。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796601802,
+  "text": "【⚡ 建議動手】\n• 用 Strata（MIT、支援 3070 Ti）跑 Qwen4-35B-A3B Compact 11.5GB：約 1 小時、大半在下載 → 之後分類／摘要／看圖全在本機跑，不燒 token；它 9 月才冒起、issue 兩千多，先看 issue 再裝，下載 11.5GB 要先得你同意。\n【第一節｜AI 工具】\n1. Qwen4-35B-A3B：35B 總參數、每步只動 3B 的稀疏模型，原生 100 萬 token context，GGUF 已附 mmproj 視覺投影。\n對我們：官方建議 12GB 卡起跳，8GB 的 3070 Ti 要靠 RAM 補，速度未知。\n結論：值得試，但只當離線雜工，不換現在的主模型。\n2. Hermes Agent v0.23.6（canary，12/04）：MCP 自動協定翻到 SDK v2 的 server/discover-first，`hermes mcp` CLI 收成 6 個動詞、砍掉 --connect-timeout。\n對我們：MCP 是大改，工具鏈有斷線風險，而且這版還是 canary。\n結論：觀察就好，等正式版再升。\n3. Claude Code v2.1.337：終端機可直接 `/plugin install owner/repo` 裝插件；修掉 Linux 上大量檔案增刪時記憶體漲到 GB 級、CPU 100% 的問題。\n對我們：我們跑 opencode，吃不到這條修復。\n結論：不用管。\n4. ComfyUI v0.47.0（12/02）：新增 w3／w5 量化格式，缺 custom node 資料夾不再讓啟動崩潰，其餘大多是第三方 API 節點。\n對我們：w3／w5 能再壓模型體積，對 8GB 卡有想像空間；Z-Image／AniSee 那條線沒被動到。\n結論：觀察就好，別急著升。\n【第二節｜🔧 新奇專案】\nwebcadr：把 1980 年代 MIT CADR Lisp 機器原封不動搬進瀏覽器——原版開機 PROM、微碼 323、系統磁碟都不改，開頁就進 Lisp Listener。\n為什麼有趣：真的能打 Zetalisp、開 Zmacs 編輯器、逛它的視窗系統，網址加 ?tier=0 還能看到純模擬速度，比一般復古網頁硬得多。\nLyra：一個人在 8GB 的 3060 Ti 上從零訓練 326M 參數模型，6.4B token 跑了一週多，訓練與微調腳本全開源。\n為什麼有趣：跟你 3070 Ti 同一個記憶體級別，可以照著看一次「小模型從零出生」的完整過程，不是微調別人的。\nOpenVGal：把一疊圖片資料夾變成可以走進去的 3D 展廳（Babylon.js、MIT），瀏覽器內建好就能下載自帶 zip，放自己的機器。\n為什麼有趣：你的生圖可以直接掛成一面牆的展覽，手機開連結就能逛"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796599837,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2777▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796598508,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -53,21 +68,6 @@
   "job": "cex 0830",
   "ts": 1796517124,
   "text": "健康檢查：20261206083029（範圍 web，78956 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 78956（與上次 78956 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    78956 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261205220030 → 20261206083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796515833,
-  "text": "⚡ **建議動手**\n・今晚唯一值得動的：跑 `hermes update` 升到 v0.23.6 —— 10 分鐘，版本落後就補；官方把逐條修復留到 v0.24.0 才公開，所以升完先跑一次 `verify_open_items.sh` 對一遍。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796515336,
-  "text": "🌙 **12/06 日報｜AI 工具＋新奇專案**\n\n⚡ **建議動手**\n・今晚唯一值得動的：跑 `hermes update` 升到 v0.23.6 —— 10 分鐘，版本落後就補；官方把逐條修復留到 v0.24.0 才公開，所以升完先跑一次 `verify_open_items.sh` 對一遍。\n\n**第一節｜AI 工具**\n1. Hermes v0.23.6（12/1）：586 個 PR 打包成穩定版，明列重點是 Feishu／QQ／DingTalk／微信搬出核心變插件、slash 指令收斂成 `/verbose`、llm-wiki 多了 opt-in 的 typed-graph。\n　對我們：Telegram 線沒被動到，但幾個 slash 指令被併進父指令，腳本寫死舊指令的要改。\n　→ 值得升。\n\n2. Qwen4-35B-A3B（12/3）：阿里開的 Qwen4 首個開放權重，35B 主參數只點亮約 3.8B、1M context、直接吃圖和影片、Apache 2.0。\n　對我們：你那張 8GB 3070 Ti 吃不下（3-bit 也要 18GB RAM 走 SSD 串流），而且分數全是阿里自己的數。\n　→ 觀察就好。\n\n3. MiniCPM5-15B-A2.5B（12/3）：OpenBMB 的 15B MoE（2.5B 活躍）、524k context，Q4_K_M 只有 6.8GB，主打手機／單卡跑 agent。\n　對我們：少數真塞得進你 8GB 的新模型，也自稱相容 Codex／Claude Code 那類 harness；但 2.5B 活躍的腦子不會超過你嫌笨的 8B。\n　→ 觀察就好。\n\n4. Molmo 3（12/3）：Ai2 開的視覺模型（4B／8B），不只描述圖，還能估深度、距離、視角，權重＋訓練資料＋程式碼全開。\n　對我們：看圖你已有免費 delegate 線，本地只在「大量批次、不外傳」才有意義；4B 版才比較有機會上你這張卡。\n　→ 觀察就好。\n\n**第二節｜🔧 新奇專案**\n・jingyaogong/minimind：兩小時從零訓一個 64M 小模型，資料、訓練腳本、成品全在 repo。\n　爽點是自己當一次「預訓練作者」——看著 loss 掉、跟親手養的模型講第一句話，跟下載權重完全是兩種感覺；你的卡也夠跑。\n\n・thesysdev/openui：讓模型不回文字、直接回一組可互動介面元件的開放標準，有 TS 和 SwiftUI 兩套實作。\n　玩法很怪：dashboard 不再寫死，是每次現生成——你那種卡價清單頁可以想成「問一句就長出一個版面」。\n\n・dmtrKovalenko/fframes：用程式碼寫影片時間軸的 Rust 渲染框架，走 Skia，主打真的快（一天 +523 星）。\n　把剪輯變成寫程式，片尾、字卡、數據"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796513433,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3839💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2771▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
