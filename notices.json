@@ -1,5 +1,15 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1796657602,
+  "text": "改了 3 個 skill、共 4 條：figure-prices 1（名稱只抄原文不猜譯名）、hunting-cex 1（比對歷史先對 box_id，不靠名字像）、flight-schedule-lookup 2（「X點左右」到達／起飛兩組都給；沒軌跡不講飛機在哪）。"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796654129,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 14:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・EA Sports FC 27（Switch: R2 ENG）　售RM210／回RM105\n・Need For Speed Most Wanted '12（PS Vita: R2 ENG）　售RM50／回RM25\n・Terminator: Resistance Enhanced（PS5: R2 ENG）　售RM50／回RM25"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796652808,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -8,11 +18,6 @@
   "job": "cex 2h",
   "ts": 1796652127,
   "text": "健康檢查：20261207220029（範圍 web，79083 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79083（與上次 79071 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79083 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207200029 → 20261207220029）\n\n全部正常"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796646929,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 12:01 UTC）\n\n<b>NEW 1 件</b>\n・Devil May Cry 4 - Collector's Edition（PS3: R2 ENG）　RM40／回RM10"
  },
  {
   "job": "今日新聞",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1796586359,
   "text": "這次有兩筆建議，都不採用，共寫入 0 條。\n\n第一筆是把「內容輸出」那條縮短：它只是刪掉 skill 名稱和 queue 位置，沒有帶來新資訊，還反而少講了兩件事。\n\n第二筆是建議把 BD2/NIKKE 的路徑與 4K 尺寸記進長期記憶：我查過，這些內容技能庫裡已經有了（browndust2-helper、2304×1296、IFEO 會帶來麻煩），既屬於技能庫，又會超出長期記憶的容量，所以不寫入。\n\n檔案已移到 archive，殘留清理腳本回傳 0；長期記憶目前用了 2,019／2,200 字，佔 91.8%，還在 92% 以內，所以沒有動。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796571170,
-  "text": "改了 3 個 skill、共 4 條：\n\n- **figure-prices**（2 條）— ①「查不到 ≠ 不值錢」從內文深處提到檔頭 ⛔（今天又犯一次，位置錯了等於沒寫），舊的日期敘述刪掉只留指路；② 他用編號問就第一行先答那一隻，再講照片裡其他款（今天「982 呢」被漏掉才補）。\n- **windows-remote-admin**（1 條）— 他說「外面有教程」就先搜再動手；擋程式用防火牆輸出規則、不用 IFEO（會把 launcher 介面一起禁掉），講「擋好了」前要回讀規則本體貼給他。\n- **game-afk-automation**（1 條，兩句）— 模板工具的內建錨點只覆蓋作者截過的畫面，交付前先對照；截圖只取客戶區、解析度跟遊戲走（縮放模板而不是改他的設定）。\n\n（BD2 酒館／奧爾施泰因那條昨晚已寫進 brown-dust-2，不重複。）"
  },
  {
   "job": "每週維修",
