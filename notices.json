@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796631089,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex 2h",
-  "ts": 1796630527,
-  "text": "健康檢查：20261207160029（範圍 web，79042 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79042（與上次 79025 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79042 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207140029 → 20261207160029）\n\n全部正常"
+  "ts": 1796637728,
+  "text": "健康檢查：20261207180029（範圍 web，79063 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79063（與上次 79042 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79063 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207160029 → 20261207180029）\n\n全部正常"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796625328,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 06:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Hades（PS5: R3 ENG）　售RM120／回RM60"
+  "ts": 1796632530,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 08:01 UTC）\n\n<b>NEW 3 件</b>\n・Disgaea Mayhem（Switch 2: R3 ENG）　RM200／回RM100\n・Makaism: Frenzy of the Netherworld（Switch 2: R3 CHI）　RM200／回RM100\n・My Hero Academia: All's Justice（Switch 2: R3 ENG）　RM240／回RM120\n\n<b>RESTOCK 高價 2 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Disgaea 7 Complete（Switch 2: R2 ENG）　售RM260／回RM130\n・F1 25（PS5: R2 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 3 件</b>\n・Destiny (No DLC)（PS4: R3 ENG）　售RM15／回RM2\n・F1 24（PS4: R2 ENG）　售RM210／回RM105\n・Harvest Moon: Echoes of Teradea（Switch 2: R3 ENG）　售RM160／回RM80"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796631089,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "記憶審計",
