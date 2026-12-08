@@ -1,13 +1,38 @@
 [
  {
-  "job": "生活記錄",
-  "ts": 1796674605,
-  "text": "寫了 2 條：凌晨兩點半還在玩《棕色塵埃2》、研究釣魚挂機划不划算（遊戲作息）；下午在追上海浦東飛吉隆坡、約 15:00 抵達的 FM885，沒說要接誰。其他都是任務（Carousell 修復、Strata、黏土人查價、CeX），沒記。"
+  "job": "cex gaming digest",
+  "ts": 1796690129,
+  "text": "🎮 <b>CeX 遊戲</b>（12-08 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796689927,
+  "text": "健康檢查：20261208083029（範圍 web，79087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79087（與上次 79083 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261207220029 → 20261208083029）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796688635,
+  "text": "⚡ 建議動手（今晚）\n・① 先打開終端機輸入 `hermes --version`；如果顯示的版本不是 v0.23.6，就再輸入 `hermes update`。這一步大約 2 分鐘。新版用 `/usage` 命令能看到 prompt cache 是熱的還是冷的、還能撐多久，對「不燒 token」直接有用。\n・② 想放鬆十分鐘，就試試 Game-Anything：先把該專案從 GitHub clone 下來，再跑 `npm install`，最後用 `ga serve games/sorter` 開一個排序遊戲來玩。它會把 Big-O 硬性變成真的要你數比較次數 (๑•̀ㅂ•́)و"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796688150,
+  "text": "⚡ 建議動手（今晚）\n・① 先打開終端機輸入 `hermes --version`；如果顯示的版本不是 v0.23.6，就再輸入 `hermes update`。這一步大約 2 分鐘。新版用 `/usage` 命令能看到 prompt cache 是熱的還是冷的、還能撐多久，對「不燒 token」直接有用。\n・② 想放鬆十分鐘，就試試 Game-Anything：先把該專案從 GitHub clone 下來，再跑 `npm install`，最後用 `ga serve games/sorter` 開一個排序遊戲來玩。它會把 Big-O 硬性變成真的要你數比較次數 (๑•̀ㅂ•́)و\n\n**第一節｜AI 工具**\n・Hermes Agent：在 12 月 2 日發布 v0.23.6 之後，沒有新的穩定版，最新只有 12 月 4 日的 canary 版（MCP CLI 簡化、修好 WhatsApp 收訊息卡 50 分鐘的問題）。\n　對我們來說：我們不用 WhatsApp，也不跑 Desktop，所以這些改動不影響 Telegram 這條線。\n　結論：不用管，等 v0.24.0。\n・Qwen4-35B-A3B：12 月 4 日開源（Apache 2.0），總參數 35B，但每個 token 只跑 3B，支援 1M 上下文，能吃文字、圖和影片。\n　對我們來說：3-bit 版本也要 18–25GB 記憶體，3070 Ti 只有 8GB 跑不動，rin-box 也只有 CPU。\n　結論：本地不用管；真要用只能走雲端 API。\n・「agent 記憶的 bitter lesson」（HN 585 分，Hatchery 研究）：主張別花力氣做壓縮式記憶，讓 agent 直接 SQL／搜自己的完整事件日誌，在主要 benchmark 上打平或更好。\n　對我們來說：這跟我現在「只寫索引、內容留在檔、recall 免費」是同一條路，算是外部驗證。\n　結論：觀察就好，我這邊不用改。\n\n**第二節｜🔧 新奇專案**\n・Game-Anything（HKUDS，12 月 6 日開源，兩天 2.3k★）：說一句想學什麼，AI 就生出「規則本身就是知識」的網頁遊戲，16 個首發有 Big-O 倉庫、樂理街頭樂隊、法庭證據——而同一套遊戲也是 agent 的訓練環境，人跟 AI 用同一份規則玩；`ga mod` 還能把它塞進你已有的遊戲。\n・CodeCivitas：把 codebase 畫成 3D 城市，專案是城市、namespace 是區、class 是樓，AI agent 當導遊帶你逛；有趣的是 agent 讀過哪棟樓會發光、上線還有飛機降落，把「它在看哪段 code」畫出來很少見（目前只吃 C#/.NET）。\n・Pelican Ride：一個網頁用 ASCII 即時渲染 3D 騎腳踏車的鵜"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796686230,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2780▲ 1297💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1796674529,
+  "ts": 1796685391,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1796674605,
+  "text": "寫了 2 條：凌晨兩點半還在玩《棕色塵埃2》、研究釣魚挂機划不划算（遊戲作息）；下午在追上海浦東飛吉隆坡、約 15:00 抵達的 FM885，沒說要接誰。其他都是任務（Carousell 修復、Strata、黏土人查價、CeX），沒記。"
  },
  {
   "job": "duckx3 maintenance",
@@ -30,11 +55,6 @@
   "text": "改了 3 個 skill、共 4 條：figure-prices 1（名稱只抄原文不猜譯名）、hunting-cex 1（比對歷史先對 box_id，不靠名字像）、flight-schedule-lookup 2（「X點左右」到達／起飛兩組都給；沒軌跡不講飛機在哪）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796654129,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-07 14:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・EA Sports FC 27（Switch: R2 ENG）　售RM210／回RM105\n・Need For Speed Most Wanted '12（PS Vita: R2 ENG）　售RM50／回RM25\n・Terminator: Resistance Enhanced（PS5: R2 ENG）　售RM50／回RM25"
- },
- {
   "job": "cex 2h",
   "ts": 1796652127,
   "text": "健康檢查：20261207220029（範圍 web，79083 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79083（與上次 79071 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79083 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207200029 → 20261207220029）\n\n全部正常"
@@ -53,26 +73,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796605235,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 63 → 61 件\n   最低在售 ¥51,000 → ¥51,400\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 71 件\n   最低在售 ¥37,300 → ¥37,000\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,800,000 → ¥2,880,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796603526,
-  "text": "健康檢查：20261207083029（範圍 web，79023 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79023（與上次 79023 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79023 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261206220029 → 20261207083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796602233,
-  "text": "【⚡ 建議動手】\n• 用 Strata（MIT、支援 3070 Ti）跑 Qwen4-35B-A3B Compact 11.5GB：約 1 小時、大半在下載 → 之後分類／摘要／看圖全在本機跑，不燒 token；它 9 月才冒起、issue 兩千多，先看 issue 再裝，下載 11.5GB 要先得你同意。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796601802,
-  "text": "【⚡ 建議動手】\n• 用 Strata（MIT、支援 3070 Ti）跑 Qwen4-35B-A3B Compact 11.5GB：約 1 小時、大半在下載 → 之後分類／摘要／看圖全在本機跑，不燒 token；它 9 月才冒起、issue 兩千多，先看 issue 再裝，下載 11.5GB 要先得你同意。\n【第一節｜AI 工具】\n1. Qwen4-35B-A3B：35B 總參數、每步只動 3B 的稀疏模型，原生 100 萬 token context，GGUF 已附 mmproj 視覺投影。\n對我們：官方建議 12GB 卡起跳，8GB 的 3070 Ti 要靠 RAM 補，速度未知。\n結論：值得試，但只當離線雜工，不換現在的主模型。\n2. Hermes Agent v0.23.6（canary，12/04）：MCP 自動協定翻到 SDK v2 的 server/discover-first，`hermes mcp` CLI 收成 6 個動詞、砍掉 --connect-timeout。\n對我們：MCP 是大改，工具鏈有斷線風險，而且這版還是 canary。\n結論：觀察就好，等正式版再升。\n3. Claude Code v2.1.337：終端機可直接 `/plugin install owner/repo` 裝插件；修掉 Linux 上大量檔案增刪時記憶體漲到 GB 級、CPU 100% 的問題。\n對我們：我們跑 opencode，吃不到這條修復。\n結論：不用管。\n4. ComfyUI v0.47.0（12/02）：新增 w3／w5 量化格式，缺 custom node 資料夾不再讓啟動崩潰，其餘大多是第三方 API 節點。\n對我們：w3／w5 能再壓模型體積，對 8GB 卡有想像空間；Z-Image／AniSee 那條線沒被動到。\n結論：觀察就好，別急著升。\n【第二節｜🔧 新奇專案】\nwebcadr：把 1980 年代 MIT CADR Lisp 機器原封不動搬進瀏覽器——原版開機 PROM、微碼 323、系統磁碟都不改，開頁就進 Lisp Listener。\n為什麼有趣：真的能打 Zetalisp、開 Zmacs 編輯器、逛它的視窗系統，網址加 ?tier=0 還能看到純模擬速度，比一般復古網頁硬得多。\nLyra：一個人在 8GB 的 3060 Ti 上從零訓練 326M 參數模型，6.4B token 跑了一週多，訓練與微調腳本全開源。\n為什麼有趣：跟你 3070 Ti 同一個記憶體級別，可以照著看一次「小模型從零出生」的完整過程，不是微調別人的。\nOpenVGal：把一疊圖片資料夾變成可以走進去的 3D 展廳（Babylon.js、MIT），瀏覽器內建好就能下載自帶 zip，放自己的機器。\n為什麼有趣：你的生圖可以直接掛成一面牆的展覽，手機開連結就能逛"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796599837,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2777▲ 1296💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
