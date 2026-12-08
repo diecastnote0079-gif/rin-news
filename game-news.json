@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T23:42:30+08:00",
- "count": 233,
+ "updated": "2026-12-09T01:48:10+08:00",
+ "count": 234,
  "items": [
+  {
+   "cat": "game",
+   "title": "《The Hong Kong Massacre》DLC「The Reaper」發表",
+   "note": "俯視角槍戰老作的資料片，Untold Tales 與 VRESKI 掛名，內容未公開。",
+   "source": "Gematsu",
+   "ts": 1796748776,
+   "added": "2026-12-09T01:48:10+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Cairn》2027 年春季登 Xbox Series",
+   "note": "《Furi》團隊 The Game Bakers 的攀岩生存作，結束主機獨佔，PC 同步。",
+   "source": "Gematsu",
+   "ts": 1796747268,
+   "added": "2026-12-09T01:48:10+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《The Precinct》12 月 17 日登 Switch 2",
+   "note": "霓虹黑色風警察沙盒，Switch 2 版比 PC／主機晚，趕聖誕檔尾。",
+   "source": "Gematsu",
+   "ts": 1796745765,
+   "added": "2026-12-09T01:48:10+08:00"
+  },
   {
    "cat": "game",
    "title": "《酒鬼女神的酒詭》首日同上破10萬 極度好評",
@@ -1849,22 +1873,6 @@
    "source": "Gematsu",
    "ts": 1796145544,
    "added": "2026-12-02T02:51:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《雷頓教授與蒸氣新世界》完成發表會 宣布全新三部曲",
-   "note": "12/10 發售，日野晃博在東京發表會上把這款定調為新三部曲的第一部，系列累計 2,000 萬套。",
-   "source": "巴哈 GNN",
-   "ts": 1796140734,
-   "added": "2026-12-02T00:46:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Second Stone 追加 PS5、Xbox Series、Switch 2 版",
-   "note": "原本只公布 PC 的動作 RPG，現在多平台同日上，發售日未定。",
-   "source": "Gematsu",
-   "ts": 1796139099,
-   "added": "2026-12-02T00:46:53+08:00"
   }
  ]
 }
