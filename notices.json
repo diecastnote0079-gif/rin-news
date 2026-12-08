@@ -1,5 +1,10 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1796743988,
+  "text": "改了 2 個 skill、共 2 條規則：\n\n- **hunting-cex**（references/cex-vouchers.md）1 條：到期年份照字面抄，不准自行換算成「合理」的年份（3026 不是 typo，別改成 2026 再算出「只剩 N 天」）。\n- **hermes-agent-skill-authoring** 1 條：patch 前先讀目標段落、old_string 直接複製原文，不憑記憶打。\n\n今天只挖到這兩條（其餘你退回的地方，skill 裡已有的規則已涵蓋，不重複寫）。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1796740530,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-08 14:01 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　售RM620／回RM310"
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1796672765,
   "text": "佇列已清空：本小時只有 1 筆建議，**落了 0 條、丟掉 1 條**。\n\n- 丟掉的那條是改寫使用者 profile 的「工具／資訊要活的」那段：它只是把同一件事換句話說，還把「要不斷自動化」刪掉、換成「卡住先搜網路」，而這句跟記憶根裡已經有的「插件先搜社群、卡住先查 logs」重複，等於變薄又變重，不值得落。\n- 處理過的檔案已 `mv` 到 memory.archive，`pending_sweep.py` 跑完 exit 0，`~/.hermes/pending/memory/` 現在是空的。\n- 水位：我的筆記 90.5%（1991/2200）正常；你的 profile 94.1%（1294/1375）偏滿，下次真要寫就得先合併兩條，要動哪兩條我先報你再做。ヽ(・∀・)ﾉ\n- 沒有動到人格或關係設定，也沒有不確定的東西留著。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1796657602,
-  "text": "改了 3 個 skill、共 4 條：figure-prices 1（名稱只抄原文不猜譯名）、hunting-cex 1（比對歷史先對 box_id，不靠名字像）、flight-schedule-lookup 2（「X點左右」到達／起飛兩組都給；沒軌跡不講飛機在哪）。"
  },
  {
   "job": "記憶審計",
