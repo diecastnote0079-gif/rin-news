@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796750548,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1796743988,
   "text": "改了 2 個 skill、共 2 條規則：\n\n- **hunting-cex**（references/cex-vouchers.md）1 條：到期年份照字面抄，不准自行換算成「合理」的年份（3026 不是 typo，別改成 2026 再算出「只剩 N 天」）。\n- **hermes-agent-skill-authoring** 1 條：patch 前先讀目標段落、old_string 直接複製原文，不憑記憶打。\n\n今天只挖到這兩條（其餘你退回的地方，skill 裡已有的規則已涵蓋，不重複寫）。"
@@ -8,11 +13,6 @@
   "job": "cex gaming digest",
   "ts": 1796740530,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-08 14:01 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　售RM620／回RM310"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796739688,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
