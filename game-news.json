@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-09T01:48:10+08:00",
+ "updated": "2026-12-09T03:50:17+08:00",
  "count": 234,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Lumines Arise》12 月 14 日登 Quest 3",
+   "note": "Enhance 的節奏方塊系列登上 Meta 頭戴機，比主機版晚一週多，走 VR 手勢操作",
+   "source": "Gematsu",
+   "ts": 1796756903,
+   "added": "2026-12-09T03:50:17+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "記憶體漲價夾擊 iPhone 18 量產傳延到 2027 年 1 月",
+   "note": "微博爆料指標準版 iPhone 18 量產推遲，主因 DRAM 漲價加上執行長換手後的節奏調整",
+   "source": "電腦王阿達",
+   "ts": 1796754868,
+   "added": "2026-12-09T03:50:17+08:00"
+  },
   {
    "cat": "game",
    "title": "《The Hong Kong Massacre》DLC「The Reaper」發表",
@@ -1852,27 +1868,11 @@
   },
   {
    "cat": "tech",
-   "title": "Wine 原生支援 Apple Silicon 效能升 20%",
-   "note": "Mac 跑 Windows 遊戲／程式不再經 Rosetta 2 轉譯",
-   "source": "電腦王阿達",
-   "ts": 1796149983,
-   "added": "2026-12-02T02:51:12+08:00"
-  },
-  {
-   "cat": "tech",
    "title": "Intel 預告 CES 2027 發表 Core Ultra Series 4（Nova Lake）",
    "note": "先放活動預告再放處理器預告，次世代 Nova Lake 平台很可能在 1 月 CES 登場。",
    "source": "4Gamers",
    "ts": 1796148000,
    "added": "2026-12-02T04:53:43+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Game Pass 12 月上中旬新陣容公開",
-   "note": "加入 There Are No Ghosts at the Grand、Schedule I、Doki Doki Literature Club Plus! 等作",
-   "source": "Gematsu",
-   "ts": 1796145544,
-   "added": "2026-12-02T02:51:12+08:00"
   }
  ]
 }
