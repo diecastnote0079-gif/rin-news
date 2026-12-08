@@ -1,8 +1,28 @@
 [
  {
   "job": "gadgetbridge to ha",
-  "ts": 1796750548,
+  "ts": 1796761409,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1796760951,
+  "text": "今晚沒有 — 12-08 只有 CeX 追貨／voucher 對帳、Vidu 開源新聞，還有一句問明天會不會下雨，沒有生活面的事可記 ˊ˘ˋ"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796760042,
+  "text": "全部成功，沒有 FAILED。\n\n- 收件匣：刪除 0 筆（沒有超過 7 天且非 new 的記錄），現剩 36 筆\n- 備份：`pb_data-20261209-040033.tar.gz`，117MB，`data.db` 在裡面，storage 圖片 906 個檔案；舊的 11/25 備份已自動清掉，目錄維持 14 份"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1796759728,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-08T14:02:07Z\n • 本機最後一輪 5.9 小時前（20261208220029）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1796759187,
+  "text": "・佇列空的：`~/.hermes/pending/memory/` 今日 0 筆，沒有新建議可落，sweep 跑完無殘留。\n・落 0 條、丟 0 條。\n・順手壓記憶：刪掉重述的括號註記與重複的「手不入鏡」（user profile 已有），93% → 91%（2,022/2,200）。\n・README：`~/.hermes/tools` 那條本來被我剪掉路徑，已補回並改用更短寫法。"
  },
  {
   "job": "nightly reflection",
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1796686230,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2780▲ 1297💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796674605,
-  "text": "寫了 2 條：凌晨兩點半還在玩《棕色塵埃2》、研究釣魚挂機划不划算（遊戲作息）；下午在追上海浦東飛吉隆坡、約 15:00 抵達的 FM885，沒說要接誰。其他都是任務（Carousell 修復、Strata、黏土人查價、CeX），沒記。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796673644,
-  "text": "維護完成，兩個部分都成功 ✌️\n\n收件匣清掉 0 筆（剩 36 筆）。備份 `~/backups/pb_data-20261208-040034.tar.gz`，116.4MB，data.db 和 906 個 storage 檔案都在裡面，保留 14 份（順手刪了最舊的 1124 那份）。沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796673328,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-07T14:02:00Z\n • 本機最後一輪 5.9 小時前（20261207220029）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796672765,
-  "text": "佇列已清空：本小時只有 1 筆建議，**落了 0 條、丟掉 1 條**。\n\n- 丟掉的那條是改寫使用者 profile 的「工具／資訊要活的」那段：它只是把同一件事換句話說，還把「要不斷自動化」刪掉、換成「卡住先搜網路」，而這句跟記憶根裡已經有的「插件先搜社群、卡住先查 logs」重複，等於變薄又變重，不值得落。\n- 處理過的檔案已 `mv` 到 memory.archive，`pending_sweep.py` 跑完 exit 0，`~/.hermes/pending/memory/` 現在是空的。\n- 水位：我的筆記 90.5%（1991/2200）正常；你的 profile 94.1%（1294/1375）偏滿，下次真要寫就得先合併兩條，要動哪兩條我先報你再做。ヽ(・∀・)ﾉ\n- 沒有動到人格或關係設定，也沒有不確定的東西留著。"
  },
  {
   "job": "記憶審計",
