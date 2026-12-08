@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-08T21:37:02+08:00",
- "count": 230,
+ "updated": "2026-12-08T23:42:30+08:00",
+ "count": 233,
  "items": [
+  {
+   "cat": "game",
+   "title": "《酒鬼女神的酒詭》首日同上破10萬 極度好評",
+   "note": "一款病嬌惡魔拚酒膀胱生存的小品，上架第一天同上峰值就衝破10萬，還壓在極度好評，這數字對這種題材算爆量。",
+   "source": "4Gamers",
+   "ts": 1796742566,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Valve關閉《傳送門2》隨機配對 疑Source漏洞",
+   "note": "Valve直接把《傳送門2》的線上隨機配對關掉，理由是Source引擎的資安疑慮，老遊戲的連線玩法被切一半。",
+   "source": "4Gamers",
+   "ts": 1796742292,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Imperium Romanum II》發表 跨PS5／Xbox／PC",
+   "note": "古羅馬城市經營的策略續作出來了，PS5、Xbox Series與PC三平台，還沒給日期。",
+   "source": "Gematsu",
+   "ts": 1796739913,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Rockbeasts》2027/1/27登PS5與PC",
+   "note": "樂團經營RPG定在2027年1月27日先上PS5與PC，Xbox Series與Switch 2版晚一點、同樣2027年內。",
+   "source": "Gematsu",
+   "ts": 1796738416,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Corpse Party II》追加Switch 2版 延到2027/7",
+   "note": "恐怖續作多了一個Switch 2版本，代價是發售日從原本時程一路延到2027年7月22日。",
+   "source": "Gematsu",
+   "ts": 1796736306,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "光榮《Winning Post DREAMS》賽馬新作發表",
+   "note": "光榮特庫摩的賽馬模擬新作，PS5、Switch 2、Switch、PC四平台同步，日本市場的長賣型商品。",
+   "source": "Gematsu",
+   "ts": 1796732151,
+   "added": "2026-12-08T23:42:30+08:00"
+  },
   {
    "cat": "tech",
    "title": "《GTA 6》有超過 3.3 萬名獨立個性 NPC",
@@ -1817,30 +1865,6 @@
    "source": "Gematsu",
    "ts": 1796139099,
    "added": "2026-12-02T00:46:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Lufia I & II》重製合輯 2027/4/22 發售",
-   "note": "經典 SNES JRPG 兩代合輯，PS5／Switch 2／Switch 同日推出",
-   "source": "Gematsu",
-   "ts": 1796134628,
-   "added": "2026-12-01T22:43:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "卡比 Switch 2 新作定 2027/3/4 發售",
-   "note": "任天堂自家 Switch 2 新作《Kirby and the World Beyond》，明年 3 月上市",
-   "source": "Gematsu",
-   "ts": 1796133899,
-   "added": "2026-12-01T22:43:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Niconico 小電視住進《Desktop Mate》12/8 上架",
-   "note": "Niconico 吉祥物做成付費 DLC，桌面夥伴會報時、還原彈幕互動",
-   "source": "4Gamers",
-   "ts": 1796133261,
-   "added": "2026-12-01T22:43:09+08:00"
   }
  ]
 }
