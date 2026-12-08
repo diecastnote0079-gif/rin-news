@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-09T03:50:17+08:00",
- "count": 234,
+ "updated": "2026-12-09T05:53:09+08:00",
+ "count": 237,
  "items": [
+  {
+   "cat": "game",
+   "title": "《FlatOut 4》VR 版 12 月 15 日登 PS VR2",
+   "note": "越野撞車賽車的 VR 版本，撞車物理配頭顯，兩天後上架。",
+   "source": "Gematsu",
+   "ts": 1796758450,
+   "added": "2026-12-09T05:53:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《PAYDAY: Aces High》2027 年初登 PS VR2",
+   "note": "Fast Travel Games 把 VR 劫案合作遊戲推上 PS VR2，跟 FlatOut VR 版同一天公布。",
+   "source": "Gematsu",
+   "ts": 1796758311,
+   "added": "2026-12-09T05:53:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《METEORA》2027 春季推出",
+   "note": "PlayStation 印度英雄計畫作品，宇宙背景的生存競速，PS5 獨佔。",
+   "source": "Gematsu",
+   "ts": 1796757247,
+   "added": "2026-12-09T05:53:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Camouflaj 脫離母公司恢復獨立",
+   "note": "《Batman: Arkham Shadow》《Iron Man VR》開發商結束被收購狀態，重新獨立營運。",
+   "source": "Gematsu",
+   "ts": 1796756972,
+   "added": "2026-12-09T05:53:09+08:00"
+  },
   {
    "cat": "game",
    "title": "《Lumines Arise》12 月 14 日登 Quest 3",
@@ -1865,14 +1897,6 @@
    "source": "4Gamers",
    "ts": 1796158800,
    "added": "2026-12-02T06:55:38+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Intel 預告 CES 2027 發表 Core Ultra Series 4（Nova Lake）",
-   "note": "先放活動預告再放處理器預告，次世代 Nova Lake 平台很可能在 1 月 CES 登場。",
-   "source": "4Gamers",
-   "ts": 1796148000,
-   "added": "2026-12-02T04:53:43+08:00"
   }
  ]
 }
