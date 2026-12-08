@@ -1,23 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796733329,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-08 12:01 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Dragon Quest XI: Echoes Of An Elusive Age（PS4: R3 ENG）　售RM40／回RM13\n・Halo: The Master Chief Collection（Xbox Smart Delivery: R3 CHI）　售RM130／回RM65\n・Super Robot Wars OG: The Moon Dwellers（PS4: R3 ENG）　售RM100／回RM50"
+  "ts": 1796740530,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-08 14:01 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　售RM620／回RM310"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796739688,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
-  "ts": 1796731327,
-  "text": "健康檢查：20261208200029（範圍 web，79150 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79150（與上次 79120 差 0.04%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79150 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261208180029 → 20261208200029）\n\n全部正常"
+  "ts": 1796738534,
+  "text": "健康檢查：20261208220029（範圍 web，79154 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79154（與上次 79150 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79154 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261208200029 → 20261208220029）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1796731314,
   "text": "📰 今天值得看的\n・《鬼武者 Way of the Sword》賣破 200 萬套，系列復活穩了\n・《世紀帝國》明年 30 歲，2 代決定版在憋 2027 秘密內容\n・國產貓咪解謎《與貓同行》明天上 Steam，UE5 做的\n・Google 十年最大改版，圖標不再四色、改成「能量」概念\n・Google Antigravity 週活破 500 萬，遠端 AI 代理功能加強\n・iQoo 16／16s 進馬，RM3,199 起、8,300mAh 大電池\n・香港 Comic Con 2027 回歸，搬去會展最大的一號展廳\n\n🔥 今天在討論\n泰國 BL 圈最吵：WilliamEst 演唱會最終場、PANE×EST、好幾部劇新集數一起刷；韓國是 BTS 的 Hobi，本地 Bangsar 變電站冒煙停電也上榜。\n\n順帶一句：新聞台那份結構化檔已寫進 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對上）(￣▽￣)ノ"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796728828,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
