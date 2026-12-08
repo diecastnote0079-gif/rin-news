@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796690129,
-  "text": "🎮 <b>CeX 遊戲</b>（12-08 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1796697329,
+  "text": "🎮 <b>CeX 遊戲</b>（12-08 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796696249,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796695327,
+  "text": "健康檢查：20261208100029（範圍 web，79087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79087（與上次 79087 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261208083029 → 20261208100029）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796691634,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 58 件\n   最低在售 ¥51,400 → ¥50,000\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 74 件\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,590,000 → ¥1,570,000"
  },
  {
   "job": "cex 0830",
@@ -23,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1796686230,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2780▲ 1297💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796685391,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -55,11 +65,6 @@
   "text": "改了 3 個 skill、共 4 條：figure-prices 1（名稱只抄原文不猜譯名）、hunting-cex 1（比對歷史先對 box_id，不靠名字像）、flight-schedule-lookup 2（「X點左右」到達／起飛兩組都給；沒軌跡不講飛機在哪）。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1796652127,
-  "text": "健康檢查：20261207220029（範圍 web，79083 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79083（與上次 79071 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79083 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261207200029 → 20261207220029）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796644918,
   "text": "📰 今天值得看的\n・薩爾達真人電影 4/30 上映，被評史詩級改編\n・燕雲十六聲明年出「江南」，跟《底特律：變人》聯動\n・Ado 叫粉絲別發 AI 二創：這會傷害創作者\n・Anthropic：中國肯停，就支持全球暫停 AI\n・魯路修 CLAMP 版模型彩樣公開，明年開訂\n・BigPay 服務中斷未修好，官方稱資金安全\n\n🔥 今天在討論\n泰國 BL／GL 圈整排刷榜（WilliamEst 演唱會、FoolInLove 新集、吉隆坡見面會），韓國是 Wonyoung 出道六年和 TWICE 成員，F1 麥拉倫和 Verstappen 賽後也在吵。\n\n已寫進 /home/rin/AI/news/digest.json（・ω・）"
@@ -68,11 +73,6 @@
   "job": "記憶審計",
   "ts": 1796605318,
   "text": "**記憶審計（只讀，未改任何檔）— 2026-12-07 09:00**\n\n**MEMORY.md｜2019 字／91.8%（餘 181）**\n1. M11「生圖只跑他指定的線…手不入鏡」＝USER35「出圖標準…手不入鏡」→ 重複。建議：線的配方留 MEMORY，臉／手標準留 USER（合併）\n2. M13「影片＝官方預告剪輯」＝USER29「素材用官方預告、片尾只放 logo」→ 重複。建議素材規則收在 MEMORY，USER 只留「影片由我做」（合併）\n3. M19「許可邊界…刪他東西先問」≈USER31「別多手刪他正在用的東西」→ 同一條散兩處。建議併回 M19（合併）\n4. M3「值讀 ~/.hermes/bws_cache.json」vs M17「憑證走 hermes secrets bitwarden sync」→ 兩個權威來源沒寫誰優先。建議改寫成「先 sync 再讀 cache」（改寫）\n5. M7「ROG 5s 走 phone-harness 無線 adb 192.168.0.3:5555」→ 與實況不符：機器長期插在 rin-box，tcpip 5555 重開機即失效。建議補這句（改寫）\n6. M5「cex-demo-b.html 別混」→ 該檔已不在（現存 cex-demo-b-full.html＋backup-*）。建議改名（改寫）\n7. M1「活派出去」vs USER9「能自己做的別交給他做」→ 客體不同（子代理 vs 他）但易誤讀。建議 M1 補「派＝派子代理」（改寫）\n8. Letta／D:\\AI／舊 cron job id／Windows gateway 殘留：**這軸乾淨**\n\n**USER.md｜1312 字／95.4%（餘 63，最該處理）**\n9. U25「不止损」簡體＋錯字 → 改「不止損」（改寫）\n10. 只剩 63 字餘裕；上面第 1–3 條的重複刪掉剛好換回空間（建議）\n\n**ops/**\n11. toolchain.md 半遷移未完成：`~/AI/anima\\split_files\\`、`~/AI/ComfyUI\\_tools\\anima_run.py`、`cd /d/AI/...`、ComfyUI `127.0.0.1:8188`（本機 8188 沒開，實跑在 desktop-akpf18q）。MEMORY 指它當工具地圖，優先修（改寫）\n12. toolchain.md:76 ＋ legacy-transcripts-index.md「原檔 ~/.letta/transcripts/…」→ 已不存在（全機無 transcript.jsonl），索引等於不可回查（加註或刪）\n13. active-tasks.md「搬家清單：HERMES_HOME → D:\\hermes」整段（含 `C:\\Users\\GI"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796605235,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 63 → 61 件\n   最低在售 ¥51,000 → ¥51,400\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 71 件\n   最低在售 ¥37,300 → ¥37,000\n📈 Luffy SEC-RSP OP13-118\n   PSA10 ¥2,800,000 → ¥2,880,000"
  },
  {
   "job": "每週維修",
