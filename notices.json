@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796815700,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1796812520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 10:01 UTC）\n\n<b>RESTOCK 其餘 9 件</b>\n・Fighting Edition: Tekken 6/Tekken Tag Tournament 2/Soul Caliber V（PS3: R2 ENG）　售RM90／回RM29\n・Madden NFL 22（PS4: R2 ENG）　售RM55／回RM27\n・MotoGP 09/10（PS3: R2 ENG）　售RM60／回RM19\n・Need For Speed Carbon（PS3: R2 ENG）　售RM130／回RM43\n・Rock Band: Green Day（PS3: R3 ENG）　售RM45／回RM14\n・Stern Pinball Arcade（Switch: R2 ENG）　售RM90／回RM45\n・Terminator: Salvation（PS3: R2 ENG）　售RM70／回RM23\n・Transformers - War For Cybertron（PS3: R2 ENG）　售RM200／回RM100\n・Trolls Remix Rescue（Switch: R2 ENG）　售RM80／回RM40"
+  "ts": 1796819720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 12:01 UTC）\n\n<b>NEW 1 件</b>\n・Butterfly's Poison Blood Chains（Switch: R2 ENG）　RM200／回RM100\n\n<b>RESTOCK 其餘 1 件</b>\n・Assassin's Creed Unity（PS4: R3 ENG）　售RM55／回RM27"
  },
  {
   "job": "cex 2h",
-  "ts": 1796810519,
-  "text": "健康檢查：20261209180019（範圍 web，79174 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79174（與上次 79169 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79174 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209160020 → 20261209180019）\n\n全部正常"
+  "ts": 1796817721,
+  "text": "健康檢查：20261209200020（範圍 web，79183 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79183（與上次 79174 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79183 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209180019 → 20261209200020）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796817708,
+  "text": "📰 今天值得看的\n・微軟提 AI 安全立法五步，要政府能叫停危險模型\n・Nano Banana 3 可拆圖層局部修圖，4K 以下不加價\n・Strata 開源工具爆紅，八年前舊顯卡也能在家跑大模型\n・殭屍沙盒《PESTBOUND》開放世界可拆樓，2027 Q2 上 Steam\n・獨立恐怖《恐應研式 恐懼診斷》一週賣破一萬套，考慮加 VR 和多人\n・PS 實體碟最後限期：2027 年 12 月 1 日前落訂先有碟\n・HJ 原創機器人「瓦爾萊因」透明零件限定版 2027 年 3 月開賣\n\n🔥 今天在討論\n泰國 BL／GL 圈最熱：GMMTV 新企劃連發，DewTee 粉絲在吵經紀約；BTS 和 ENHYPEN 的 KL 場把韓團名字刷滿榜，另一邊是巴薩拜仁，本地則是 Lahad Datu 和 UMNO 的政治新聞。\n\ndigest.json 已覆寫好：`/home/rin/AI/news/digest.json`（7 條，連結全部取自 items.json）(๑•̀ㅂ•́)✧"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796815700,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796743988,
   "text": "改了 2 個 skill、共 2 條規則：\n\n- **hunting-cex**（references/cex-vouchers.md）1 條：到期年份照字面抄，不准自行換算成「合理」的年份（3026 不是 typo，別改成 2026 再算出「只剩 N 天」）。\n- **hermes-agent-skill-authoring** 1 條：patch 前先讀目標段落、old_string 直接複製原文，不憑記憶打。\n\n今天只挖到這兩條（其餘你退回的地方，skill 裡已有的規則已涵蓋，不重複寫）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796731314,
-  "text": "📰 今天值得看的\n・《鬼武者 Way of the Sword》賣破 200 萬套，系列復活穩了\n・《世紀帝國》明年 30 歲，2 代決定版在憋 2027 秘密內容\n・國產貓咪解謎《與貓同行》明天上 Steam，UE5 做的\n・Google 十年最大改版，圖標不再四色、改成「能量」概念\n・Google Antigravity 週活破 500 萬，遠端 AI 代理功能加強\n・iQoo 16／16s 進馬，RM3,199 起、8,300mAh 大電池\n・香港 Comic Con 2027 回歸，搬去會展最大的一號展廳\n\n🔥 今天在討論\n泰國 BL 圈最吵：WilliamEst 演唱會最終場、PANE×EST、好幾部劇新集數一起刷；韓國是 BTS 的 Hobi，本地 Bangsar 變電站冒煙停電也上榜。\n\n順帶一句：新聞台那份結構化檔已寫進 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對上）(￣▽￣)ノ"
  },
  {
   "job": "記憶審計",
