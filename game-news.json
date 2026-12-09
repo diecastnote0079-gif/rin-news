@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T20:12:12+08:00",
- "count": 257,
+ "updated": "2026-12-09T22:15:16+08:00",
+ "count": 250,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Neverness to Everness》1.6 版 12 月 23 日上線",
+   "note": "免費都市開放世界動作 RPG，1.6「Crimson Vows and Final Bows」加新主線〈A Carnival Night to Forget〉同兩隻新角色 Nitsa、Ellie，PS5／PC／Steam／Epic 同步。",
+   "source": "Gematsu",
+   "ts": 1796820877,
+   "added": "2026-12-09T22:15:16+08:00"
+  },
   {
    "cat": "game",
    "title": "《廢土重生 Reboop》明年 1 月 Steam 玩家測試開放報名",
@@ -1993,70 +2001,6 @@
    "source": "4Gamers",
    "ts": 1796217935,
    "added": "2026-12-02T23:19:34+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《克蘇魯圍棋教學》Steam 首發好評",
-   "note": "邪神題材的圍棋教學獨立遊戲，後端接的是 KataGo 開源引擎，12/1 上架就有好評。",
-   "source": "4Gamers",
-   "ts": 1796215752,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Fujifilm X-T6 發表，支援 8K 錄影",
-   "note": "第六代 X 系列無反接替 X-T5，8K 錄影加上最高 8 級機身防震。",
-   "source": "Unwire HK",
-   "ts": 1796215750,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《台灣霹靂火 Re:Burn》今日發售",
-   "note": "三立八點檔改編成互動冒險，找專業台語配音員和視網膜等跨界陣容演出，今天在 Steam 上架。",
-   "source": "巴哈 GNN",
-   "ts": 1796212801,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "馬斯克秀 AI「Groktimus」玩《暗黑破壞神 4》",
-   "note": "只靠畫面就模擬人類的鍵盤滑鼠操作打新賽季，不是讀遊戲 API，直接在實況上跑給人看。",
-   "source": "巴哈 GNN",
-   "ts": 1796210789,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《主播女孩重度依賴》團隊新作 2028 年問世",
-   "note": "Haze Denki 原班人馬做的邪教社群營運冒險《Holy_Denpa_Girl.cult》，GoodSmile 發行、2028 年上 PC。",
-   "source": "4Gamers",
-   "ts": 1796210118,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Honor X9e Pro 香港開賣，11000mAh 大電",
-   "note": "中階定位但塞進 11000mAh 電池和 IP69K 防水，主打續航與耐操。",
-   "source": "Unwire HK",
-   "ts": 1796209789,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Panzer Dragoon II Zwei》重製版 2027/1/21 推出",
-   "note": "軌道射擊經典重製，一次上 PS5、Xbox Series、Switch 2 和 PC。",
-   "source": "Gematsu",
-   "ts": 1796209521,
-   "added": "2026-12-02T21:16:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "真人互動遊戲《血酬積分》以詐騙園區為題",
-   "note": "台灣 SABAO 工作室的真人實拍懸疑作，玩家要靠在園區裡的每個抉擇活著走出來。",
-   "source": "巴哈 GNN",
-   "ts": 1796209130,
-   "added": "2026-12-02T21:16:30+08:00"
   }
  ]
 }
