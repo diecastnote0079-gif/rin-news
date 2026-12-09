@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-09T09:57:02+08:00",
- "count": 240,
+ "updated": "2026-12-09T11:59:41+08:00",
+ "count": 247,
  "items": [
+  {
+   "cat": "tech",
+   "title": "DroidDeck 讓安卓手機直接跑 Steam 遊戲",
+   "note": "開源專案走 Valve 相容層，iQOO 手機與平板實測本地跑 PC 遊戲。",
+   "source": "愛范兒",
+   "ts": 1796785596,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "RTX 5090 FE 送修被維修中心丟掉",
+   "note": "玩家註明「千萬別動」，維修廠嫌換新太貴照丟，最後 NVIDIA 出面讓他原價買回。",
+   "source": "電腦王阿達",
+   "ts": 1796783777,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《世紀帝國 2》2027 年推新文明 DLC",
+   "note": "30 週年布局，神秘圖暗示華南沿海／東亞漢文化圈新文明。",
+   "source": "4Gamers",
+   "ts": 1796782555,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Talaka》2027 年 1 月 21 日推出",
+   "note": "巴西非裔神話改編的節奏戰鬥 roguelite，PS5／Xbox／Switch／PC 同步。",
+   "source": "Gematsu",
+   "ts": 1796779761,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Xplorite》2027 年 3 月 18 日四平台同步",
+   "note": "動作冒險 Metroidvania，PS5／Xbox／Switch／PC 同日上。",
+   "source": "Gematsu",
+   "ts": 1796779365,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
   {
    "cat": "game",
    "title": "《Llamalandia》由 Raw Fury 發行 登 PS5／Switch 2",
@@ -20,11 +60,35 @@
   },
   {
    "cat": "game",
+   "title": "《Under the Frozen Fate》蒸氣龐克 Metroidvania",
+   "note": "智利團隊自製 2.5D Metroidvania，先公布 PC 版，沒給日期。",
+   "source": "Gematsu",
+   "ts": 1796778347,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Xendroid+ 掌機模擬 Xbox 360 跑《GTA 5》",
+   "note": "開源模擬器 0.4.0，8 Elite 掌機實測，把 360 遊戲搬上掌機。",
+   "source": "Unwire HK",
+   "ts": 1796778180,
+   "added": "2026-12-09T11:59:41+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《Storyteller》特別版 2027 年 1 月 20 日上家機",
    "note": "Annapurna 把這款拼圖敘事作打包成特別版，首次上 PS5／Xbox／Switch 2。",
    "source": "Gematsu",
    "ts": 1796777922,
    "added": "2026-12-09T09:57:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Unrivaled Under The Sun》動漫風格鬥 RPG",
+   "note": "巴西工作室的 beat'em up RPG，同樣只有 PC 版與公布，未定發售。",
+   "source": "Gematsu",
+   "ts": 1796777306,
+   "added": "2026-12-09T11:59:41+08:00"
   },
   {
    "cat": "game",
@@ -1913,14 +1977,6 @@
    "source": "Gematsu",
    "ts": 1796183539,
    "added": "2026-12-02T13:06:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "彈幕平台遊戲《Dream of Limbo》2027 年 3 月推出",
-   "note": "橫向彈幕＋平台跳躍的獨立作，只出 Steam（PC），沒有主機版——跟實體片生意無關，當素材看就好。",
-   "source": "Gematsu",
-   "ts": 1796174153,
-   "added": "2026-12-02T11:02:59+08:00"
   }
  ]
 }
