@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-09T22:15:16+08:00",
- "count": 250,
+ "updated": "2026-12-10T00:18:36+08:00",
+ "count": 252,
  "items": [
+  {
+   "cat": "game",
+   "title": "《GTA6》PC 版要來了？Rockstar Steam 後台現 30 多筆測試",
+   "note": "TGA 2026 前 Rockstar 在 Steam 後台加了一批 ValveTestApp 測試項目，玩家猜 PC 版要公布。",
+   "source": "4Gamers",
+   "ts": 1796827116,
+   "added": "2026-12-10T00:18:36+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "DokeV 新實機遊玩 12 月 16 日首播",
+   "note": "Pearl Abyss 的開放世界動作冒險《DokeV》隔了多年終於再放實機片，同日發前導預告。",
+   "source": "Gematsu",
+   "ts": 1796826292,
+   "added": "2026-12-10T00:18:36+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《RollerCoaster Tycoon Wonderworks》明年 1/21 搶先體驗",
+   "note": "主題樂園經營新作，2027 年 1 月 21 日 Steam 搶先體驗。",
+   "source": "Gematsu",
+   "ts": 1796825575,
+   "added": "2026-12-10T00:18:36+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "PlayStation 新作實體片 2027 年 12 月停接單",
+   "note": "Sony 通知發行商：2027/12/1 是最後下單日，之後的新作只能數位發行，實體店改賣盒裝序號。",
+   "source": "4Gamers",
+   "ts": 1796825342,
+   "added": "2026-12-10T00:18:36+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《末世神槍》Steam 上架 支援雙人合作",
+   "note": "類魂射擊《Guns of Eschaton》正式推出 PC／PS5／Xbox，可雙人合作。",
+   "source": "4Gamers",
+   "ts": 1796824122,
+   "added": "2026-12-10T00:18:36+08:00"
+  },
   {
    "cat": "game",
    "title": "《Neverness to Everness》1.6 版 12 月 23 日上線",
@@ -1956,27 +1996,11 @@
   },
   {
    "cat": "game",
-   "title": "Smilegate 簽下 Dan Houser 新作發行權",
-   "note": "《GTA》之父的 Absurd Ventures 要在自家 Absurdaverse 宇宙做一款 AAA 開放世界諷刺動作遊戲，細節 2027 年才公布。",
-   "source": "Gematsu",
-   "ts": 1796222114,
-   "added": "2026-12-02T23:19:34+08:00"
-  },
-  {
-   "cat": "game",
    "title": "Dan Houser 新作由 Smilegate 發行，未定名 AAA 開放世界",
    "note": "GTA 之父 Dan Houser 的 Absurd Ventures 首款大作，諷刺題材開放世界動作冒險，平台與日期全部未定",
    "source": "Gematsu",
    "ts": 1796222114,
    "added": "2026-12-03T05:27:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Pokemon Pokopia》擴充票第 2 彈",
-   "note": "「閃耀裝飾」公布新功能與 3.0.0 版更新細節，慢活建設本繼續加內容。",
-   "source": "Gematsu",
-   "ts": 1796221316,
-   "added": "2026-12-02T23:19:34+08:00"
   },
   {
    "cat": "game",
@@ -1993,14 +2017,6 @@
    "source": "4Gamers",
    "ts": 1796220289,
    "added": "2026-12-03T05:27:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《原神》台灣官方 Threads 帳號被列為詐騙",
-   "note": "11/27 才開的官方帳號、1 萬追蹤，被數發部列進詐騙通報網要求 Meta 移除；今晚 22:30 改口「不是詐騙」，但 Meta 還沒解封。",
-   "source": "4Gamers",
-   "ts": 1796217935,
-   "added": "2026-12-02T23:19:34+08:00"
   }
  ]
 }
