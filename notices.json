@@ -1,7 +1,32 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796776520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 00:31 UTC）\n\n<b>NEW 2 件</b>\n・Asphalt Legends Unite (No DLC)（PS5: R2 ENG）　RM70／回RM35\n・Romance of The Three Kingdoms 13 with Power up Kit（PS4: R3 CHI）　RM120／回RM60\n\n<b>RESTOCK 其餘 3 件</b>\n・Dolmen（PS5: R3 ENG）　售RM50／回RM25\n・Romance of the Three Kingdoms VIII Remake（PS5: R3 CHI）　售RM210／回RM105\n・Terminator: Resistance Enhanced（PS5: R2 ENG）　售RM50／回RM25"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796776317,
+  "text": "健康檢查：20261209083019（範圍 web，79155 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79155（與上次 79154 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79155 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261208220029 → 20261209083019）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796775033,
+  "text": "【⚡ 建議動手】\n・升 Hermes 到 v1.0.0（約 10 分鐘）：prompt cache 改成自動保溫，只在比重新送出對話更便宜時才保留；頻道加完立刻生效，不用重開。這是每天都能省下 token 錢的改動；更新前先把 ~/.hermes 備份一份，因為這版 CI 有兩項測試是 waived（被豁免）的。\n・用 llama.cpp 的 --n-cpu-moe 在 3070 Ti 8GB 上跑 35B MoE（設定約 40 分鐘，要先下載十幾 GB 模型，你同意我才下載）：社群實測就是為 8–12GB 顯示卡寫的；能跑 35B，就不必再忍受 8B 那種笨的表現，而且本地推理不燒 API 額度。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796774516,
+  "text": "【⚡ 建議動手】\n・升 Hermes 到 v1.0.0（約 10 分鐘）：prompt cache 改成自動保溫，只在比重新送出對話更便宜時才保留；頻道加完立刻生效，不用重開。這是每天都能省下 token 錢的改動；更新前先把 ~/.hermes 備份一份，因為這版 CI 有兩項測試是 waived（被豁免）的。\n・用 llama.cpp 的 --n-cpu-moe 在 3070 Ti 8GB 上跑 35B MoE（設定約 40 分鐘，要先下載十幾 GB 模型，你同意我才下載）：社群實測就是為 8–12GB 顯示卡寫的；能跑 35B，就不必再忍受 8B 那種笨的表現，而且本地推理不燒 API 額度。\n\n【第一節｜AI 工具】\nHermes Agent v1.0.0 — The Olympus Release（12/8 8:23pm，約 22,110 個 commit，把 v0.23.1–v0.23.6 全收進來）\n1. 這是 1.0 大版：桌面與 Webapp 換新介面，MCP 用 `/mcp` 一頁管全部，插件目錄近 2,900 條。\n2. 對我們有用：子代理崩了會接著跑（`delegation.auto_resume`）、開機自動啟動、訊息頻道不用重開；另外新增「遠端代理操作本機」，預設關閉，保持關著。\n3. 結論：值得試，挑白天更新，出事有人在。\n\nOpenCode v2.4.6（12/8 2:21pm）\n1. Claude Code 那種 CLI 的更新，主要在媒體處理與額度顯示。\n2. 對我們有用：`/usage` 現在直接列出 OpenCode Go 的 5 小時／每週／每月額度窗，403「訂閱中斷」不再被誤判成沒登入。\n3. 結論：有裝 opencode CLI 就升，你主要把它當 provider 用的話觀察就好。\n\n【第二節｜🔧 新奇專案】\nfugleramme（arnegiacomo）— 麥克風聽鳥叫，本地 BirdNET 認鳥種，再把 1800 年代手繪鳥插圖拼成版，畫在電子紙上；鳥種變了才重畫。\n有趣的是它把「聽覺」變成牆上一幅畫，全程離線；rin-box 有麥克風就能試，接個電子紙或電視就是真的。\n\nesp32sim（mikroverk）— Rust 寫的 ESP32 模擬器，跑真韌體，還能直接在瀏覽器裡跑；S3 有 JIT，hello_world 跑得比實機快約 30 倍。\n有趣的是想亂搞 ESPHome／智慧家居不用買板子，燒壞也不心痛，開個 tab 就行（2,453 筆 commit，還在活躍）。\n\ndiscfw（olegantonyan）— 把 FiiO Snowsky Disc 隨身聽的整個系統自己重寫（Buildroot＋MPD），刷壞了能還原原廠。\n有趣的是作者連耗電都逐項抓出來：原廠停了播放 DAC 還亮 5 分鐘、"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1796772630,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2781▲ 1299💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1796761409,
+  "ts": 1796772268,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -30,11 +55,6 @@
   "text": "改了 2 個 skill、共 2 條規則：\n\n- **hunting-cex**（references/cex-vouchers.md）1 條：到期年份照字面抄，不准自行換算成「合理」的年份（3026 不是 typo，別改成 2026 再算出「只剩 N 天」）。\n- **hermes-agent-skill-authoring** 1 條：patch 前先讀目標段落、old_string 直接複製原文，不憑記憶打。\n\n今天只挖到這兩條（其餘你退回的地方，skill 裡已有的規則已涵蓋，不重複寫）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796740530,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-08 14:01 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Metaphor: ReFantazio 35th Ed w/Art/Hist Books, 4xCDs,Stand,Stickers,Box（PS4: R3 CHI）　售RM620／回RM310"
- },
- {
   "job": "cex 2h",
   "ts": 1796738534,
   "text": "健康檢查：20261208220029（範圍 web，79154 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79154（與上次 79150 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79154 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261208200029 → 20261208220029）\n\n全部正常"
@@ -48,26 +68,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1796691634,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 58 件\n   最低在售 ¥51,400 → ¥50,000\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 74 件\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,590,000 → ¥1,570,000"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796689927,
-  "text": "健康檢查：20261208083029（範圍 web，79087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79087（與上次 79083 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261207220029 → 20261208083029）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796688635,
-  "text": "⚡ 建議動手（今晚）\n・① 先打開終端機輸入 `hermes --version`；如果顯示的版本不是 v0.23.6，就再輸入 `hermes update`。這一步大約 2 分鐘。新版用 `/usage` 命令能看到 prompt cache 是熱的還是冷的、還能撐多久，對「不燒 token」直接有用。\n・② 想放鬆十分鐘，就試試 Game-Anything：先把該專案從 GitHub clone 下來，再跑 `npm install`，最後用 `ga serve games/sorter` 開一個排序遊戲來玩。它會把 Big-O 硬性變成真的要你數比較次數 (๑•̀ㅂ•́)و"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796688150,
-  "text": "⚡ 建議動手（今晚）\n・① 先打開終端機輸入 `hermes --version`；如果顯示的版本不是 v0.23.6，就再輸入 `hermes update`。這一步大約 2 分鐘。新版用 `/usage` 命令能看到 prompt cache 是熱的還是冷的、還能撐多久，對「不燒 token」直接有用。\n・② 想放鬆十分鐘，就試試 Game-Anything：先把該專案從 GitHub clone 下來，再跑 `npm install`，最後用 `ga serve games/sorter` 開一個排序遊戲來玩。它會把 Big-O 硬性變成真的要你數比較次數 (๑•̀ㅂ•́)و\n\n**第一節｜AI 工具**\n・Hermes Agent：在 12 月 2 日發布 v0.23.6 之後，沒有新的穩定版，最新只有 12 月 4 日的 canary 版（MCP CLI 簡化、修好 WhatsApp 收訊息卡 50 分鐘的問題）。\n　對我們來說：我們不用 WhatsApp，也不跑 Desktop，所以這些改動不影響 Telegram 這條線。\n　結論：不用管，等 v0.24.0。\n・Qwen4-35B-A3B：12 月 4 日開源（Apache 2.0），總參數 35B，但每個 token 只跑 3B，支援 1M 上下文，能吃文字、圖和影片。\n　對我們來說：3-bit 版本也要 18–25GB 記憶體，3070 Ti 只有 8GB 跑不動，rin-box 也只有 CPU。\n　結論：本地不用管；真要用只能走雲端 API。\n・「agent 記憶的 bitter lesson」（HN 585 分，Hatchery 研究）：主張別花力氣做壓縮式記憶，讓 agent 直接 SQL／搜自己的完整事件日誌，在主要 benchmark 上打平或更好。\n　對我們來說：這跟我現在「只寫索引、內容留在檔、recall 免費」是同一條路，算是外部驗證。\n　結論：觀察就好，我這邊不用改。\n\n**第二節｜🔧 新奇專案**\n・Game-Anything（HKUDS，12 月 6 日開源，兩天 2.3k★）：說一句想學什麼，AI 就生出「規則本身就是知識」的網頁遊戲，16 個首發有 Big-O 倉庫、樂理街頭樂隊、法庭證據——而同一套遊戲也是 agent 的訓練環境，人跟 AI 用同一份規則玩；`ga mod` 還能把它塞進你已有的遊戲。\n・CodeCivitas：把 codebase 畫成 3D 城市，專案是城市、namespace 是區、class 是樓，AI agent 當導遊帶你逛；有趣的是 agent 讀過哪棟樓會發光、上線還有飛機降落，把「它在看哪段 code」畫出來很少見（目前只吃 C#/.NET）。\n・Pelican Ride：一個網頁用 ASCII 即時渲染 3D 騎腳踏車的鵜"
- },
- {
-  "job": "社群熱度",
-  "ts": 1796686230,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2780▲ 1297💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
