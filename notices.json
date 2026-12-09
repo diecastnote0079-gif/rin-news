@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796776520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 00:31 UTC）\n\n<b>NEW 2 件</b>\n・Asphalt Legends Unite (No DLC)（PS5: R2 ENG）　RM70／回RM35\n・Romance of The Three Kingdoms 13 with Power up Kit（PS4: R3 CHI）　RM120／回RM60\n\n<b>RESTOCK 其餘 3 件</b>\n・Dolmen（PS5: R3 ENG）　售RM50／回RM25\n・Romance of the Three Kingdoms VIII Remake（PS5: R3 CHI）　售RM210／回RM105\n・Terminator: Resistance Enhanced（PS5: R2 ENG）　售RM50／回RM25"
+  "ts": 1796783719,
+  "text": "🎮 <b>CeX 遊戲</b>（12-09 00:31 UTC）\n這輪沒有變化（沒有 NEW，也沒有 RESTOCK）。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796783119,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796781722,
+  "text": "健康檢查：20261209100020（範圍 web，79155 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79155（與上次 79155 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79155 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261209083019 → 20261209100020）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796778026,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 58 → 57 件\n   最低在售 ¥50,000 → ¥51,000\n📈 3rd Anniversary Set — CHINA\n   在售 74 → 73 件\n   最低在售 ¥37,000 → ¥36,500\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,570,000 → ¥1,500,000"
  },
  {
   "job": "cex 0830",
@@ -23,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1796772630,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2781▲ 1299💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796772268,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -55,19 +65,9 @@
   "text": "改了 2 個 skill、共 2 條規則：\n\n- **hunting-cex**（references/cex-vouchers.md）1 條：到期年份照字面抄，不准自行換算成「合理」的年份（3026 不是 typo，別改成 2026 再算出「只剩 N 天」）。\n- **hermes-agent-skill-authoring** 1 條：patch 前先讀目標段落、old_string 直接複製原文，不憑記憶打。\n\n今天只挖到這兩條（其餘你退回的地方，skill 裡已有的規則已涵蓋，不重複寫）。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1796738534,
-  "text": "健康檢查：20261208220029（範圍 web，79154 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79154（與上次 79150 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79154 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261208200029 → 20261208220029）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796731314,
   "text": "📰 今天值得看的\n・《鬼武者 Way of the Sword》賣破 200 萬套，系列復活穩了\n・《世紀帝國》明年 30 歲，2 代決定版在憋 2027 秘密內容\n・國產貓咪解謎《與貓同行》明天上 Steam，UE5 做的\n・Google 十年最大改版，圖標不再四色、改成「能量」概念\n・Google Antigravity 週活破 500 萬，遠端 AI 代理功能加強\n・iQoo 16／16s 進馬，RM3,199 起、8,300mAh 大電池\n・香港 Comic Con 2027 回歸，搬去會展最大的一號展廳\n\n🔥 今天在討論\n泰國 BL 圈最吵：WilliamEst 演唱會最終場、PANE×EST、好幾部劇新集數一起刷；韓國是 BTS 的 Hobi，本地 Bangsar 變電站冒煙停電也上榜。\n\n順帶一句：新聞台那份結構化檔已寫進 `/home/rin/AI/news/digest.json`（7 條，跟上面逐條對上）(￣▽￣)ノ"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796691634,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 61 → 58 件\n   最低在售 ¥51,400 → ¥50,000\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 74 件\n📈 Luffy SEC-SP EB04-061\n   PSA10 ¥1,590,000 → ¥1,570,000"
  },
  {
   "job": "記憶審計",
