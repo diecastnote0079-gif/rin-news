@@ -1,23 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796819720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 12:01 UTC）\n\n<b>NEW 1 件</b>\n・Butterfly's Poison Blood Chains（Switch: R2 ENG）　RM200／回RM100\n\n<b>RESTOCK 其餘 1 件</b>\n・Assassin's Creed Unity（PS4: R3 ENG）　售RM55／回RM27"
+  "ts": 1796826920,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 14:01 UTC）\n\n<b>NEW 1 件</b>\n・Blade Arcus Rebellion From Shining（PS4: R3 CHI）　RM70／回RM35\n\n<b>RESTOCK 其餘 1 件</b>\n・F1 2021（PS4: R2 ENG）　售RM190／回RM95"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796826563,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
-  "ts": 1796817721,
-  "text": "健康檢查：20261209200020（範圍 web，79183 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79183（與上次 79174 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79183 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209180019 → 20261209200020）\n\n全部正常"
+  "ts": 1796824920,
+  "text": "健康檢查：20261209220019（範圍 web，79188 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79188（與上次 79183 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79188 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209200020 → 20261209220019）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1796817708,
   "text": "📰 今天值得看的\n・微軟提 AI 安全立法五步，要政府能叫停危險模型\n・Nano Banana 3 可拆圖層局部修圖，4K 以下不加價\n・Strata 開源工具爆紅，八年前舊顯卡也能在家跑大模型\n・殭屍沙盒《PESTBOUND》開放世界可拆樓，2027 Q2 上 Steam\n・獨立恐怖《恐應研式 恐懼診斷》一週賣破一萬套，考慮加 VR 和多人\n・PS 實體碟最後限期：2027 年 12 月 1 日前落訂先有碟\n・HJ 原創機器人「瓦爾萊因」透明零件限定版 2027 年 3 月開賣\n\n🔥 今天在討論\n泰國 BL／GL 圈最熱：GMMTV 新企劃連發，DewTee 粉絲在吵經紀約；BTS 和 ENHYPEN 的 KL 場把韓團名字刷滿榜，另一邊是巴薩拜仁，本地則是 Lahad Datu 和 UMNO 的政治新聞。\n\ndigest.json 已覆寫好：`/home/rin/AI/news/digest.json`（7 條，連結全部取自 items.json）(๑•̀ㅂ•́)✧"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796815700,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
