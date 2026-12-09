@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796793978,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1796790921,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 04:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Romance of The Three Kingdoms 13 with Power up Kit（PS4: R3 CHI）　售RM120／回RM60"
+  "ts": 1796798120,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-09 06:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Bleak Faith: Forsaken（PS5: R2 ENG）　售RM150／回RM75\n・Starbites (No DLC)（PS5: R2 ENG）　售RM170／回RM85"
  },
  {
   "job": "cex 2h",
-  "ts": 1796788918,
-  "text": "健康檢查：20261209120020（範圍 web，79160 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79160（與上次 79155 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79160 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209100020 → 20261209120020）\n\n全部正常"
+  "ts": 1796796117,
+  "text": "健康檢查：20261209140020（範圍 web，79165 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79165（與上次 79160 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79165 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209120020 → 20261209140020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796793978,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
