@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-09T05:53:09+08:00",
- "count": 237,
+ "updated": "2026-12-09T09:57:02+08:00",
+ "count": 240,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Llamalandia》由 Raw Fury 發行 登 PS5／Switch 2",
+   "note": "單人／合作的療癒冒險，被 Raw Fury 接手發行，平台從 PC 擴到三大家機。",
+   "source": "Gematsu",
+   "ts": 1796778668,
+   "added": "2026-12-09T09:57:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Gunny Ascend》2027 年 2 月 11 日推出",
+   "note": "Roguelite 解謎小品，Xbox Series／Switch／PC 同步上。",
+   "source": "Gematsu",
+   "ts": 1796778459,
+   "added": "2026-12-09T09:57:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Storyteller》特別版 2027 年 1 月 20 日上家機",
+   "note": "Annapurna 把這款拼圖敘事作打包成特別版，首次上 PS5／Xbox／Switch 2。",
+   "source": "Gematsu",
+   "ts": 1796777922,
+   "added": "2026-12-09T09:57:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《SOPA》2027 年 2 月 5 日登 Switch",
+   "note": "PM Studios 發行的劇情冒險，先出 Switch 版。",
+   "source": "Gematsu",
+   "ts": 1796775747,
+   "added": "2026-12-09T09:57:02+08:00"
+  },
   {
    "cat": "game",
    "title": "《FlatOut 4》VR 版 12 月 15 日登 PS VR2",
@@ -1889,14 +1921,6 @@
    "source": "Gematsu",
    "ts": 1796174153,
    "added": "2026-12-02T11:02:59+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "黃仁勳赴美國會閉門聽證 否認洩漏 NVIDIA 機敏資訊給疑涉間諜的黃樂",
-   "note": "他先交書面聲明講稿，強調沒有把任何機密給那位被懷疑是中國間諜的女士；聽證內容不對外公開。",
-   "source": "4Gamers",
-   "ts": 1796158800,
-   "added": "2026-12-02T06:55:38+08:00"
   }
  ]
 }
