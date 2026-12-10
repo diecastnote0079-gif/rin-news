@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10T04:23:48+08:00",
- "count": 265,
+ "updated": "2026-12-10T08:27:50+08:00",
+ "count": 264,
  "items": [
+  {
+   "cat": "game",
+   "title": "《快打旋風6》全球銷量突破 800 萬套",
+   "note": "Capcom 官方宣布，2023 年推出至今累積破 800 萬。",
+   "source": "Gematsu",
+   "ts": 1796858798,
+   "added": "2026-12-10T08:27:50+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "City Connection 成立「irem Revival」品牌，預告三款新作",
+   "note": "irem 舊作復活線，官網已開、三款遊戲待公布。",
+   "source": "Gematsu",
+   "ts": 1796858390,
+   "added": "2026-12-10T08:27:50+08:00"
+  },
   {
    "cat": "game",
    "title": "Steam 限免：西部 FPS《Call of Juarez: Gunslinger》",
@@ -2097,30 +2113,6 @@
    "source": "Gematsu",
    "ts": 1796265022,
    "added": "2026-12-03T11:35:06+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Dan Houser 新作由 Smilegate 發行，未定名 AAA 開放世界",
-   "note": "GTA 之父 Dan Houser 的 Absurd Ventures 首款大作，諷刺題材開放世界動作冒險，平台與日期全部未定",
-   "source": "Gematsu",
-   "ts": 1796222114,
-   "added": "2026-12-03T05:27:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Pokemon Pokopia》擴充票第2彈「閃耀裝飾」",
-   "note": "公布新裝飾與功能細節，同步釋出 3.0.0 版本更新內容",
-   "source": "Gematsu",
-   "ts": 1796221316,
-   "added": "2026-12-03T05:27:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《GTA6》12 種結局條件整理",
-   "note": "主線第五章「Top of the World Ma」收尾，攻略列出已知 12 個結局與觸發條件",
-   "source": "4Gamers",
-   "ts": 1796220289,
-   "added": "2026-12-03T05:27:24+08:00"
   }
  ]
 }
