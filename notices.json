@@ -1,18 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1796884520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 06:01 UTC）\n\n<b>NEW 3 件</b>\n・Gal Guardians: Demon Purge（Switch: R3 CHI）　RM180／回RM90\n・Thrillville（PSP: R2 ENG）　RM50／回RM25\n・Xuan Yuan Sword: Mists Beyond the Mountains（Switch: R3 CHI）　RM160／回RM80\n\n<b>RESTOCK 其餘 4 件</b>\n・Atelier Yumia: The Alchemist of Memories & The Envisioned Land（Switch: R3 CHI）　售RM190／回RM95\n・Romance of the Three Kingdoms VIII（Switch: R3 CHI）　售RM160／回RM80\n・Tokyo Xanadu eX+ w/ 2x OST（Switch: R3 CHI）　售RM130／回RM65\n・Trolls Remix Rescue（PS5: R2 ENG）　售RM60／回RM30"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796882519,
-  "text": "健康檢查：20261210140019（範圍 web，79227 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79227（與上次 79201 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79227 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210120019 → 20261210140019）\n\n全部正常"
+  "ts": 1796891720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 08:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Clash: Artifacts Of Chaos (No DLC)（PS4: R2 ENG）　售RM130／回RM65\n・Iwakura Aria（Switch: R2 ENG）　售RM210／回RM105\n・Super Monkey Ball: Banana Splitz（PS Vita: R3 ENG）　售RM50／回RM25"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1796880858,
+  "ts": 1796891720,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796889854,
+  "text": "健康檢查：20261210160019（範圍 web，79237 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79237（與上次 79227 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79237 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210140019 → 20261210160019）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
