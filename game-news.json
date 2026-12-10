@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-10T08:27:50+08:00",
- "count": 264,
+ "updated": "2026-12-10T10:30:21+08:00",
+ "count": 271,
  "items": [
+  {
+   "cat": "tech",
+   "title": "微軟公布 2026 Windows 11 遊戲成績單",
+   "note": "著色器編譯後啟動速度提升 10 倍、Auto SR 超解析擴大支援，主打開遊戲唔使再等。",
+   "source": "電腦王阿達",
+   "ts": 1796866459,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《酒鬼女神的酒詭》Steam 單日賣破百萬套",
+   "note": "日本獨立小品，靠實況與二創授權在全球爆紅，上線一天破 100 萬，日本還要開首發快閃店。",
+   "source": "4Gamers",
+   "ts": 1796865977,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "像素生存恐怖《Zero Hope》發表",
+   "note": "《Night Reverie》團隊新作，橫向卷軸像素恐怖，PC 開發中。",
+   "source": "Gematsu",
+   "ts": 1796864151,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Design & Conjure》2027/4/23 全平台發售",
+   "note": "溫馨魔法佈置小品，PS5／Xbox Series／Switch／PC 同步，發售日定死。",
+   "source": "Gematsu",
+   "ts": 1796863999,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Rizz Dungeon》2027/2/9 發售",
+   "note": "魔物娘戀愛迷宮 RPG，用調情當戰鬥手段，PC 先行。",
+   "source": "Gematsu",
+   "ts": 1796863931,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Lost & Found》PS5 版上架",
+   "note": "This Bed We Made 世界觀番外篇，本來只在其他平台，現在 PS5 都玩得到。",
+   "source": "Gematsu",
+   "ts": 1796862746,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "手繪極地冒險《Kohana: The Northern Cry》",
+   "note": "法國 Souris-Lab 新作，全手繪極地場景的動作冒險，PC。",
+   "source": "Gematsu",
+   "ts": 1796862626,
+   "added": "2026-12-10T10:30:21+08:00"
+  },
   {
    "cat": "game",
    "title": "《快打旋風6》全球銷量突破 800 萬套",
