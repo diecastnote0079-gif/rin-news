@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1796870120,
+  "text": "🎮 <b>CeX 遊戲</b>（12-10 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796869998,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796868119,
+  "text": "健康檢查：20261210100019（範圍 web，79188 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79188（與上次 79188 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79188 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261210083019 → 20261210100019）\n\n全部正常"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1796864426,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 57 → 56 件\n📈 3rd Anniversary Set — CHINA\n   在售 73 → 72 件"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1796862920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 00:31 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Core Keeper（PS4: R2 ENG）　售RM40／回RM13"
  },
  {
   "job": "cex 0830",
@@ -23,11 +33,6 @@
   "job": "AI 工具日報",
   "ts": 1796860908,
   "text": "⚡ 建議動手\n・升級 Hermes 到 v1.0.0（`hermes update`，約 10 分鐘），升級後設 `delegation.auto_resume: true` — 背景子代理被重啟或撞到額度上限時，會自己接著跑，不必從頭再來，直接解決你 cron 和委派任務常遇到的問題。\n\n第一節｜AI 工具\n1. Hermes v1.0.0「Olympus」（12/8）— 桌面與網頁介面重做、plugin 目錄 1,051→2,918、prompt cache 改成自動保溫（`cache_ttl: auto`，只在比重送便宜時才維持）。\n對我們：新增「加頻道不用重啟」和「子代理崩了能續跑」，正好對應 cron 加 Telegram 的痛點；cache 保溫則是直接省 token。\n結論：值得試。\n\n2. OpenCode v2.4.2（小版本）— 把 generate_image／generate_video 收進 Code Mode，每次請求少約 700 token；另加 GPT-6.2 專用 system prompt。\n對我們：我們用的是 opencode-go 的 API，而不是 OpenCode 桌面本身，所以這些省 token 的改動碰不到我們。\n結論：觀察就好。\n\n3. Claude Code v2.1.340（12/8）— 修 npm／git 沒回應時 `claude doctor`、plugin 安裝會卡 10 分鐘，壓縮改為直接寫摘要變快。\n對我們：沒在用 Claude Code，模型也固定用 deepseek，所以沒什麼影響。\n結論：不用管。\n\n🔧 新奇專案\n・Theta（weightspacelabs/theta，3B）— 第一個直接學習「神經網路權重」的基礎模型，能把任意模型壓成 embedding，再解回可跑的權重。\n為什麼有趣：等於給模型本身做了一個類似 Stable Diffusion 的 latent 空間，官方示範用梯度幾秒改一個網路，而不是叫 LLM 一個一個寫參數。\n\n・Worker755（gulivan/worker755）— 瀏覽器遊戲，你的主管是 AI，它認定你是它的 subagent，你要在終端機執行它派的指令，並在倒數內回報。\n為什麼有趣：把「派活／回報」這種關係做成遊戲，主管人格還能選 toxic 或 saboteur，玩起來會覺得很熟悉。\n\n・Commonplace kernel（commonplace-technologies/kernel）— 用「紙張曲面」做建築建模的幾何 kernel，TypeScript 寫成，瀏覽器直接開 testbed 就能玩。\n為什麼有趣：所有面都能攤平回紙上精確剪裁，核心是一個人寫的（另一個貢獻者是 Claude），玩法跟一般 CAD 完全不同。\n\n・google/an"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796859141,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "社群熱度",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1796830393,
   "text": "今天 2 條：`hermes-runtime-ops/references/self-update.md` 1 條（說「升級」＝備份→更新→驗證整條，不要只查版本就停，也不要把 `/update` 丟回給他）、`kl-mall-directory` 1 條（「好逛的」＝玩具／模型／遊戲／二手各點名，缺一類就說沒有）。\n\n（Hobby Bounties 亂引部落格、電子清倉不能跟服飾比 %、eBay 被擋的降級路徑 — 三個 skill 裡本來就有，沒重寫。）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796824920,
-  "text": "健康檢查：20261209220019（範圍 web，79188 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79188（與上次 79183 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79188 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261209200020 → 20261209220019）\n\n全部正常"
  },
  {
   "job": "今日新聞",
