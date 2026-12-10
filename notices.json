@@ -1,5 +1,20 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796935158,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1796933756,
+  "text": "今晚沒有——昨天（12/10）的對話全是任務線（AI 模型研究、生圖調參、Mercari／Carousell 抓取、內存行情、3070 裝 Hermes），沒有出走、身體、情緒或生活片段可記 ☁️"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1796932834,
+  "text": "備份與清理都成功：移除 0 筆（收件匣 36 筆），備份 pb_data-20261211-040024.tar.gz（117M，內含 data.db 與 906 個 storage 檔案），舊備份已汰換、保留 14 份。沒有 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1796932519,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-10T14:02:06Z\n • 本機最後一輪 5.9 小時前（20261210220019）"
@@ -8,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1796932146,
   "text": "落 1 條：生圖線清單補上「色圖線 Qwen-Image2.1-Turbo（2048/8步）」，先對過 comfyui skill 的 qwen-image-2-1 實測才採用——內容真實，不和既有兩條線重複。\n丟 0 條：本輪佇列只有 1 個檔案、1 個操作。\n收尾：檔案已移入 memory.archive、pending_sweep 跑過無殘留。\n水位 91%（2,005／2,200），未過 92%，不用合併。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796924298,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -58,16 +68,6 @@
   "job": "社群熱度",
   "ts": 1796859022,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2782▲ 1300💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796847414,
-  "text": "寫了 6 條：下午在 SS15 找遊戲店玩具店、找 Hobby Bounties 撲空、上午問 Aura Studio 5 喇叭評測、查 Nendoroid 641／661／991 價錢、問 DDR4 3600 規格差別、算 15,000 Samsung 點值 RM450。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796846435,
-  "text": "DuckX3 維護完成，兩邊都成功。\n\n收件匣移除 0 筆（剩 36 筆；沒有超過 7 天且非 new 的紀錄）；備份 pb_data-20261210-040024.tar.gz 116.4MB，data.db 與 storage 檔都在裡面（906 個檔案），舊備份已輪替，~/backups 維持 14 份。沒有 FAILED 行。"
  },
  {
   "job": "記憶審計",
