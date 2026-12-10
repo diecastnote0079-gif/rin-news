@@ -1,5 +1,15 @@
 [
  {
+  "job": "doc reconcile",
+  "ts": 1796932519,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-10T14:02:06Z\n • 本機最後一輪 5.9 小時前（20261210220019）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1796932146,
+  "text": "落 1 條：生圖線清單補上「色圖線 Qwen-Image2.1-Turbo（2048/8步）」，先對過 comfyui skill 的 qwen-image-2-1 實測才採用——內容真實，不和既有兩條線重複。\n丟 0 條：本輪佇列只有 1 個檔案、1 個操作。\n收尾：檔案已移入 memory.archive、pending_sweep 跑過無殘留。\n水位 91%（2,005／2,200），未過 92%，不用合併。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796924298,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -58,16 +68,6 @@
   "job": "duckx3 maintenance",
   "ts": 1796846435,
   "text": "DuckX3 維護完成，兩邊都成功。\n\n收件匣移除 0 筆（剩 36 筆；沒有超過 7 天且非 new 的紀錄）；備份 pb_data-20261210-040024.tar.gz 116.4MB，data.db 與 storage 檔都在裡面（906 個檔案），舊備份已輪替，~/backups 維持 14 份。沒有 FAILED 行。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796846118,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-09T14:01:52Z\n • 本機最後一輪 5.9 小時前（20261209220019）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796845662,
-  "text": "記憶批已完成 ✅\n\n1. 落了 2 條：desktop-akpf18q 規格（H470I/i5-11400、RAM 15.9G、DDR4 封頂 2933）。\n2. 落了第 2 條但改寫合併：Linux 無 Brave ＋ Chromium/CDP 必加 --no-sandbox，原「主機」那條重複的 sandbox 句已刪，一個規則只留一處。\n3. 順手瘦身：approve.once 欄位細節改指向 cron-approval-gate、旋鈕表指標移除、16GB 重複併回主機條目。\n4. 丟了 0 條（沒有不確定的、也沒動到人格或關係設定）。\n5. 水位 92%（2,025/2,200），佇列已清空、殘留掃描 exit=0 (๑•̀ㅂ•́)✧"
  },
  {
   "job": "記憶審計",
