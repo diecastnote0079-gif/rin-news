@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796924298,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1796916767,
   "text": "今天 3 條：`hunting-cex` 2 條（付費訂閱制抓取工具不當主推薦、套件只裝腳本真正跑的 interpreter `~/.venvs/cex`）、`watchers` 1 條（監控排程沒被要求就不推播，預設當場手抓）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796913438,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
