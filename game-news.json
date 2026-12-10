@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T00:52:16+08:00",
- "count": 285,
+ "updated": "2026-12-11T04:57:40+08:00",
+ "count": 283,
  "items": [
+  {
+   "cat": "game",
+   "title": "《BioShock》合輯免費更新 改名 Legacy Collection",
+   "note": "2K 免費更新：三代各自加報紙／日記收集品、新成就獎盃、4K 60fps 與技術優化，已擁有者直接升級。",
+   "source": "Gematsu",
+   "ts": 1796929788,
+   "added": "2026-12-11T04:57:40+08:00"
+  },
   {
    "cat": "game",
    "title": "《進擊的巨人 3》今日發售 公開 MAPPA 操刀開場動畫",
@@ -2257,30 +2265,6 @@
    "source": "Gematsu",
    "ts": 1796328784,
    "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Activision 收購 Methodical，將主導下一款 Halo",
-   "note": "新工作室在北卡羅萊納，成員來自 Titanfall／Destiny／Apex，官方喊目標是「史上最好的 Halo」，平台與年份都未公布。",
-   "source": "Gematsu",
-   "ts": 1796318446,
-   "added": "2026-12-04T04:01:00+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《漫威鋼鐵人》2027 年發售 首支預告公開",
-   "note": "EA 發行、Motive 開發，PS5／Xbox／PC，原創東尼早年故事；2027/1/20 另開 Iron Man Direct 實機發表。",
-   "source": "Gematsu",
-   "ts": 1796314068,
-   "added": "2026-12-04T01:58:36+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《雷射超人：傳奇重述》今日發售 收錄《起源》加強版",
-   "note": "雷曼 13 年後重製，PS5／Switch 2／Xbox／PC 同日開賣；標準與豪華版都多包一片《雷射超人：起源》加強版，77 關。",
-   "source": "巴哈 GNN",
-   "ts": 1796313494,
-   "added": "2026-12-04T01:58:36+08:00"
   }
  ]
 }
