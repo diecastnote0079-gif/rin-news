@@ -1,18 +1,18 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1796891720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 08:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Clash: Artifacts Of Chaos (No DLC)（PS4: R2 ENG）　售RM130／回RM65\n・Iwakura Aria（Switch: R2 ENG）　售RM210／回RM105\n・Super Monkey Ball: Banana Splitz（PS Vita: R3 ENG）　售RM50／回RM25"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1796891720,
+  "ts": 1796902578,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1796898920,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 10:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Aliens: Fireteam Elite（PS5: R2 ENG）　售RM120／回RM60\n・Duke Nukem Forever（Xbox 360: R3 ENG）　售RM50／回RM25"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1796889854,
-  "text": "健康檢查：20261210160019（範圍 web，79237 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79237（與上次 79227 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79237 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210140019 → 20261210160019）\n\n全部正常"
+  "ts": 1796896926,
+  "text": "健康檢查：20261210180019（範圍 web，79250 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79250（與上次 79237 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79250 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210160019 → 20261210180019）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
