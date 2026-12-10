@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T04:57:40+08:00",
- "count": 283,
+ "updated": "2026-12-11T07:00:02+08:00",
+ "count": 278,
  "items": [
+  {
+   "cat": "game",
+   "title": "《遺忘之海》CBT 試玩 骰子驅動的木偶航海劇",
+   "note": "網易《第五人格》JOKER 工作室新作，回合制以骰子為核心，現正封測，題材是木偶航海劇。",
+   "source": "4Gamers",
+   "ts": 1796935293,
+   "added": "2026-12-11T07:00:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Dungeons of DUSK》2027 年 2 月 Steam 搶先體驗",
+   "note": "回合制地城 RPG，明年 2 月進 Steam 搶先體驗，暫時只有 PC。",
+   "source": "Gematsu",
+   "ts": 1796934638,
+   "added": "2026-12-11T07:00:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "EGS 聖誕限免開跑 《怒海戰記》豪華版免費領",
+   "note": "年末神秘遊戲限時免費活動開始，12/18 前登入 Epic 帳號即可免費收藏 Skull and Bones 豪華版。",
+   "source": "4Gamers",
+   "ts": 1796934362,
+   "added": "2026-12-11T07:00:02+08:00"
+  },
   {
    "cat": "game",
    "title": "《BioShock》合輯免費更新 改名 Legacy Collection",
@@ -2201,70 +2225,6 @@
    "source": "Gematsu",
    "ts": 1796335197,
    "added": "2026-12-04T08:06:03+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《MOUSE: P.I. for Hire》公布 DLC「The Invincible Trio」",
-   "note": "黑色卡通風格 FPS 的資料片，PlaySide 發行。",
-   "source": "Gematsu",
-   "ts": 1796331747,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Atari 旗下 Infogrames 公布《Reboop》",
-   "note": "開放世界工藝生存沙盒，PC 平台，老牌 Infogrames 品牌復出後的新作。",
-   "source": "Gematsu",
-   "ts": 1796331137,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Perfect Hosts》宣布登家機與 PC",
-   "note": "華沙工作室 Bambaa 的末日後動作冒險，主打潛行與緊張戰鬥。",
-   "source": "Gematsu",
-   "ts": 1796331016,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Wild Wild Eden》PC Gaming Show 2026 新預告",
-   "note": "集英社遊戲發行的開放世界作品，掛上「Most Wanted」單元。",
-   "source": "Gematsu",
-   "ts": 1796330627,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Blighted》2027 春季登 Switch 2 與 PC",
-   "note": "類銀河戰士惡魔城動作 RPG，Switch 2 名單再添一款。",
-   "source": "Gematsu",
-   "ts": 1796329841,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《SlashZero》釋出 STELLAR 預告與截圖",
-   "note": "Skystone 發行的新作，這輪只給畫面沒有日期。",
-   "source": "Gematsu",
-   "ts": 1796329426,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《異形》三部曲 Definitive Edition 宣布推出 七平台全上",
-   "note": "Nightdive 重製 1996 年那款《Alien Trilogy》FPS，PS5／Xbox Series／Switch 2／PS4／Xbox One／Switch／PC 全包，Atari 發行。",
-   "source": "Gematsu",
-   "ts": 1796328988,
-   "added": "2026-12-04T06:03:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《龍與地下城：Long Rest Tavern》2027 年 1 月 21 日推出",
-   "note": "經營冒險者酒館的模擬遊戲，同日還有多款獨立作一起訂在這天。",
-   "source": "Gematsu",
-   "ts": 1796328784,
-   "added": "2026-12-04T06:03:24+08:00"
   }
  ]
 }
