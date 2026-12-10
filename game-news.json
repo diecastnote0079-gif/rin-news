@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-10T12:32:56+08:00",
- "count": 272,
+ "updated": "2026-12-10T14:35:12+08:00",
+ "count": 273,
  "items": [
+  {
+   "cat": "game",
+   "title": "獵奇網頁拼圖《Block Puzzle》 放不下就剪掉",
+   "note": "韓國開發者的惡搞作，方塊塞不進去要動手剪，走血肉獵奇路線，上線就爆紅。",
+   "source": "4Gamers",
+   "ts": 1796881044,
+   "added": "2026-12-10T14:35:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《CHUMS》八人合作海釣生存 2027 Q1 推出",
+   "note": "Outerloop Games 新作，湊八個人出海釣怪魚、被打就逃，Steam 頁已開 Playtest 報名。",
+   "source": "4Gamers",
+   "ts": 1796880733,
+   "added": "2026-12-10T14:35:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《那時的我們》三平台永久免費 12/9 起",
+   "note": "失智症作家視角的第一人稱敘事冒險，Steam、GOG、PS5 直接免費領，不是限時。",
+   "source": "4Gamers",
+   "ts": 1796879210,
+   "added": "2026-12-10T14:35:12+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "多款迪士尼 IP 遊戲預告登錄 EIDR 衝 TGA",
+   "note": "Gematsu 查資料庫發現，頒獎禮前有多支迪士尼旗下 IP 的發表預告先登記，屬爆料級未證實。",
+   "source": "Gematsu",
+   "ts": 1796878943,
+   "added": "2026-12-10T14:35:12+08:00"
+  },
   {
    "cat": "tech",
    "title": "Meta VR 眼鏡僅 100 公克 售 1,299 美元",
@@ -2153,30 +2185,6 @@
    "source": "4Gamers",
    "ts": 1796276562,
    "added": "2026-12-03T15:40:52+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "舊款 AirPods Pro 解鎖自訂等化器",
-   "note": "秋季韌體更新默默下放，不用換新耳機就能自己調 EQ",
-   "source": "電腦王阿達",
-   "ts": 1796273958,
-   "added": "2026-12-03T13:37:34+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "itch.io 接手二月新品節 宣布拒收 AI 垃圾",
-   "note": "Valve 取消 Steam 新品節後，itch.io 直接在同月份自己辦試玩節，還明講不收 AI 生成的東西",
-   "source": "4Gamers",
-   "ts": 1796271891,
-   "added": "2026-12-03T13:37:34+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《D1AL+ogue : Hardwire》Steam 頁面上線",
-   "note": "賽博龐克維修解謎續作，八位客人、靠聞味道調香解謎，韓國四人團隊做、日本 Alliance Arts 發行",
-   "source": "4Gamers",
-   "ts": 1796271090,
-   "added": "2026-12-03T13:37:34+08:00"
   }
  ]
 }
