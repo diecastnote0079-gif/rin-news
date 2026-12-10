@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796902578,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "cex gaming digest",
+  "ts": 1796906120,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 12:01 UTC）\n\n<b>NEW 1 件</b>\n・Marvel Super Hero Squad Comic Combat（Wii: R2 ENG）　RM20／回RM5\n\n<b>RESTOCK 其餘 3 件</b>\n・Hitman 2: Silent Assassin（PS2: R2 ENG）　售RM120／回RM60\n・Persona 5 Royal（PS5: R3 ENG）　售RM120／回RM60\n・Sniper Elite 5（PS5: R3 ENG）　售RM90／回RM45"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796898920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 10:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Aliens: Fireteam Elite（PS5: R2 ENG）　售RM120／回RM60\n・Duke Nukem Forever（Xbox 360: R3 ENG）　售RM50／回RM25"
+  "job": "今日新聞",
+  "ts": 1796904127,
+  "text": "📰 今天值得看的\n・舊共和國武士重製版預告流出，看來快回來了\n・有新作讓你扮流浪狗，撒尿佔地盤打機器人\n・麥當勞Pokémon匙扣加卡牌，15款分五週出\n・Meta AI代理Muse在台港開放，免費送信箱\n・ComfyUI 0.48實測：16GB卡跑新模型\n・WhatsApp加防詐警告，陌生人訊息先攔\n\n🔥 今天在討論\n泰國《Love of Siam》音樂劇Gala幾乎洗版，BTS在KL，ENHYPEN、ATEEZ、Seventeen粉絲各自刷成員；另一邊是英超歐冠足球，加上美國Fed主席人選在吵。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
  },
  {
   "job": "cex 2h",
-  "ts": 1796896926,
-  "text": "健康檢查：20261210180019（範圍 web，79250 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79250（與上次 79237 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79250 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210160019 → 20261210180019）\n\n全部正常"
+  "ts": 1796904122,
+  "text": "健康檢查：20261210200020（範圍 web，79260 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79260（與上次 79250 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79260 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210180019 → 20261210200020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796902578,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796830393,
   "text": "今天 2 條：`hermes-runtime-ops/references/self-update.md` 1 條（說「升級」＝備份→更新→驗證整條，不要只查版本就停，也不要把 `/update` 丟回給他）、`kl-mall-directory` 1 條（「好逛的」＝玩具／模型／遊戲／二手各點名，缺一類就說沒有）。\n\n（Hobby Bounties 亂引部落格、電子清倉不能跟服飾比 %、eBay 被擋的降級路徑 — 三個 skill 裡本來就有，沒重寫。）"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796817708,
-  "text": "📰 今天值得看的\n・微軟提 AI 安全立法五步，要政府能叫停危險模型\n・Nano Banana 3 可拆圖層局部修圖，4K 以下不加價\n・Strata 開源工具爆紅，八年前舊顯卡也能在家跑大模型\n・殭屍沙盒《PESTBOUND》開放世界可拆樓，2027 Q2 上 Steam\n・獨立恐怖《恐應研式 恐懼診斷》一週賣破一萬套，考慮加 VR 和多人\n・PS 實體碟最後限期：2027 年 12 月 1 日前落訂先有碟\n・HJ 原創機器人「瓦爾萊因」透明零件限定版 2027 年 3 月開賣\n\n🔥 今天在討論\n泰國 BL／GL 圈最熱：GMMTV 新企劃連發，DewTee 粉絲在吵經紀約；BTS 和 ENHYPEN 的 KL 場把韓團名字刷滿榜，另一邊是巴薩拜仁，本地則是 Lahad Datu 和 UMNO 的政治新聞。\n\ndigest.json 已覆寫好：`/home/rin/AI/news/digest.json`（7 條，連結全部取自 items.json）(๑•̀ㅂ•́)✧"
  },
  {
   "job": "記憶審計",
