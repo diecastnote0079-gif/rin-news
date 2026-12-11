@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T23:26:21+08:00",
+ "updated": "2026-12-12T01:29:50+08:00",
  "count": 283,
  "items": [
+  {
+   "cat": "tech",
+   "title": "微星 RTX 5070 末日博士特仕版 12/16 開賣",
+   "note": "漫威配色雙風扇卡，盒裡還附一尊 12 公分可動公仔。",
+   "source": "電腦王阿達",
+   "ts": 1797005743,
+   "added": "2026-12-12T01:29:50+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《消逝的光芒》2 款付費 DLC 限時免費",
+   "note": "Steam／Epic／PS 都能領，遊戲本體同時砍到史低。",
+   "source": "4Gamers",
+   "ts": 1797005398,
+   "added": "2026-12-12T01:29:50+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《鳴潮》4.0「永明的燼焰」12/22 開啟",
+   "note": "年度篇章上線，新聯邦機甲「隧鎧」加水下探索，兩名新五星。",
+   "source": "4Gamers",
+   "ts": 1796999210,
+   "added": "2026-12-12T01:29:50+08:00"
+  },
   {
    "cat": "game",
    "title": "《戰神：勞菲》TGA 公開預告",
@@ -33,6 +57,14 @@
    "source": "巴哈 GNN",
    "ts": 1796997601,
    "added": "2026-12-11T23:26:21+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《崩壞：星穹鐵道》4.8 12/23 上線",
+   "note": "版本名「Traveler from the Film Reel」，隔天接鳴潮 4.0。",
+   "source": "Gematsu",
+   "ts": 1796992213,
+   "added": "2026-12-12T01:29:50+08:00"
   },
   {
    "cat": "game",
@@ -2233,38 +2265,6 @@
    "source": "Gematsu",
    "ts": 1796400776,
    "added": "2026-12-05T02:35:54+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Dreamhaven 回合制新作《影之石》G-EIGHT 試玩曝光",
-   "note": "Blizzard 前總裁 Morhaime 的公司 Dreamhaven 出品、Secret Door 開發，1-4 人回合制戰術 Roguelite，G-EIGHT 放出實機試玩。",
-   "source": "巴哈 GNN",
-   "ts": 1796397193,
-   "added": "2026-12-05T00:34:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "holo Indie 首款台灣團隊作品《HoloCozy》談日方審核",
-   "note": "台灣團隊做的 hololive 二創桌面陪伴遊戲，製作人講日方審核卡在哪、人設有哪些限制，畢業生角色也有機會登場。",
-   "source": "4Gamers",
-   "ts": 1796397010,
-   "added": "2026-12-05T00:34:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Sanitarium》強化版 12/15 登主機與 PC",
-   "note": "1998 年邪典恐怖冒險的重製強化版，12/15 上 PS5／Xbox Series／PS4／PC，Switch 稍後跟進。",
-   "source": "Gematsu",
-   "ts": 1796395217,
-   "added": "2026-12-05T00:34:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《激戰》隔近 20 年推大型 DLC《來世》1/14 上線",
-   "note": "2007 年《北方之眼》之後就沒有大型更新，明年 1 月 14 日推新 DLC，PC Gaming Show 放實機預告。",
-   "source": "巴哈 GNN",
-   "ts": 1796393711,
-   "added": "2026-12-05T00:34:02+08:00"
   }
  ]
 }
