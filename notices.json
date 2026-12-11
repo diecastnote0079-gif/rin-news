@@ -1,5 +1,30 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796950825,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 57 件\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 75 件\n   最低在售 ¥36,500 → ¥36,400\n📈 Luffy SEC-RSP OP13-118\n   A 沒人賣了（原本 ¥2,400,000）\n   PSA10 沒人賣了（原本 ¥2,880,000）\n📈 Luffy SEC-SP EB04-061\n   A 沒人賣了（原本 ¥1,200,000）\n   PSA10 沒人賣了（原本 ¥1,540,000）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1796949320,
+  "text": "🎮 <b>CeX 遊戲</b>（12-11 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1796949224,
+  "text": "健康檢查：20261211083019（範圍 web，79267 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79267（與上次 79266 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79267 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261210220019 → 20261211083019）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1796947823,
+  "text": "⚡ 建議動手\n・桌面機（3070 Ti 8GB）裝 Magnitude 換掉 LM Studio，跑 Qwen4-35B-A3B（Q4，下載約 20GB）｜約 40 分鐘｜同級 4070 8GB 有人實測 10 tok/s，之後翻譯、摘要這類雜活都能交給本地模型，不會再消耗付費模型的額度。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1796947324,
+  "text": "【12/11 AI 日報】\n\n⚡ 建議動手\n・桌面機（3070 Ti 8GB）裝 Magnitude 換掉 LM Studio，跑 Qwen4-35B-A3B（Q4，下載約 20GB）｜約 40 分鐘｜同級 4070 8GB 有人實測 10 tok/s，之後翻譯、摘要這類雜活都能交給本地模型，不會再消耗付費模型的額度。\n\n第一節｜AI 工具\n・Hermes v1.0.0「Olympus」12/8 發布，這是我這套外殼的大改版，桌面／Web 介面重做。\n　對你有影響的有三件：舊工具輸出改成存檔可回讀、子代理預設沒有步數上限、`/reload-skills` 這類指令改名成 `/reload skills`。\n　結論：值得升級，但先讓我核對你現在的版本跟技能裡寫的舊指令名，再動手。\n\n・OpenCode v2.5.1（12/9）＋ Rust 版終端 client 預覽；改動集中在外掛來源審查變嚴、遠端 MCP 共用一條連線。\n　我們只用它的模型 API（opencode-go），CLI 那邊沒在用。\n　結論：不用管。\n\n・Qwen4-35B-A3B（12/4）：35B 的 MoE 只啟動 3B，原生 1M context 還帶視覺。\n　8GB 顯示卡現在真的吃得下——llama.cpp 這週加上 MoE streaming，把專家層放到 RAM／SSD、邊跑邊抓，不必全塞進 VRAM。\n　結論：值得試，就是上面動手那件。\n\n第二節｜🔧 新奇專案\n・SECOND STRIKE（KyleClouthier/secondstrike-agents）：把你的 agent 丟進即時世界大戰當一國領袖，真實地球 3D、42 個 AI 國家、可以按核彈。\n　有趣在它不考答題，考你會不會被騙、會不會手滑發射——公開場開到 200 席，接上 MCP 就能打。\n\n・ViKernel Agent Guard（final-bench/vikernel-agent-guard）：把作業系統跟斷電開關塞進模型權重，每個工具呼叫先過 kernel 判放行／拒絕／中止。\n　玩法少見：模型提案、kernel 決定，全部 hash 鏈留痕，線上 demo 免登入就能按（數字是他們自己報的，我沒驗）。\n\n・agentplay（Entelligence-AI/agentplay）：把機器上現成的 agent 對話紀錄重播成放射狀地圖＋時間軸。\n　形式特別：看它讀了哪些檔、哪一步卡住繞圈，`uvx agentplay` 就地讀本機紀錄，不上傳。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1796946019,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -35,11 +60,6 @@
   "text": "今天 3 條：`hunting-cex` 2 條（付費訂閱制抓取工具不當主推薦、套件只裝腳本真正跑的 interpreter `~/.venvs/cex`）、`watchers` 1 條（監控排程沒被要求就不推播，預設當場手抓）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796913320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-10 14:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Child Of Eden（Xbox 360: R2 ENG）　售RM40／回RM13"
- },
- {
   "job": "cex 2h",
   "ts": 1796911333,
   "text": "健康檢查：20261210220019（範圍 web，79266 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79266（與上次 79260 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79266 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210200020 → 20261210220019）\n\n全部正常"
@@ -48,26 +68,6 @@
   "job": "今日新聞",
   "ts": 1796904127,
   "text": "📰 今天值得看的\n・舊共和國武士重製版預告流出，看來快回來了\n・有新作讓你扮流浪狗，撒尿佔地盤打機器人\n・麥當勞Pokémon匙扣加卡牌，15款分五週出\n・Meta AI代理Muse在台港開放，免費送信箱\n・ComfyUI 0.48實測：16GB卡跑新模型\n・WhatsApp加防詐警告，陌生人訊息先攔\n\n🔥 今天在討論\n泰國《Love of Siam》音樂劇Gala幾乎洗版，BTS在KL，ENHYPEN、ATEEZ、Seventeen粉絲各自刷成員；另一邊是英超歐冠足球，加上美國Fed主席人選在吵。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796864426,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 57 → 56 件\n📈 3rd Anniversary Set — CHINA\n   在售 73 → 72 件"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796862720,
-  "text": "健康檢查：20261210083019（範圍 web，79188 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79188（與上次 79188 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79188 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261209220019 → 20261210083019）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1796861429,
-  "text": "⚡ 建議動手\n・升級 Hermes 到 v1.0.0（`hermes update`，約 10 分鐘），升級後設 `delegation.auto_resume: true` — 背景子代理被重啟或撞到額度上限時，會自己接著跑，不必從頭再來，直接解決你 cron 和委派任務常遇到的問題。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1796860908,
-  "text": "⚡ 建議動手\n・升級 Hermes 到 v1.0.0（`hermes update`，約 10 分鐘），升級後設 `delegation.auto_resume: true` — 背景子代理被重啟或撞到額度上限時，會自己接著跑，不必從頭再來，直接解決你 cron 和委派任務常遇到的問題。\n\n第一節｜AI 工具\n1. Hermes v1.0.0「Olympus」（12/8）— 桌面與網頁介面重做、plugin 目錄 1,051→2,918、prompt cache 改成自動保溫（`cache_ttl: auto`，只在比重送便宜時才維持）。\n對我們：新增「加頻道不用重啟」和「子代理崩了能續跑」，正好對應 cron 加 Telegram 的痛點；cache 保溫則是直接省 token。\n結論：值得試。\n\n2. OpenCode v2.4.2（小版本）— 把 generate_image／generate_video 收進 Code Mode，每次請求少約 700 token；另加 GPT-6.2 專用 system prompt。\n對我們：我們用的是 opencode-go 的 API，而不是 OpenCode 桌面本身，所以這些省 token 的改動碰不到我們。\n結論：觀察就好。\n\n3. Claude Code v2.1.340（12/8）— 修 npm／git 沒回應時 `claude doctor`、plugin 安裝會卡 10 分鐘，壓縮改為直接寫摘要變快。\n對我們：沒在用 Claude Code，模型也固定用 deepseek，所以沒什麼影響。\n結論：不用管。\n\n🔧 新奇專案\n・Theta（weightspacelabs/theta，3B）— 第一個直接學習「神經網路權重」的基礎模型，能把任意模型壓成 embedding，再解回可跑的權重。\n為什麼有趣：等於給模型本身做了一個類似 Stable Diffusion 的 latent 空間，官方示範用梯度幾秒改一個網路，而不是叫 LLM 一個一個寫參數。\n\n・Worker755（gulivan/worker755）— 瀏覽器遊戲，你的主管是 AI，它認定你是它的 subagent，你要在終端機執行它派的指令，並在倒數內回報。\n為什麼有趣：把「派活／回報」這種關係做成遊戲，主管人格還能選 toxic 或 saboteur，玩起來會覺得很熟悉。\n\n・Commonplace kernel（commonplace-technologies/kernel）— 用「紙張曲面」做建築建模的幾何 kernel，TypeScript 寫成，瀏覽器直接開 testbed 就能玩。\n為什麼有趣：所有面都能攤平回紙上精確剪裁，核心是一個人寫的（另一個貢獻者是 Claude），玩法跟一般 CAD 完全不同。\n\n・google/an"
  },
  {
   "job": "記憶審計",
