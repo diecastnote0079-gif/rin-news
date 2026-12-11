@@ -1,18 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1796978599,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1796970920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-11 06:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Truck Driver（Switch: R2 ENG）　售RM180／回RM90"
+  "ts": 1796978120,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-11 08:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Nintendo Switch Sports Resort（Switch 2: R2 ENG）　售RM220／回RM165"
  },
  {
   "job": "cex 2h",
-  "ts": 1796969062,
-  "text": "健康檢查：20261211140019（範圍 web，79281 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79281（與上次 79273 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79281 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261211120019 → 20261211140019）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796967739,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "ts": 1796976204,
+  "text": "健康檢查：20261211160019（範圍 web，79302 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79302（與上次 79281 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79302 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261211140019 → 20261211160019）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
