@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797011178,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1797003211,
   "text": "改了 2 個 skill、共 3 條規則：\n\n・unit-price-comparison — 新增「第 N 件折扣」一節（先回述折扣規則再算／一單不超門檻件數／`c ≥ 0.4b` 才湊第三件）\n・anima-image — 2 條：他認可的那張 prompt 一字不改複製、只換 seed 姿勢（命中率 1/4→1/2，不用 inpaint 補）；「做不到」要綁定標籤×機位再下結論\n\n漫畫分鏡那些（過場格、每頁一格雙人、攝影線）今天已經寫進 comic-storyboard 了，沒有重複。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797000319,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
