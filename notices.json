@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1796989459,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1796985320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-11 10:03 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Dead Island: Riptide（PS3: R2 ENG）　售RM30／回RM7\n・Guitar Hero Greatest Hits（PS3: R2 ENG）　售RM80／回RM26\n・UFC 5（Xbox Series: R2 ENG）　售RM160／回RM80\n・WWE 2K15（PS4: R2 ENG）　售RM60／回RM30"
+  "ts": 1796992520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-11 12:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・FIFA 21（PS4: R3 ENG）　售RM30／回RM7"
  },
  {
   "job": "cex 2h",
-  "ts": 1796983458,
-  "text": "健康檢查：20261211180019（範圍 web，79319 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79319（與上次 79302 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79319 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261211160019 → 20261211180019）\n\n全部正常"
+  "ts": 1796990519,
+  "text": "健康檢查：20261211200020（範圍 web，79324 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79324（與上次 79319 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79324 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261211180019 → 20261211200020）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1796990496,
+  "text": "📰 今天值得看的\n・TGA 2026：《GTA 6》橫掃八個獎項，奪下年度遊戲大獎，Lady Gaga 也加入《巫師 4》\n・《快打旋風6》的蒂法於 1 月 26 日參戰，禮服造型也一併登場\n・《絲之歌》的免費大型更新「悲傷之海」今晚 11 時上線\n・《The Duskbloods》於 3 月 18 日發售，血色 Switch 2 特仕機同步推出\n・樂高開始以 3D 列印量產，鐘樓街景內建燒結齒輪\n・SK 海力士擬在馬來西亞建封裝測試基地，2028 年投產\n\n🔥 今天在討論\nTGA 相關話題幾乎佔滿了討論，GTA 6 拿下年度遊戲，Witcher 4、蒂法、Ace Attorney 都在熱議；另一邊是 BTS 吉隆坡場和泰國 BL《Love of Siam》音樂劇 GALA，中間還夾著 Free Palestine 和 Netanyahu 的中東消息。\n\ndigest.json 已覆寫完成：`/home/rin/AI/news/digest.json`，共 6 條，順序與上面一致（＾ω＾）"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1796989459,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1796916767,
   "text": "今天 3 條：`hunting-cex` 2 條（付費訂閱制抓取工具不當主推薦、套件只裝腳本真正跑的 interpreter `~/.venvs/cex`）、`watchers` 1 條（監控排程沒被要求就不推播，預設當場手抓）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1796904127,
-  "text": "📰 今天值得看的\n・舊共和國武士重製版預告流出，看來快回來了\n・有新作讓你扮流浪狗，撒尿佔地盤打機器人\n・麥當勞Pokémon匙扣加卡牌，15款分五週出\n・Meta AI代理Muse在台港開放，免費送信箱\n・ComfyUI 0.48實測：16GB卡跑新模型\n・WhatsApp加防詐警告，陌生人訊息先攔\n\n🔥 今天在討論\n泰國《Love of Siam》音樂劇Gala幾乎洗版，BTS在KL，ENHYPEN、ATEEZ、Seventeen粉絲各自刷成員；另一邊是英超歐冠足球，加上美國Fed主席人選在吵。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
  },
  {
   "job": "記憶審計",
