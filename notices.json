@@ -1,13 +1,23 @@
 [
  {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796950825,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 57 件\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 75 件\n   最低在售 ¥36,500 → ¥36,400\n📈 Luffy SEC-RSP OP13-118\n   A 沒人賣了（原本 ¥2,400,000）\n   PSA10 沒人賣了（原本 ¥2,880,000）\n📈 Luffy SEC-SP EB04-061\n   A 沒人賣了（原本 ¥1,200,000）\n   PSA10 沒人賣了（原本 ¥1,540,000）"
+  "job": "gadgetbridge to ha",
+  "ts": 1796956880,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1796949320,
-  "text": "🎮 <b>CeX 遊戲</b>（12-11 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1796956520,
+  "text": "🎮 <b>CeX 遊戲</b>（12-11 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1796954586,
+  "text": "健康檢查：20261211100019（範圍 web，79267 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79267（與上次 79267 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79267 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261211083019 → 20261211100019）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1796950825,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 57 件\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 75 件\n   最低在售 ¥36,500 → ¥36,400\n📈 Luffy SEC-RSP OP13-118\n   A 沒人賣了（原本 ¥2,400,000）\n   PSA10 沒人賣了（原本 ¥2,880,000）\n📈 Luffy SEC-SP EB04-061\n   A 沒人賣了（原本 ¥1,200,000）\n   PSA10 沒人賣了（原本 ¥1,540,000）"
  },
  {
   "job": "cex 0830",
@@ -23,11 +33,6 @@
   "job": "AI 工具日報",
   "ts": 1796947324,
   "text": "【12/11 AI 日報】\n\n⚡ 建議動手\n・桌面機（3070 Ti 8GB）裝 Magnitude 換掉 LM Studio，跑 Qwen4-35B-A3B（Q4，下載約 20GB）｜約 40 分鐘｜同級 4070 8GB 有人實測 10 tok/s，之後翻譯、摘要這類雜活都能交給本地模型，不會再消耗付費模型的額度。\n\n第一節｜AI 工具\n・Hermes v1.0.0「Olympus」12/8 發布，這是我這套外殼的大改版，桌面／Web 介面重做。\n　對你有影響的有三件：舊工具輸出改成存檔可回讀、子代理預設沒有步數上限、`/reload-skills` 這類指令改名成 `/reload skills`。\n　結論：值得升級，但先讓我核對你現在的版本跟技能裡寫的舊指令名，再動手。\n\n・OpenCode v2.5.1（12/9）＋ Rust 版終端 client 預覽；改動集中在外掛來源審查變嚴、遠端 MCP 共用一條連線。\n　我們只用它的模型 API（opencode-go），CLI 那邊沒在用。\n　結論：不用管。\n\n・Qwen4-35B-A3B（12/4）：35B 的 MoE 只啟動 3B，原生 1M context 還帶視覺。\n　8GB 顯示卡現在真的吃得下——llama.cpp 這週加上 MoE streaming，把專家層放到 RAM／SSD、邊跑邊抓，不必全塞進 VRAM。\n　結論：值得試，就是上面動手那件。\n\n第二節｜🔧 新奇專案\n・SECOND STRIKE（KyleClouthier/secondstrike-agents）：把你的 agent 丟進即時世界大戰當一國領袖，真實地球 3D、42 個 AI 國家、可以按核彈。\n　有趣在它不考答題，考你會不會被騙、會不會手滑發射——公開場開到 200 席，接上 MCP 就能打。\n\n・ViKernel Agent Guard（final-bench/vikernel-agent-guard）：把作業系統跟斷電開關塞進模型權重，每個工具呼叫先過 kernel 判放行／拒絕／中止。\n　玩法少見：模型提案、kernel 決定，全部 hash 鏈留痕，線上 demo 免登入就能按（數字是他們自己報的，我沒驗）。\n\n・agentplay（Entelligence-AI/agentplay）：把機器上現成的 agent 對話紀錄重播成放射狀地圖＋時間軸。\n　形式特別：看它讀了哪些檔、哪一步卡住繞圈，`uvx agentplay` 就地讀本機紀錄，不上傳。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1796946019,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "社群熱度",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1796916767,
   "text": "今天 3 條：`hunting-cex` 2 條（付費訂閱制抓取工具不當主推薦、套件只裝腳本真正跑的 interpreter `~/.venvs/cex`）、`watchers` 1 條（監控排程沒被要求就不推播，預設當場手抓）。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796911333,
-  "text": "健康檢查：20261210220019（範圍 web，79266 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79266（與上次 79260 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79266 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261210200020 → 20261210220019）\n\n全部正常"
  },
  {
   "job": "今日新聞",
