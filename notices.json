@@ -1,5 +1,25 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797020195,
+  "text": "寫了 4 條（#149–#152），主題：整夜沒睡到早上 7 點多、想用 AI 畫固定角色的日式漫畫、PoE2 想找自動打怪撿物的掛機、12/12 凌晨因為我沒驗證就下結論而發火 (・_・)"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797019233,
+  "text": "維護跑完，兩邊都成功：清掉 0 筆（收件匣仍 36 筆，都是 7 天內或 status=new），備份 `pb_data-20261212-040024.tar.gz`（117M，14 份中最新）內含 data.db 與 906 個 storage 檔案，沒有 FAILED 行。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797018918,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-11T14:02:04Z\n • 本機最後一輪 5.9 小時前（20261211220020）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797018408,
+  "text": "掃完 6 個提案檔，全部搬去 archive，pending 已清空。\n\n落了 2 條：desktop-akpf18q 補上 Tailscale IP 100.79.35.48（我用 `tailscale status` 核對過）＋ Windows Update 半夜自動重啟會斷圖。另一條把「Qwen-Edit 真人跑不動」改成 8G 跑不動（2511＋LoRA 實測無圖），順手壓縮生圖那條省字。\n丟了 4 條：都是同一段 Windows Update／Tailscale 的重講版本，只留最完整那句 ٩(๑•̀ω•́๑)۶\n水位 92%（2,024/2,200），已順手合併生圖條目壓回 92%，沒再往上。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797011178,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1796945424,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2838▲ 779💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1796933756,
-  "text": "今晚沒有——昨天（12/10）的對話全是任務線（AI 模型研究、生圖調參、Mercari／Carousell 抓取、內存行情、3070 裝 Hermes），沒有出走、身體、情緒或生活片段可記 ☁️"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1796932834,
-  "text": "備份與清理都成功：移除 0 筆（收件匣 36 筆），備份 pb_data-20261211-040024.tar.gz（117M，內含 data.db 與 906 個 storage 檔案），舊備份已汰換、保留 14 份。沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1796932519,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-10T14:02:06Z\n • 本機最後一輪 5.9 小時前（20261210220019）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1796932146,
-  "text": "落 1 條：生圖線清單補上「色圖線 Qwen-Image2.1-Turbo（2048/8步）」，先對過 comfyui skill 的 qwen-image-2-1 實測才採用——內容真實，不和既有兩條線重複。\n丟 0 條：本輪佇列只有 1 個檔案、1 個操作。\n收尾：檔案已移入 memory.archive、pending_sweep 跑過無殘留。\n水位 91%（2,005／2,200），未過 92%，不用合併。"
  },
  {
   "job": "記憶審計",
