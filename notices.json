@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797022040,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797020195,
   "text": "寫了 4 條（#149–#152），主題：整夜沒睡到早上 7 點多、想用 AI 畫固定角色的日式漫畫、PoE2 想找自動打怪撿物的掛機、12/12 凌晨因為我沒驗證就下結論而發火 (・_・)"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797018408,
   "text": "掃完 6 個提案檔，全部搬去 archive，pending 已清空。\n\n落了 2 條：desktop-akpf18q 補上 Tailscale IP 100.79.35.48（我用 `tailscale status` 核對過）＋ Windows Update 半夜自動重啟會斷圖。另一條把「Qwen-Edit 真人跑不動」改成 8G 跑不動（2511＋LoRA 實測無圖），順手壓縮生圖那條省字。\n丟了 4 條：都是同一段 Windows Update／Tailscale 的重講版本，只留最完整那句 ٩(๑•̀ω•́๑)۶\n水位 92%（2,024/2,200），已順手合併生圖條目壓回 92%，沒再往上。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797011178,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
