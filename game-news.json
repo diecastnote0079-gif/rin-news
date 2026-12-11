@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T01:29:50+08:00",
+ "updated": "2026-12-12T07:36:33+08:00",
  "count": 283,
  "items": [
+  {
+   "cat": "tech",
+   "title": "Intel 4970K 單核比 9950X3D2 快 6.5%",
+   "note": "Intel 首款 bLLC 超大快取處理器現身 Geekbench 7，Core Ultra 9 4970K BFC 單核跑贏 AMD 新 X3D。",
+   "source": "4Gamers",
+   "ts": 1797008400,
+   "added": "2026-12-12T07:36:33+08:00"
+  },
   {
    "cat": "tech",
    "title": "微星 RTX 5070 末日博士特仕版 12/16 開賣",
@@ -2257,14 +2265,6 @@
    "source": "巴哈 GNN",
    "ts": 1796430601,
    "added": "2026-12-05T10:44:23+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Marvel's Wolverine》免費更新上線 新增戰衣、永久死亡模式",
-   "note": "Insomniac 免費更新：新戰衣、擴充戰鬥選項，另加永久死亡模式給想自虐的人。",
-   "source": "Gematsu",
-   "ts": 1796400776,
-   "added": "2026-12-05T02:35:54+08:00"
   }
  ]
 }
