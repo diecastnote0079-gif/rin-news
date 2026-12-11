@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-11T19:17:34+08:00",
- "count": 286,
+ "updated": "2026-12-11T21:22:24+08:00",
+ "count": 287,
  "items": [
+  {
+   "cat": "game",
+   "title": "《喋血復仇 2》TGA 正式發表 2027 年 5 月多平台",
+   "note": "Turtle Rock 的超自然殭屍合作射擊續作，TGA 上公布，2027/5 登 PC／PS5／Xbox。",
+   "source": "4Gamers",
+   "ts": 1796990996,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《餓狼傳說》×《鐵拳 8》麗奈參戰",
+   "note": "SNK 宣布《鐵拳 8》的麗奈以合作角色加入《餓狼傳說 City of the Wolves》，角色預告公開。",
+   "source": "巴哈 GNN",
+   "ts": 1796990190,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Pokemon Pokopia》擴充票第 2 彈上線",
+   "note": "Switch 2 的寶可夢慢活作，付費擴充票第 2 彈「樂陶陶百變裝飾」已發布。",
+   "source": "巴哈 GNN",
+   "ts": 1796990017,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《利維坦：巨獸》Switch eShop 上市",
+   "note": "吉爾吉斯兩人獨立團隊的存在主義恐怖作，12/10 上台灣 eShop，支援繁中。",
+   "source": "巴哈 GNN",
+   "ts": 1796989912,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《繪圖方塊 S CLIMAX》發售",
+   "note": "Jupiter 把 9 部系列共 1,020 道謎題收成一片，Switch 系新作已推出。",
+   "source": "巴哈 GNN",
+   "ts": 1796989453,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Guidus Zero》推出 Switch 版",
+   "note": "Com2uS 的動作 Roguelike，走過手機與 PC 後正式登上 Switch。",
+   "source": "巴哈 GNN",
+   "ts": 1796989230,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《大反派千金 莉莉的計略》Switch 2／PS5 發售",
+   "note": "Alliance Arts 的惡役千金回合制策略，12/3 已推出 Switch 2 與 PS5 版。",
+   "source": "巴哈 GNN",
+   "ts": 1796988742,
+   "added": "2026-12-11T21:22:24+08:00"
+  },
   {
    "cat": "game",
    "title": "《風中行者》1.0 明年 3 月推出",
@@ -2225,54 +2281,6 @@
    "source": "巴哈 GNN",
    "ts": 1796388966,
    "added": "2026-12-04T22:30:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《烽火十四》抗日題材 FPS 公開新實機影片",
-   "note": "中國烽火工作室開發、2P Games 發行，第一人稱射擊，場景從 1931 拉到 1945。",
-   "source": "巴哈 GNN",
-   "ts": 1796383618,
-   "added": "2026-12-04T20:25:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《掘至靜默》ASCII 挖掘點擊遊戲 2027/2/3 上市",
-   "note": "DARELARK Studio 用 ASCII 字元畫整個世界，Steam 頁面已開。",
-   "source": "巴哈 GNN",
-   "ts": 1796381572,
-   "added": "2026-12-04T20:25:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《GTA 6》旗幟牆遭舉報 抖音 B 站收緊直播審查",
-   "note": "維修店牆上多國國旗夾一面青天白日滿地紅、沒有五星旗，微博燒到千萬瀏覽，官媒要求糾正。",
-   "source": "Unwire HK",
-   "ts": 1796381325,
-   "added": "2026-12-04T20:25:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《引力軌跡》Steam 推出 台幣 108 首發 91",
-   "note": "CAEN Games 單人做的重力操控街機，高難度，支援 Windows 與 macOS。",
-   "source": "巴哈 GNN",
-   "ts": 1796380978,
-   "added": "2026-12-04T20:25:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《D.O.Z.E》上市 隨節拍自動碎敵",
-   "note": "同一個 DARELARK Studio 的點擊動作遊戲，攻擊自動化，玩的是走位和節奏。",
-   "source": "巴哈 GNN",
-   "ts": 1796380952,
-   "added": "2026-12-04T20:25:55+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "LINE Games《噤下來》明年上半年上市",
-   "note": "自研 PC 新作《餘燼與刃》和《噤下來》同步說明進度，後者先上。",
-   "source": "巴哈 GNN",
-   "ts": 1796380700,
-   "added": "2026-12-04T20:25:55+08:00"
   },
   {
    "cat": "game",
