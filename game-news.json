@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T07:00:02+08:00",
- "count": 278,
+ "updated": "2026-12-11T09:01:39+08:00",
+ "count": 277,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Ghost Haunting》2027 年 3 月 10 日推出",
+   "note": "像素風點擊解謎冒險，明年 3 月 10 日上 PS5／Xbox Series／Switch。",
+   "source": "Gematsu",
+   "ts": 1796939778,
+   "added": "2026-12-11T09:01:39+08:00"
+  },
   {
    "cat": "game",
    "title": "《遺忘之海》CBT 試玩 骰子驅動的木偶航海劇",
@@ -2209,22 +2217,6 @@
    "source": "巴哈 GNN",
    "ts": 1796344852,
    "added": "2026-12-04T10:09:35+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Devolver Direct 一次公布六款新作，全數自家發行",
-   "note": "吉卜力風魔物狩獵類魂《Apomo District》、2027 三消採礦《Basalt: The Cursed Vein》、超自然溜冰《North Shore》、蒸氣龐克苦無動作《INARI: The Seven Daughters》、節奏配色 roguelite《Huedini》、怪奇物理彈球《Snailshock: Grand Supreme Tournament》——全 PC，Basalt 已開 playtest。",
-   "source": "Gematsu",
-   "ts": 1796337500,
-   "added": "2026-12-04T08:06:03+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Breathless》第一人稱敘事恐怖遊戲登 PS5／Xbox／PC",
-   "note": "SHHHH Studio 新作，主打「每一口呼吸都要爭」的窒息式生存演出。",
-   "source": "Gematsu",
-   "ts": 1796335197,
-   "added": "2026-12-04T08:06:03+08:00"
   }
  ]
 }
