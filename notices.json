@@ -1,18 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1797040918,
-  "text": "健康檢查：20261212100019（範圍 web，79328 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79328（與上次 79328 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79328 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261212083019 → 20261212100019）\n\n全部正常"
+  "ts": 1797048118,
+  "text": "健康檢查：20261212120019（範圍 web，79338 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79338（與上次 79328 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79338 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212100019 → 20261212120019）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797043759,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797042920,
+  "text": "🎮 <b>CeX 遊戲</b>（12-12 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "SNKRDUNK 卡價",
   "ts": 1797037225,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥51,500 → ¥51,800\n📈 3rd Anniversary Set — CHINA\n   在售 75 → 74 件"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797035720,
-  "text": "🎮 <b>CeX 遊戲</b>（12-12 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -28,11 +33,6 @@
   "job": "AI 工具日報",
   "ts": 1797033726,
   "text": "🌅 12/12（六）AI 日報\n\n⚡ 建議動手\n・**跑 Qwen4-35B-A3B**：llama.cpp 加 `-cmoe`（專家留在 RAM、熱門的進 VRAM 快取），先用 IQ2 版硬塞進 15.9G 記憶體，不夠再讓放不下的專家串流硬碟，30 分鐘含下載——這是 3070 Ti 那台唯一吃得到「比 8B 聰明」的路，社區還出了無審查微調版。\n・**裝 nakedeye 擋藏字 injection**：一行 curl、5 分鐘，之後抓 CeX／Carousell 頁面先過它，白字白底那種「給 AI 的指令」直接剝掉，壞了就刪，不心痛。\n\n第一節｜AI 工具\n1. **Hermes Agent v1.0.2**（12/11）｜桌面版終於補齊 macOS .dmg、Windows、Linux AppImage 並統一版本，桌面切聊天不再閃、聽寫逐字稿顯示在波形上方。\n   對我們：你走 Telegram＋CLI，這版沒動到；v1.0.1 的 import 還原與 Nix 修正也用不上。\n   → 不用管\n2. **OpenCode v2.5.1**（12/9）｜分頁多時視窗不再每格重算，模型選擇器會跟其他客戶端同步。\n   對我們：沒在用它的桌面版，真正相關的只有 MCP `ui://` 資源不再塞進模型清單、Claude 額度錯誤會顯示重置時間。\n   → 觀察就好\n3. **Qwen4-35B-A3B-Unbound v1.2**（12/11）｜社群拿 Qwen4-35B-A3B 微調的無審查版，作者自述低努力模式思考 token 砍 64%（382→137）、語言混用再減半、長場景 RP 更穩。\n   對我們：35B 總量／3B 啟動、Apache-2.0，剛好卡在你機器天花板；賣點就是「不拒絕、長 RP 不崩」，正是本地頂替 Claude 的位置。\n   → 值得試，先當玩具\n4. **ComfyUI v0.47.0**（12/2）｜新增 w3／w5（3-bit、5-bit）量化格式，加一個 MiniMax H3 權重合併節點（PR #17938、#17843）。\n   對我們：有人拿 16G 卡實測速度與 VRAM 沒變，但 int8 模型同種子出圖邊緣會變（comfy-kitchen 換版）；8GB 卡想塞更大模型才有意義。\n   → 觀察就好，別為了升而升\n\n第二節｜🔧 新奇專案\n・**ooz**：把 agent 當 Docker container 跑、像 git branch 一樣 fork，用測試分數 judge，再從最好的那支繼續走（Apache-2.0，Rust）。\n　demo 是 9 個 agent 同時玩 Doom 第一關，一場 5 分鐘、$0.02，用的正是 DeepSeek V4.1 Flash——便宜到今晚就能看一群 "
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797032899,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "社群熱度",
