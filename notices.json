@@ -1,18 +1,18 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1797062520,
-  "text": "健康檢查：20261212160019（範圍 web，79375 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79375（與上次 79351 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79375 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212140019 → 20261212160019）\n\n全部正常"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797057320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 06:04 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Digimon Story: Time Stranger（Switch: R3 ENG）　售RM210／回RM105\n・Lego Movie 2 Videogame (No Minifig)（PS4: R3 ENG）　售RM80／回RM40\n・Witcher 3, The: Wild Hunt Complete Edition（PS5: R3 ENG）　售RM120／回RM60"
+  "ts": 1797069813,
+  "text": "健康檢查：20261212180020（範圍 web，79402 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79402（與上次 79375 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79402 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212160019 → 20261212180020）\n\n全部正常"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797054618,
+  "ts": 1797065479,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797064520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 08:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Nioh 2 (No DLC)（PS4: R3 CHI）　售RM120／回RM60"
  },
  {
   "job": "SNKRDUNK 卡價",
