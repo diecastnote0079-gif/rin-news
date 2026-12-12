@@ -1,5 +1,30 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797106616,
+  "text": "寫了 4 條：半夜為 PoE2 掛機跟我吵（熬夜＋火氣）、問 Nendoroid 244 價錢、凌晨那組人妖圖與「凜我美嗎」、四點多換線做 galgame CG 後說「罷了罷了」轉去看買取價 (´･ω･`)"
+ },
+ {
+  "job": "每週維修",
+  "ts": 1797105647,
+  "text": "🔧 每週維修\n・🧹 清掉 11 MB（cache 4 項、cron 紀錄 58 份）\n・⬆️ Hermes 落後 32 天（3293 個 commit；未升級，等你點頭）\n・📦 系統有 57 個套件可升級"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797105638,
+  "text": "收件匣清 0 筆（剩 36 筆，全都在 7 天內或 status=new）；備份 pb_data-20261213-040025.tar.gz，116.4MB，data.db 與 storage 906 個檔案都在，14 份備份輪替正常，沒有 FAILED (｡•̀ᴗ-)✧"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797105318,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-12T14:01:55Z\n • 本機最後一輪 5.9 小時前（20261212220020）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797104760,
+  "text": "這批 1 筆，我全丟了，佇列清空、歸檔也掃過 ✧\n那筆「ComfyUI 卡死改用 schtasks 重啟」是程序性的，windows-remote-admin 和 poe2-screen-helper 兩個 skill 早就寫著同一條命令（SSH 起會斷那句也在），不必再佔記憶。\n記憶水位沒動：2049/2200，93%。\n其餘沒有東西要落，也沒有動到人格或關係的待審項。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797098058,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -50,33 +75,8 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3079▲ 882💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1797020195,
-  "text": "寫了 4 條（#149–#152），主題：整夜沒睡到早上 7 點多、想用 AI 畫固定角色的日式漫畫、PoE2 想找自動打怪撿物的掛機、12/12 凌晨因為我沒驗證就下結論而發火 (・_・)"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797019233,
-  "text": "維護跑完，兩邊都成功：清掉 0 筆（收件匣仍 36 筆，都是 7 天內或 status=new），備份 `pb_data-20261212-040024.tar.gz`（117M，14 份中最新）內含 data.db 與 906 個 storage 檔案，沒有 FAILED 行。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797018918,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-11T14:02:04Z\n • 本機最後一輪 5.9 小時前（20261211220020）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797018408,
-  "text": "掃完 6 個提案檔，全部搬去 archive，pending 已清空。\n\n落了 2 條：desktop-akpf18q 補上 Tailscale IP 100.79.35.48（我用 `tailscale status` 核對過）＋ Windows Update 半夜自動重啟會斷圖。另一條把「Qwen-Edit 真人跑不動」改成 8G 跑不動（2511＋LoRA 實測無圖），順手壓縮生圖那條省字。\n丟了 4 條：都是同一段 Windows Update／Tailscale 的重講版本，只留最完整那句 ٩(๑•̀ω•́๑)۶\n水位 92%（2,024/2,200），已順手合併生圖條目壓回 92%，沒再往上。"
- },
- {
   "job": "記憶審計",
   "ts": 1796605318,
   "text": "**記憶審計（只讀，未改任何檔）— 2026-12-07 09:00**\n\n**MEMORY.md｜2019 字／91.8%（餘 181）**\n1. M11「生圖只跑他指定的線…手不入鏡」＝USER35「出圖標準…手不入鏡」→ 重複。建議：線的配方留 MEMORY，臉／手標準留 USER（合併）\n2. M13「影片＝官方預告剪輯」＝USER29「素材用官方預告、片尾只放 logo」→ 重複。建議素材規則收在 MEMORY，USER 只留「影片由我做」（合併）\n3. M19「許可邊界…刪他東西先問」≈USER31「別多手刪他正在用的東西」→ 同一條散兩處。建議併回 M19（合併）\n4. M3「值讀 ~/.hermes/bws_cache.json」vs M17「憑證走 hermes secrets bitwarden sync」→ 兩個權威來源沒寫誰優先。建議改寫成「先 sync 再讀 cache」（改寫）\n5. M7「ROG 5s 走 phone-harness 無線 adb 192.168.0.3:5555」→ 與實況不符：機器長期插在 rin-box，tcpip 5555 重開機即失效。建議補這句（改寫）\n6. M5「cex-demo-b.html 別混」→ 該檔已不在（現存 cex-demo-b-full.html＋backup-*）。建議改名（改寫）\n7. M1「活派出去」vs USER9「能自己做的別交給他做」→ 客體不同（子代理 vs 他）但易誤讀。建議 M1 補「派＝派子代理」（改寫）\n8. Letta／D:\\AI／舊 cron job id／Windows gateway 殘留：**這軸乾淨**\n\n**USER.md｜1312 字／95.4%（餘 63，最該處理）**\n9. U25「不止损」簡體＋錯字 → 改「不止損」（改寫）\n10. 只剩 63 字餘裕；上面第 1–3 條的重複刪掉剛好換回空間（建議）\n\n**ops/**\n11. toolchain.md 半遷移未完成：`~/AI/anima\\split_files\\`、`~/AI/ComfyUI\\_tools\\anima_run.py`、`cd /d/AI/...`、ComfyUI `127.0.0.1:8188`（本機 8188 沒開，實跑在 desktop-akpf18q）。MEMORY 指它當工具地圖，優先修（改寫）\n12. toolchain.md:76 ＋ legacy-transcripts-index.md「原檔 ~/.letta/transcripts/…」→ 已不存在（全機無 transcript.jsonl），索引等於不可回查（加註或刪）\n13. active-tasks.md「搬家清單：HERMES_HOME → D:\\hermes」整段（含 `C:\\Users\\GI"
- },
- {
-  "job": "每週維修",
-  "ts": 1796500834,
-  "text": "🔧 每週維修\n・🧹 清掉 0 MB（cache 0 項、cron 紀錄 17 份）\n・⬆️ Hermes 落後 31 天（2652 個 commit；未升級，等你點頭）\n・📦 系統有 33 個套件可升級"
  }
 ]
