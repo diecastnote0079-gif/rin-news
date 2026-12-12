@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-13T01:00:14+08:00",
- "count": 283,
+ "updated": "2026-12-13T07:07:01+08:00",
+ "count": 274,
  "items": [
+  {
+   "cat": "tech",
+   "title": "日本航空元旦起收緊流動電源上限 每顆降到 100Wh",
+   "note": "JAL 由 2027 年 1 月 1 日起，登機流動電源由每顆 160Wh 降至 100Wh，帶大容量電池出日本要注意。",
+   "source": "Unwire HK",
+   "ts": 1797094179,
+   "added": "2026-12-13T07:07:01+08:00"
+  },
   {
    "cat": "game",
    "title": "《三國志 15》確定展開製作",
@@ -2185,86 +2193,6 @@
    "source": "巴哈 GNN",
    "ts": 1796515201,
    "added": "2026-12-06T09:12:05+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Devolver 自走棋新作《全軍出雞》G-EIGHT 開放試玩",
-   "note": "Roguelike 自走棋，從零招募動物擴編大軍擋敵人來襲；巴哈電玩瘋放出展場實機影片。",
-   "source": "巴哈 GNN",
-   "ts": 1796495915,
-   "added": "2026-12-06T05:08:10+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Merky Bay》人魚療癒冒險",
-   "note": "《Wytchwood》團隊 Alientrap 新作，海底探索兼撿破爛，PC。",
-   "source": "Gematsu",
-   "ts": 1796491715,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Everbloom》追加 PS5／Xbox 版",
-   "note": "2027 春季跟 Switch 2／PC 同步，首日就進 Game Pass，Fictions 發行。",
-   "source": "Gematsu",
-   "ts": 1796491669,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Kitaria Fables 2》2027/4/22 上市",
-   "note": "PQube 發行的貓咪動作 RPG 續作，PS5／Xbox／Switch 2／PC 同日，雙人合作全程可玩。",
-   "source": "Gematsu",
-   "ts": 1796491212,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Forager: Kingdoms》放置型城建",
-   "note": "HopFrog 發行、Pataleo 開發，把《Forager》那套拆成放置玩法，PC。",
-   "source": "Gematsu",
-   "ts": 1796490616,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Mononoke Inn》妖怪旅館復原遊戲",
-   "note": "No More Robots 發行、Teenage Astronauts 開發，修一間妖怪旅館，PC。",
-   "source": "Gematsu",
-   "ts": 1796490237,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《仙劍奇俠傳四：重製版》2027/5/28 中國上市",
-   "note": "方塊遊戲同場宣布《仙劍三：重製版》立案開發，兩款重製一起動。",
-   "source": "巴哈 GNN",
-   "ts": 1796488465,
-   "added": "2026-12-06T03:05:37+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《詭域深行》G-Eight 試玩亮相 一人開發的多人恐怖探索",
-   "note": "《Bionic Bay 換影循跡》開發者來國彥獨自做的多人合作恐怖探索，現場開放試玩、電玩瘋有實機影片。",
-   "source": "巴哈 GNN",
-   "ts": 1796485545,
-   "added": "2026-12-06T01:03:01+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《暗花夜綻》2D 動作 G-Eight 試玩 主打近身搏殺＋奪槍",
-   "note": "本氣遊戲與 GameWorks Ventures 的 2D 動作，拳腳配奪槍反制，現場試玩影片已出。",
-   "source": "巴哈 GNN",
-   "ts": 1796484555,
-   "added": "2026-12-06T01:03:01+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Silver Palace 1.0《Burned to Cinders》上市預告",
-   "note": "Elementa 發行、Silver Studio 開發的 1.0 大版本正式上線，同步釋出上市預告與改版詳情。",
-   "source": "Gematsu",
-   "ts": 1796474731,
-   "added": "2026-12-06T01:03:01+08:00"
   }
  ]
 }
