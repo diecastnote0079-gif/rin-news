@@ -1,8 +1,18 @@
 [
  {
+  "job": "phone presence watch",
+  "ts": 1797085760,
+  "text": "你回來了。"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797077077,
-  "text": "健康檢查：20261212200020（範圍 web，79411 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79411（與上次 79402 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79411 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212180020 → 20261212200020）\n\n全部正常"
+  "ts": 1797084175,
+  "text": "健康檢查：20261212220020（範圍 web，79422 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79422（與上次 79411 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79422 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212200020 → 20261212220020）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797078920,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 12:04 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Gran Turismo Sport/Uncharted 4: A Thief's End (No DLC)（PS4: R3 ENG）　售RM100／回RM50\n・Micro Machines: World Series（Xbox One: R2 ENG）　售RM60／回RM30"
  },
  {
   "job": "今日新聞",
@@ -13,11 +23,6 @@
   "job": "gadgetbridge to ha",
   "ts": 1797076339,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797071720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 10:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・F1 2021（Xbox Smart Delivery: R2 ENG）　售RM80／回RM40\n・FIFA 14（PS4: R2 ENG）　售RM40／回RM10\n・Monopoly And Monopoly Madness（PS4: R2 ENG）　售RM80／回RM40"
  },
  {
   "job": "SNKRDUNK 卡價",
