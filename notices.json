@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797098058,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1797089577,
   "text": "今天改了 2 個 skill、共 3 條：\n\n- **anima-image** ×2 — 人妖／扶他圖的陰莖預設改成垂軟小尺寸（不用他說）；`vision_analyze` 超時不等於驗過，未驗的一批要明講、不當過關交付。\n- **hermes-runtime-ops**（`references/topic-07.md` Pitfalls）×1 — 背景程序通知觸發的回合 `execute_code` 必被 BLOCKED，直接改用 terminal／write_file／patch，不要同輪重試。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797087200,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
