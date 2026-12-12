@@ -1,5 +1,25 @@
 [
  {
+  "job": "cex 2h",
+  "ts": 1797040918,
+  "text": "健康檢查：20261212100019（範圍 web，79328 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79328（與上次 79328 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79328 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261212083019 → 20261212100019）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797037225,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥51,500 → ¥51,800\n📈 3rd Anniversary Set — CHINA\n   在售 75 → 74 件"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797035720,
+  "text": "🎮 <b>CeX 遊戲</b>（12-12 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797035518,
+  "text": "健康檢查：20261212083019（範圍 web，79328 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79328（與上次 79328 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79328 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261211220020 → 20261212083019）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1797034225,
   "text": "⚡ 建議動手\n\n・**跑 Qwen4-35B-A3B**：llama.cpp 加 `-cmoe`（讓專家留在 RAM，熱門的專家放進 VRAM 快取），先用 IQ2 版塞進 15.9G 記憶體；放不下的專家再串流到硬碟。30 分鐘含下載——這是 3070 Ti 那台唯一有機會跑出「比 8B 聰明」的路，社區還出了無審查微調版。\n・**裝 nakedeye 擋藏字 injection**：一行 curl、5 分鐘，之後抓 CeX／Carousell 頁面時先讓它過濾，白字白底那種「給 AI 的指令」直接剝掉，壞了就刪，不心痛。"
@@ -45,29 +65,9 @@
   "text": "改了 2 個 skill、共 3 條規則：\n\n・unit-price-comparison — 新增「第 N 件折扣」一節（先回述折扣規則再算／一單不超門檻件數／`c ≥ 0.4b` 才湊第三件）\n・anima-image — 2 條：他認可的那張 prompt 一字不改複製、只換 seed 姿勢（命中率 1/4→1/2，不用 inpaint 補）；「做不到」要綁定標籤×機位再下結論\n\n漫畫分鏡那些（過場格、每頁一格雙人、攝影線）今天已經寫進 comic-storyboard 了，沒有重複。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1796999721,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-11 14:01 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・FIFA 16（Xbox One: R2 ENG）　售RM20／回RM5\n・Star Ocean: The Last Hope International（PS3: R3 ENG）　售RM25／回RM6"
- },
- {
-  "job": "cex 2h",
-  "ts": 1796997732,
-  "text": "健康檢查：20261211220020（範圍 web，79328 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79328（與上次 79324 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79328 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261211200020 → 20261211220020）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1796990496,
   "text": "📰 今天值得看的\n・TGA 2026：《GTA 6》橫掃八個獎項，奪下年度遊戲大獎，Lady Gaga 也加入《巫師 4》\n・《快打旋風6》的蒂法於 1 月 26 日參戰，禮服造型也一併登場\n・《絲之歌》的免費大型更新「悲傷之海」今晚 11 時上線\n・《The Duskbloods》於 3 月 18 日發售，血色 Switch 2 特仕機同步推出\n・樂高開始以 3D 列印量產，鐘樓街景內建燒結齒輪\n・SK 海力士擬在馬來西亞建封裝測試基地，2028 年投產\n\n🔥 今天在討論\nTGA 相關話題幾乎佔滿了討論，GTA 6 拿下年度遊戲，Witcher 4、蒂法、Ace Attorney 都在熱議；另一邊是 BTS 吉隆坡場和泰國 BL《Love of Siam》音樂劇 GALA，中間還夾著 Free Palestine 和 Netanyahu 的中東消息。\n\ndigest.json 已覆寫完成：`/home/rin/AI/news/digest.json`，共 6 條，順序與上面一致（＾ω＾）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1796950825,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 57 件\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 75 件\n   最低在售 ¥36,500 → ¥36,400\n📈 Luffy SEC-RSP OP13-118\n   A 沒人賣了（原本 ¥2,400,000）\n   PSA10 沒人賣了（原本 ¥2,880,000）\n📈 Luffy SEC-SP EB04-061\n   A 沒人賣了（原本 ¥1,200,000）\n   PSA10 沒人賣了（原本 ¥1,540,000）"
- },
- {
-  "job": "cex 0830",
-  "ts": 1796949224,
-  "text": "健康檢查：20261211083019（範圍 web，79267 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79267（與上次 79266 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79267 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261210220019 → 20261211083019）\n\n全部正常"
  },
  {
   "job": "記憶審計",
