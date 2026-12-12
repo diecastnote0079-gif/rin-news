@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797108919,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797106616,
   "text": "寫了 4 條：半夜為 PoE2 掛機跟我吵（熬夜＋火氣）、問 Nendoroid 244 價錢、凌晨那組人妖圖與「凜我美嗎」、四點多換線做 galgame CG 後說「罷了罷了」轉去看買取價 (´･ω･`)"
@@ -23,11 +28,6 @@
   "job": "pending review nightly",
   "ts": 1797104760,
   "text": "這批 1 筆，我全丟了，佇列清空、歸檔也掃過 ✧\n那筆「ComfyUI 卡死改用 schtasks 重啟」是程序性的，windows-remote-admin 和 poe2-screen-helper 兩個 skill 早就寫著同一條命令（SSH 起會斷那句也在），不必再佔記憶。\n記憶水位沒動：2049/2200，93%。\n其餘沒有東西要落，也沒有動到人格或關係的待審項。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797098058,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
