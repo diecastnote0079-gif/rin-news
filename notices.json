@@ -1,8 +1,18 @@
 [
  {
-  "job": "phone presence watch",
-  "ts": 1797085760,
-  "text": "你回來了。"
+  "job": "nightly reflection",
+  "ts": 1797089577,
+  "text": "今天改了 2 個 skill、共 3 條：\n\n- **anima-image** ×2 — 人妖／扶他圖的陰莖預設改成垂軟小尺寸（不用他說）；`vision_analyze` 超時不等於驗過，未驗的一批要明講、不當過關交付。\n- **hermes-runtime-ops**（`references/topic-07.md` Pitfalls）×1 — 背景程序通知觸發的回合 `execute_code` 必被 BLOCKED，直接改用 terminal／write_file／patch，不要同輪重試。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797087200,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797086121,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 14:01 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Dynasty Warriors 6 - Empires（PS3: R2 ENG）　售RM70／回RM23\n・Formula One Championship Edition（PS3: R3 ENG）　售RM50／回RM16\n・Override 2: Super Mech League (No DLC)（PS5: R2 ENG）　售RM70／回RM35\n・Puppeteer（PS3: R3 ENG）　售RM220／回RM110"
  },
  {
   "job": "cex 2h",
@@ -10,19 +20,9 @@
   "text": "健康檢查：20261212220020（範圍 web，79422 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79422（與上次 79411 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79422 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212200020 → 20261212220020）\n\n全部正常"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797078920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 12:04 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Gran Turismo Sport/Uncharted 4: A Thief's End (No DLC)（PS4: R3 ENG）　售RM100／回RM50\n・Micro Machines: World Series（Xbox One: R2 ENG）　售RM60／回RM30"
- },
- {
   "job": "今日新聞",
   "ts": 1797076898,
   "text": "📰 今天值得看的\n・GPT-6.3 Astra 上線：能看影片聽聲音，額度翻三倍\n・DeepSeek 傳 2,500 億美元估值，明年 2 月申請上市\n・《FF7 啟示錄》公開配備需求，容量比《GTA6》還大\n・《深淵傳奇》重製版刪溫泉場景，製作人稱已不合時宜\n・東京漫展現場：星戰、洛克人、哥吉拉玩具新展出（展到明天）\n・新版 Proton e.MAS 5 測試中，傳電池更大、充電更快\n\n🔥 今天在討論\n泰劇和 BL 圈在刷一整排新集數和 CP 企劃，BTS 吉隆坡場配 Jungkook 撐住半個榜；另一邊是遊戲大獎跟 Fury 對 Joshua 的拳賽，政治還是 Trump 和 Free Palestine。\n\ndigest.json 已覆寫好（/home/rin/AI/news/digest.json），6 條跟前文一一對應，link 全部取自 items.json。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797076339,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -68,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797018408,
   "text": "掃完 6 個提案檔，全部搬去 archive，pending 已清空。\n\n落了 2 條：desktop-akpf18q 補上 Tailscale IP 100.79.35.48（我用 `tailscale status` 核對過）＋ Windows Update 半夜自動重啟會斷圖。另一條把「Qwen-Edit 真人跑不動」改成 8G 跑不動（2511＋LoRA 實測無圖），順手壓縮生圖那條省字。\n丟了 4 條：都是同一段 Windows Update／Tailscale 的重講版本，只留最完整那句 ٩(๑•̀ω•́๑)۶\n水位 92%（2,024/2,200），已順手合併生圖條目壓回 92%，沒再往上。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797003211,
-  "text": "改了 2 個 skill、共 3 條規則：\n\n・unit-price-comparison — 新增「第 N 件折扣」一節（先回述折扣規則再算／一單不超門檻件數／`c ≥ 0.4b` 才湊第三件）\n・anima-image — 2 條：他認可的那張 prompt 一字不改複製、只換 seed 姿勢（命中率 1/4→1/2，不用 inpaint 補）；「做不到」要綁定標籤×機位再下結論\n\n漫畫分鏡那些（過場格、每頁一格雙人、攝影線）今天已經寫進 comic-storyboard 了，沒有重複。"
  },
  {
   "job": "記憶審計",
