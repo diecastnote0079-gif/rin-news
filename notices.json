@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797195798,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797193012,
   "text": "4 條：買冷氣想挑牌子（12-14 凌晨問）、月費快更新額度才用一半要燒 token、我擅自關掉他開好的遊戲惹他發火、12-13 熬到早上 7 點多又回來聊到凌晨 3 點半（最後一條是從訊息時間推的，標了 inferred）。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797191214,
   "text": "落了 2 條：①～AI 文件索引 ~/AI/kb（query.py 查）已補進 DOCS 那條；②比價頁 ~/AI/tradein(:8792) 收 CeX＋GH 價、lang.db 官方語言，順手把 news 那條壓短。\n另壓縮 1 條遊戲日常（BD2 排程 07:30 可跑、NKAS 黑屏叫停），沒動事實。\n丟 4 條：說「他不排程、自己桌面啟動」那條跟 README 的 Rin-BD2-Daily 07:30 相反所以不落；news 重寫、tradein 重複 add、子代理模型型號（haiku/gpt-6-luna）都只是換句話說。\n水位 96%（2,113/2,200）——超過 92%，但裡面沒有同義條目可併，再降就得砍事實，那個我不自己動，等你一句（・ω・）\n佇列已清空、3 個檔移到 memory.archive、pending_sweep 跑過無殘留。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797184939,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
