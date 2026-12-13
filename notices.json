@@ -1,8 +1,33 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1797122120,
+  "text": "🎮 <b>CeX 遊戲</b>（12-13 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797121921,
+  "text": "健康檢查：20261213083020（範圍 web，79422 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79422（與上次 79422 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79422 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261212220020 → 20261213083020）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797120621,
+  "text": "今天沒有要動的"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797120072,
+  "text": "**AI 工具＋新奇專案日報｜12/13（日）**\n\n【⚡ 建議動手】\n今天沒有要動的。今晚能做的都是重複接線，不值得你花時間。\n\n【第一節｜AI 工具】\n▸ Hermes Agent v1.0.2：只是一個補丁版，把 v1.0.1 漏掉的桌面安裝檔補齊（mac dmg／Windows exe／Linux AppImage），內容跟 v1.0.1 一樣。\n　對我們沒差——我們走 CLI＋Docker，桌面版不是我們的路線。\n　結論：觀察就好，等 v1.1.0 那份整理過的 release 說明再一起看。\n▸ OpenCode v2.4.0→v2.4.2：2.4.0 加了內建桌面瀏覽器（能匯入 Chrome／Edge 登入狀態，agent 跟你開同一個頁面）、排程 automations、影片生成。\n　跟我們重複：需要登入才看得到的頁面，我們早有 Playwright＋Chromium 那條線。\n　結論：不用管（2.4.1／2.4.2 只是修 macOS 存檔跟工具定義瘦身）。\n▸ Ai2 MolmoWeb 2：4B／9B／27B 開源視覺瀏覽 agent，純看截圖決定點哪裡，不看 DOM，Apache 2.0。\n　判斷：CeX／Carousell 我們抓的是結構化 HTML，比看圖快又準；而且它那些贏過對手的數字，裁判跟訓練獎勵是同一個模型，要打折看。\n　結論：觀察就好，8G 卡跑 4B 還要量化，現在不值得動。\n▸ Ampup Memory（Rust，單一執行檔）：把每次任務的軌跡評分、抽成「建議筆記」，下次同類任務自動插回 context。\n　判斷：跟 Hermes 記憶＋skill 功能重疊，還要另外接線養它。\n　結論：不用管。\n\n【🔧 新奇專案】\n▸ Worker 755：瀏覽器遊戲，你的上司是一個真的 LLM，它以為你是它 spawn 出來的 subagent。\n　很少見——它丟指令給你、90 秒倒數、檢查你的活、最後親手寫你的績效考核，等於反過來體驗 agent 編排。\n▸ Arcward（repo 還叫 ring-world）：WebGPU 在瀏覽器裡即時生成環形世界，每一環都不同，直接走上去，arcward.app 開網頁就能玩。\n　好玩在於它把「世界有多大」做成第一人稱體感，不用下載任何東西。\n▸ Abyssal Garden：單一個 97KB 的 HTML 檔，WebGPU 生出整片海底森林、沉船、魟魚，沒有圖片沒有模型檔案。\n　離線單檔就是整個世界，這種玩法本身就是重點。\n▸ Flashduck：開源 ESP32-S3 六伺服桌面鴨機器人，單顆動畫眼、外八走路，可接語音助理或本地 agent 當身體。\n　名字跟 duckx3 撞到，而且是一塊便宜板子就能養一台會走路的桌面 AI。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797108919,
+  "ts": 1797119779,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797118222,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3101▲ 890💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -35,11 +60,6 @@
   "text": "今天改了 2 個 skill、共 3 條：\n\n- **anima-image** ×2 — 人妖／扶他圖的陰莖預設改成垂軟小尺寸（不用他說）；`vision_analyze` 超時不等於驗過，未驗的一批要明講、不當過關交付。\n- **hermes-runtime-ops**（`references/topic-07.md` Pitfalls）×1 — 背景程序通知觸發的回合 `execute_code` 必被 BLOCKED，直接改用 terminal／write_file／patch，不要同輪重試。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797086121,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-12 14:01 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Dynasty Warriors 6 - Empires（PS3: R2 ENG）　售RM70／回RM23\n・Formula One Championship Edition（PS3: R3 ENG）　售RM50／回RM16\n・Override 2: Super Mech League (No DLC)（PS5: R2 ENG）　售RM70／回RM35\n・Puppeteer（PS3: R3 ENG）　售RM220／回RM110"
- },
- {
   "job": "cex 2h",
   "ts": 1797084175,
   "text": "健康檢查：20261212220020（範圍 web，79422 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79422（與上次 79411 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79422 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261212200020 → 20261212220020）\n\n全部正常"
@@ -53,26 +73,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1797037225,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥51,500 → ¥51,800\n📈 3rd Anniversary Set — CHINA\n   在售 75 → 74 件"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797035518,
-  "text": "健康檢查：20261212083019（範圍 web，79328 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79328（與上次 79328 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79328 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261211220020 → 20261212083019）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797034225,
-  "text": "⚡ 建議動手\n\n・**跑 Qwen4-35B-A3B**：llama.cpp 加 `-cmoe`（讓專家留在 RAM，熱門的專家放進 VRAM 快取），先用 IQ2 版塞進 15.9G 記憶體；放不下的專家再串流到硬碟。30 分鐘含下載——這是 3070 Ti 那台唯一有機會跑出「比 8B 聰明」的路，社區還出了無審查微調版。\n・**裝 nakedeye 擋藏字 injection**：一行 curl、5 分鐘，之後抓 CeX／Carousell 頁面時先讓它過濾，白字白底那種「給 AI 的指令」直接剝掉，壞了就刪，不心痛。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797033726,
-  "text": "🌅 12/12（六）AI 日報\n\n⚡ 建議動手\n・**跑 Qwen4-35B-A3B**：llama.cpp 加 `-cmoe`（專家留在 RAM、熱門的進 VRAM 快取），先用 IQ2 版硬塞進 15.9G 記憶體，不夠再讓放不下的專家串流硬碟，30 分鐘含下載——這是 3070 Ti 那台唯一吃得到「比 8B 聰明」的路，社區還出了無審查微調版。\n・**裝 nakedeye 擋藏字 injection**：一行 curl、5 分鐘，之後抓 CeX／Carousell 頁面先過它，白字白底那種「給 AI 的指令」直接剝掉，壞了就刪，不心痛。\n\n第一節｜AI 工具\n1. **Hermes Agent v1.0.2**（12/11）｜桌面版終於補齊 macOS .dmg、Windows、Linux AppImage 並統一版本，桌面切聊天不再閃、聽寫逐字稿顯示在波形上方。\n   對我們：你走 Telegram＋CLI，這版沒動到；v1.0.1 的 import 還原與 Nix 修正也用不上。\n   → 不用管\n2. **OpenCode v2.5.1**（12/9）｜分頁多時視窗不再每格重算，模型選擇器會跟其他客戶端同步。\n   對我們：沒在用它的桌面版，真正相關的只有 MCP `ui://` 資源不再塞進模型清單、Claude 額度錯誤會顯示重置時間。\n   → 觀察就好\n3. **Qwen4-35B-A3B-Unbound v1.2**（12/11）｜社群拿 Qwen4-35B-A3B 微調的無審查版，作者自述低努力模式思考 token 砍 64%（382→137）、語言混用再減半、長場景 RP 更穩。\n   對我們：35B 總量／3B 啟動、Apache-2.0，剛好卡在你機器天花板；賣點就是「不拒絕、長 RP 不崩」，正是本地頂替 Claude 的位置。\n   → 值得試，先當玩具\n4. **ComfyUI v0.47.0**（12/2）｜新增 w3／w5（3-bit、5-bit）量化格式，加一個 MiniMax H3 權重合併節點（PR #17938、#17843）。\n   對我們：有人拿 16G 卡實測速度與 VRAM 沒變，但 int8 模型同種子出圖邊緣會變（comfy-kitchen 換版）；8GB 卡想塞更大模型才有意義。\n   → 觀察就好，別為了升而升\n\n第二節｜🔧 新奇專案\n・**ooz**：把 agent 當 Docker container 跑、像 git branch 一樣 fork，用測試分數 judge，再從最好的那支繼續走（Apache-2.0，Rust）。\n　demo 是 9 個 agent 同時玩 Doom 第一關，一場 5 分鐘、$0.02，用的正是 DeepSeek V4.1 Flash——便宜到今晚就能看一群 "
- },
- {
-  "job": "社群熱度",
-  "ts": 1797031822,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4060▲ 3493💬] Jensen Huang resigns\n    https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f\n 2. [HN 3079▲ 882💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
