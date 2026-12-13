@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797184939,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1797176203,
   "text": "改了 3 個 skill、共 3 條：three-tier-review 1 條（驗證模型被擋＝沒審，不准報「已完成」）、engineering-principles 1 條（燒 token 的提案要接他明天會做的動作）、hunting-cex/references/language-data.md 1 條（跑 prefetch 先用 45 秒/款估時間，分批不硬跑）。\n\n其餘今天的教訓（手入鏡衝突、線條凌亂、同頁不連貫、UI 密度、港店只認中文名）在對話中已經寫進 skill，沒有重複寫。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797174078,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
