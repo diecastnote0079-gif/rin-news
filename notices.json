@@ -1,5 +1,25 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797193012,
+  "text": "4 條：買冷氣想挑牌子（12-14 凌晨問）、月費快更新額度才用一半要燒 token、我擅自關掉他開好的遊戲惹他發火、12-13 熬到早上 7 點多又回來聊到凌晨 3 點半（最後一條是從訊息時間推的，標了 inferred）。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797192034,
+  "text": "清收件匣刪了 0 筆，剩 36 筆；備份寫出來是 `pb_data-20261214-040024.tar.gz`（117MB，14 份保留中），`data.db` 已包含在備份包內，storage 圖片共 906 個檔案也在備份包內；沒有回報 FAILED 行。\n\n（兩部分都成功）"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797191718,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-13T14:04:04Z\n • 本機最後一輪 5.9 小時前（20261213220019）"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797191214,
+  "text": "落了 2 條：①～AI 文件索引 ~/AI/kb（query.py 查）已補進 DOCS 那條；②比價頁 ~/AI/tradein(:8792) 收 CeX＋GH 價、lang.db 官方語言，順手把 news 那條壓短。\n另壓縮 1 條遊戲日常（BD2 排程 07:30 可跑、NKAS 黑屏叫停），沒動事實。\n丟 4 條：說「他不排程、自己桌面啟動」那條跟 README 的 Rin-BD2-Daily 07:30 相反所以不落；news 重寫、tradein 重複 add、子代理模型型號（haiku/gpt-6-luna）都只是換句話說。\n水位 96%（2,113/2,200）——超過 92%，但裡面沒有同義條目可併，再降就得砍事實，那個我不自己動，等你一句（・ω・）\n佇列已清空、3 個檔移到 memory.archive、pending_sweep 跑過無殘留。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797184939,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -50,29 +70,9 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3101▲ 890💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1797106616,
-  "text": "寫了 4 條：半夜為 PoE2 掛機跟我吵（熬夜＋火氣）、問 Nendoroid 244 價錢、凌晨那組人妖圖與「凜我美嗎」、四點多換線做 galgame CG 後說「罷了罷了」轉去看買取價 (´･ω･`)"
- },
- {
   "job": "每週維修",
   "ts": 1797105647,
   "text": "🔧 每週維修\n・🧹 清掉 11 MB（cache 4 項、cron 紀錄 58 份）\n・⬆️ Hermes 落後 32 天（3293 個 commit；未升級，等你點頭）\n・📦 系統有 57 個套件可升級"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797105638,
-  "text": "收件匣清 0 筆（剩 36 筆，全都在 7 天內或 status=new）；備份 pb_data-20261213-040025.tar.gz，116.4MB，data.db 與 storage 906 個檔案都在，14 份備份輪替正常，沒有 FAILED (｡•̀ᴗ-)✧"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797105318,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-12T14:01:55Z\n • 本機最後一輪 5.9 小時前（20261212220020）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797104760,
-  "text": "這批 1 筆，我全丟了，佇列清空、歸檔也掃過 ✧\n那筆「ComfyUI 卡死改用 schtasks 重啟」是程序性的，windows-remote-admin 和 poe2-screen-helper 兩個 skill 早就寫著同一條命令（SSH 起會斷那句也在），不必再佔記憶。\n記憶水位沒動：2049/2200，93%。\n其餘沒有東西要落，也沒有動到人格或關係的待審項。"
  },
  {
   "job": "記憶審計",
