@@ -1,5 +1,15 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1797176203,
+  "text": "改了 3 個 skill、共 3 條：three-tier-review 1 條（驗證模型被擋＝沒審，不准報「已完成」）、engineering-principles 1 條（燒 token 的提案要接他明天會做的動作）、hunting-cex/references/language-data.md 1 條（跑 prefetch 先用 45 秒/款估時間，分批不硬跑）。\n\n其餘今天的教訓（手入鏡衝突、線條凌亂、同頁不連貫、UI 密度、港店只認中文名）在對話中已經寫進 skill，沒有重複寫。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797174078,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1797172520,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-13 14:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Resident Evil: Code Veronica X（PS2: R2 ENG）　售RM190／回RM126\n\n<b>RESTOCK 其餘 2 件</b>\n・Call of Duty: Modern Warfare 2 (2022)（PS4: R3 ENG）　售RM170／回RM85\n・Snowboard Supercross (SSX)（Xbox 360: R2 ENG）　售RM30／回RM9"
@@ -13,11 +23,6 @@
   "job": "今日新聞",
   "ts": 1797163301,
   "text": "📰 今天值得看的\n・流亡黯道2 轉免費，同上破 63 萬\n・《巫師4》預告上線一天，願望清單破百萬\n・《三國志15》確認開發，光榮睽違六年回歸\n・GPT-6.3 Astra 登場，代理能連跑整天\n・threezero 黑金鋼鐵蜘蛛人，68 關節限定\n・NACSA：Petron 被駭後 AI 網攻升溫\n\n🔥 今天在討論\n今天馬來西亞的 X 幾乎被 BTS 吉隆坡場洗版，Jungkook 一個名字就四十幾萬條，泰劇 BL 粉絲也在刷 Freen、LingOrm 和一票新集數。球賽日照樣是英超、西甲的名字，砂拉越那邊 Abang Jo、GPS 也上榜。\n\ndigest.json 已寫好（/home/rin/AI/news/digest.json），6 條對齊、link 全部取自 items.json。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797163220,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1797104760,
   "text": "這批 1 筆，我全丟了，佇列清空、歸檔也掃過 ✧\n那筆「ComfyUI 卡死改用 schtasks 重啟」是程序性的，windows-remote-admin 和 poe2-screen-helper 兩個 skill 早就寫著同一條命令（SSH 起會斷那句也在），不必再佔記憶。\n記憶水位沒動：2049/2200，93%。\n其餘沒有東西要落，也沒有動到人格或關係的待審項。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797089577,
-  "text": "今天改了 2 個 skill、共 3 條：\n\n- **anima-image** ×2 — 人妖／扶他圖的陰莖預設改成垂軟小尺寸（不用他說）；`vision_analyze` 超時不等於驗過，未驗的一批要明講、不當過關交付。\n- **hermes-runtime-ops**（`references/topic-07.md` Pitfalls）×1 — 背景程序通知觸發的回合 `execute_code` 必被 BLOCKED，直接改用 terminal／write_file／patch，不要同輪重試。"
  },
  {
   "job": "記憶審計",
