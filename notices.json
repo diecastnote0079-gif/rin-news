@@ -1,8 +1,23 @@
 [
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797271819,
+  "ts": 1797282680,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1797279382,
+  "text": "寫了 2 條，都是 12-14 的生活：他房間非常小，挑冷氣只挑 CP 最高的型號；他在衡量買風扇還是冷氣，考量到冷氣每年要洗兩次。驗光單、冷氣廠牌那兩條 fut_ture 早就有了，沒有重複寫。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797278447,
+  "text": "DuckX3 的兩項維護都成功：照片收件匣刪了 0 筆，剩 36 筆；備份檔 `pb_data-20261215-040030.tar.gz`（117M，14 份為上限）內含 data.db 與 storage 的 906 個檔案，沒有 FAILED 行 (๑¯ω¯๑)"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797278118,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-14T14:02:27Z\n • 本機最後一輪 5.9 小時前（20261214220020）"
  },
  {
   "job": "nightly reflection",
@@ -53,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1797204625,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3109▲ 891💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797193012,
-  "text": "4 條：買冷氣想挑牌子（12-14 凌晨問）、月費快更新額度才用一半要燒 token、我擅自關掉他開好的遊戲惹他發火、12-13 熬到早上 7 點多又回來聊到凌晨 3 點半（最後一條是從訊息時間推的，標了 inferred）。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797192034,
-  "text": "清收件匣刪了 0 筆，剩 36 筆；備份寫出來是 `pb_data-20261214-040024.tar.gz`（117MB，14 份保留中），`data.db` 已包含在備份包內，storage 圖片共 906 個檔案也在備份包內；沒有回報 FAILED 行。\n\n（兩部分都成功）"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797191718,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-13T14:04:04Z\n • 本機最後一輪 5.9 小時前（20261213220019）"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797191214,
-  "text": "落了 2 條：①～AI 文件索引 ~/AI/kb（query.py 查）已補進 DOCS 那條；②比價頁 ~/AI/tradein(:8792) 收 CeX＋GH 價、lang.db 官方語言，順手把 news 那條壓短。\n另壓縮 1 條遊戲日常（BD2 排程 07:30 可跑、NKAS 黑屏叫停），沒動事實。\n丟 4 條：說「他不排程、自己桌面啟動」那條跟 README 的 Rin-BD2-Daily 07:30 相反所以不落；news 重寫、tradein 重複 add、子代理模型型號（haiku/gpt-6-luna）都只是換句話說。\n水位 96%（2,113/2,200）——超過 92%，但裡面沒有同義條目可併，再降就得砍事實，那個我不自己動，等你一句（・ω・）\n佇列已清空、3 個檔移到 memory.archive、pending_sweep 跑過無殘留。"
  },
  {
   "job": "每週維修",
