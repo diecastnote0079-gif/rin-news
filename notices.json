@@ -1,18 +1,18 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1797251720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 12:03 UTC）\n\n<b>NEW 2 件</b>\n・Monster Hunter Wilds (No DLC)（Switch 2: R3 ENG）　RM150／回RM75\n・Remothered: Red Nun's Legacy（PS5: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 2 件</b>\n・State Of Decay 2（Xbox One: R3 ENG）　售RM60／回RM30\n・Tony Hawk's Project 8（PS3: R2 ENG）　售RM35／回RM8"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1797250099,
+  "ts": 1797260959,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1797258920,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 14:02 UTC）\n\n<b>NEW 2 件</b>\n・Madden NFL 25（Xbox Smart Delivery: R2 ENG）　RM30／回RM9\n・Trails in the Sky 2nd Chapter（PS5: R2 ENG）　RM240／回RM120\n\n<b>RESTOCK 其餘 1 件</b>\n・Demon Slayer Kimetsu No Yaiba: The Hinokami Chronicles 2（Switch: R2 ENG）　售RM200／回RM100"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797249804,
-  "text": "健康檢查：20261214200020（範圍 web，79548 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79548（與上次 79541 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79548 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214180020 → 20261214200020）\n\n全部正常"
+  "ts": 1797256955,
+  "text": "健康檢查：20261214220020（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79548 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214200020 → 20261214220020）\n\n全部正常"
  },
  {
   "job": "今日新聞",
