@@ -1,5 +1,10 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1797262363,
+  "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797260959,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1797191214,
   "text": "落了 2 條：①～AI 文件索引 ~/AI/kb（query.py 查）已補進 DOCS 那條；②比價頁 ~/AI/tradein(:8792) 收 CeX＋GH 價、lang.db 官方語言，順手把 news 那條壓短。\n另壓縮 1 條遊戲日常（BD2 排程 07:30 可跑、NKAS 黑屏叫停），沒動事實。\n丟 4 條：說「他不排程、自己桌面啟動」那條跟 README 的 Rin-BD2-Daily 07:30 相反所以不落；news 重寫、tradein 重複 add、子代理模型型號（haiku/gpt-6-luna）都只是換句話說。\n水位 96%（2,113/2,200）——超過 92%，但裡面沒有同義條目可併，再降就得砍事實，那個我不自己動，等你一句（・ω・）\n佇列已清空、3 個檔移到 memory.archive、pending_sweep 跑過無殘留。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797176203,
-  "text": "改了 3 個 skill、共 3 條：three-tier-review 1 條（驗證模型被擋＝沒審，不准報「已完成」）、engineering-principles 1 條（燒 token 的提案要接他明天會做的動作）、hunting-cex/references/language-data.md 1 條（跑 prefetch 先用 45 秒/款估時間，分批不硬跑）。\n\n其餘今天的教訓（手入鏡衝突、線條凌亂、同頁不連貫、UI 密度、港店只認中文名）在對話中已經寫進 skill，沒有重複寫。"
  },
  {
   "job": "每週維修",
