@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797271819,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1797262363,
   "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797260959,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
