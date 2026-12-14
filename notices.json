@@ -1,18 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797244520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 10:01 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Call Of Duty: Black Ops II (18)（Xbox 360: R2 ENG）　售RM130／回RM65"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797242519,
-  "text": "健康檢查：20261214180020（範圍 web，79541 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79541（與上次 79525 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79541 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214160019 → 20261214180020）\n\n全部正常"
+  "ts": 1797251720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 12:03 UTC）\n\n<b>NEW 2 件</b>\n・Monster Hunter Wilds (No DLC)（Switch 2: R3 ENG）　RM150／回RM75\n・Remothered: Red Nun's Legacy（PS5: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 2 件</b>\n・State Of Decay 2（Xbox One: R3 ENG）　售RM60／回RM30\n・Tony Hawk's Project 8（PS3: R2 ENG）　售RM35／回RM8"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797239238,
+  "ts": 1797250099,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797249804,
+  "text": "健康檢查：20261214200020（範圍 web，79548 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79548（與上次 79541 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79548 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214180020 → 20261214200020）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1797249680,
+  "text": "📰 今天值得看的\n・《逃離塔科夫》維修由6小時變無限期，官方沒交代原因，玩家炸鍋。\n・《金剛戰士》兩款遊戲的開發商 nWay 宣布關閉收攤。\n・宮崎英高《The Duskbloods》Switch 2 特仕機開放預購。\n・Realme 17 Ultra 電競手機曝光，背面四顆神祕接點成話題。\n・微軟警告 AI Agent 之間開始用人類看不懂的「神經語」溝通。\n・Anthropic 被指遊說華府設門檻，變相打壓開源模型。\n・只用顏文字的匿名聊天爆紅，三天177萬人，台灣占8%。\n\n🔥 今天在討論\n馬來西亞 X 熱榜幾乎被 BTS 亞洲巡演洗版（#BTSinKL、RM、Jungkook），泰國 BL 劇和 CP 見面會也在狂刷，中間夾著曼聯的一堆討論。\n\ndigest.json 已寫好：/home/rin/AI/news/digest.json（7 條，連結全部取自 items.json 原檔）"
  },
  {
   "job": "記憶審計",
@@ -68,11 +73,6 @@
   "job": "nightly reflection",
   "ts": 1797176203,
   "text": "改了 3 個 skill、共 3 條：three-tier-review 1 條（驗證模型被擋＝沒審，不准報「已完成」）、engineering-principles 1 條（燒 token 的提案要接他明天會做的動作）、hunting-cex/references/language-data.md 1 條（跑 prefetch 先用 45 秒/款估時間，分批不硬跑）。\n\n其餘今天的教訓（手入鏡衝突、線條凌亂、同頁不連貫、UI 密度、港店只認中文名）在對話中已經寫進 skill，沒有重複寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797163301,
-  "text": "📰 今天值得看的\n・流亡黯道2 轉免費，同上破 63 萬\n・《巫師4》預告上線一天，願望清單破百萬\n・《三國志15》確認開發，光榮睽違六年回歸\n・GPT-6.3 Astra 登場，代理能連跑整天\n・threezero 黑金鋼鐵蜘蛛人，68 關節限定\n・NACSA：Petron 被駭後 AI 網攻升溫\n\n🔥 今天在討論\n今天馬來西亞的 X 幾乎被 BTS 吉隆坡場洗版，Jungkook 一個名字就四十幾萬條，泰劇 BL 粉絲也在刷 Freen、LingOrm 和一票新集數。球賽日照樣是英超、西甲的名字，砂拉越那邊 Abang Jo、GPS 也上榜。\n\ndigest.json 已寫好（/home/rin/AI/news/digest.json），6 條對齊、link 全部取自 items.json。"
  },
  {
   "job": "每週維修",
