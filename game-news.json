@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T11:42:02+08:00",
- "count": 272,
+ "updated": "2026-12-14T13:44:34+08:00",
+ "count": 264,
  "items": [
+  {
+   "cat": "game",
+   "title": "《火湖》SULFUR 登陸 Switch 與 PS5 實體版即日開放預購",
+   "note": "日本 Neos 以 IndieTech 品牌發行，FPS 肉鴿獨立作直接出實體片，即日起可訂。",
+   "source": "巴哈 GNN",
+   "ts": 1797225760,
+   "added": "2026-12-14T13:44:34+08:00"
+  },
   {
    "cat": "tech",
    "title": "Google Antigravity 異常寫爆 SSD 單人累計 210TB",
@@ -2105,78 +2113,6 @@
    "source": "電腦王阿達",
    "ts": 1796619487,
    "added": "2026-12-07T14:49:38+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "競速冒險 RPG《無限速 Racinfinity》首度公開",
-   "note": "上海虹吸工作室（《少女前線：雲圖計畫》班底）新作，主打「引擎少女」在賽道邊飆車邊打怪。",
-   "source": "巴哈 GNN",
-   "ts": 1796617974,
-   "added": "2026-12-07T12:45:27+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Switch2 遊戲卡記憶體一年漲 7 倍 64GB 卡匣 20 美元",
-   "note": "512Gb TLC 現貨從 2.86 漲到 20.08 美元；64GB 完整卡匣每片 17～20 美元、鑰匙卡約 10 美元，PS／Xbox 光碟卻只要 9 美元。",
-   "source": "4Gamers",
-   "ts": 1796617658,
-   "added": "2026-12-07T12:45:27+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "海盜船 NAUTILUS II 水冷漏液 全面停售並賠主機",
-   "note": "9 月才上市的一體式水冷爆多起漏液毀機，官方查證後暫停出貨，已購用戶可換零件、受損主機另賠。",
-   "source": "4Gamers",
-   "ts": 1796616892,
-   "added": "2026-12-07T12:45:27+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Intel Arc Pro B65 Super 顯卡 32GB 攻本地 AI",
-   "note": "第一個掛「Super」招牌的不是 NVIDIA 而是 Intel：32GB 記憶體、工作站定位、主打在本機跑 AI。",
-   "source": "科技新報",
-   "ts": 1796610957,
-   "added": "2026-12-07T11:43:16+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "傳 Intel Core 2000 系列 2027 年登場",
-   "note": "Raptor Lake 換個名字續命：桌機 Core 2000、筆電 Core 2000HX，爆料指 2027 年上。",
-   "source": "科技新報",
-   "ts": 1796610320,
-   "added": "2026-12-07T11:43:16+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Chrome 停止支援早期 Windows 10 版本",
-   "note": "低於 1809 版的 Win10 以後收不到 Chrome 更新，被指內建硬體偵測、順手推人換機。",
-   "source": "電腦王阿達",
-   "ts": 1796608702,
-   "added": "2026-12-07T11:43:16+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《PUBG》之父工作室破產 25 人全被解雇",
-   "note": "Brendan Greene 的 PLAYERUNKNOWN Productions 八月已破產、12/3 才曝光，三款新作停更，25 人一個不留。",
-   "source": "4Gamers",
-   "ts": 1796608558,
-   "added": "2026-12-07T11:43:16+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Intel 12～14 代 CPU 超執行緒漏洞 官方不修",
-   "note": "官方規格文件直接承認超執行緒有 bug，12／13／14 代與部分 Core Ultra 中招，Intel 表明不打算修。",
-   "source": "電腦王阿達",
-   "ts": 1796606864,
-   "added": "2026-12-07T11:43:16+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《聖火降魔錄 Fortune's Weave》DLC 第二彈 12/16 上線",
-   "note": "Expansion Pass Wave 2「Godly Aid」12 月 16 日推出。",
-   "source": "Gematsu",
-   "ts": 1796605078,
-   "added": "2026-12-07T11:43:16+08:00"
   }
  ]
 }
