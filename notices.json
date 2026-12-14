@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797208520,
-  "text": "🎮 <b>CeX 遊戲</b>（12-14 00:31 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1797215720,
+  "text": "🎮 <b>CeX 遊戲</b>（12-14 02:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797213721,
+  "text": "健康檢查：20261214100019（範圍 web，79501 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79501（與上次 79501 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79501 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261214083020 → 20261214100019）\n\n全部正常"
+ },
+ {
+  "job": "記憶審計",
+  "ts": 1797210130,
+  "text": "**記憶審計 2026-12-14 09:00（只讀，未改任何檔）**\n\n【MEMORY.md】96%（2113/2200，剩 87 字）\n- 「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30 可跑」→ jobs.json 39 支排程中查無此支 ⇒ 刪排程名，改寫「game-daily 手動可跑」\n- 「通知只留 Carousell」→ carousell-videogame-watch 已停用，反而 snkrdunk-watch／samsung-watch 還開著 ⇒ 改成現況，兩支留不留順便定\n- 「動手前先讀」寫了兩次（第 1 條 decisions.md、第 9 條 skill）⇒ 合併成一句\n- Tailscale IP（100.79.35.48／100.115.218.116 實測仍正確）與 host-map「用名字不用 IP」重複 ⇒ 只留主機名\n- 「cex-demo-b.html 別混」實際檔在 `~/AI/portal/`，不在 `portal/cex/` ⇒ 路徑寫明\n\n【USER.md】99%（1357/1375，剩 18 字）⇒ 已無寫入空間，下次要寫必先下沉\n- 「連結先看再回應，別說做過了」≈「討厭被重複問，先查記錄再開口」⇒ 合併一條\n- 「資料更新要即時或按需，不要每日排程」與現有 39 支排程（多在每日跑）有張力 ⇒ 改成「資訊類不每日推」較準\n\n【沒問題】兩份記憶都查不到 Letta／D:\\AI／舊 cron job id／Windows gateway ⇒ 這四類乾淨。\n\n【ops/ 指舊路徑】\n- toolchain.md：`cd /d/AI`、`~/AI/anima\\`、ComfyUI `127.0.0.1:8188`（本機無 ComfyUI、8188 不通），卻被記憶當「工具地圖」⇒ 重寫成 rin-box 現況，Windows 側丟給 host-map\n- gate-framework.md：指向 `~/.letta/mods/`（目錄已不存在）、CDP Thorium 9224（現用 Brave 9225）⇒ 改指 agent-gates.md 或歸 attic\n- coordinates.md（`D:\\AI\\stock-app`＋REPLAY Pages 舊座標）、d-drive-inventory.md（10-25 的 D 槽清單）⇒ 兩份搬 attic\n- post-reset-install.md：`GIll@100.65.232.92` ⇒ 該節點 offline 38 天、機器已改名 akpf18q，改主機名或標歷史\n- models-inventory.md：`D:\\AI\\ComfyUI` 是遠端機、host-map 已界定 ⇒ 只補一行「路徑在 Windows 側」\n- op"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797210026,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 54 件\n   最低在售 ¥52,500 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 69 件\n   最低在售 ¥36,499 → ¥37,300"
  },
  {
   "job": "cex 0830",
@@ -55,28 +70,13 @@
   "text": "改了 3 個 skill、共 3 條：three-tier-review 1 條（驗證模型被擋＝沒審，不准報「已完成」）、engineering-principles 1 條（燒 token 的提案要接他明天會做的動作）、hunting-cex/references/language-data.md 1 條（跑 prefetch 先用 45 秒/款估時間，分批不硬跑）。\n\n其餘今天的教訓（手入鏡衝突、線條凌亂、同頁不連貫、UI 密度、港店只認中文名）在對話中已經寫進 skill，沒有重複寫。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1797170651,
-  "text": "健康檢查：20261213220019（範圍 web，79501 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79501（與上次 79491 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79501 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261213200020 → 20261213220019）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1797163301,
   "text": "📰 今天值得看的\n・流亡黯道2 轉免費，同上破 63 萬\n・《巫師4》預告上線一天，願望清單破百萬\n・《三國志15》確認開發，光榮睽違六年回歸\n・GPT-6.3 Astra 登場，代理能連跑整天\n・threezero 黑金鋼鐵蜘蛛人，68 關節限定\n・NACSA：Petron 被駭後 AI 網攻升溫\n\n🔥 今天在討論\n今天馬來西亞的 X 幾乎被 BTS 吉隆坡場洗版，Jungkook 一個名字就四十幾萬條，泰劇 BL 粉絲也在刷 Freen、LingOrm 和一票新集數。球賽日照樣是英超、西甲的名字，砂拉越那邊 Abang Jo、GPS 也上榜。\n\ndigest.json 已寫好（/home/rin/AI/news/digest.json），6 條對齊、link 全部取自 items.json。"
  },
  {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797123625,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 57 → 55 件\n   最低在售 ¥51,800 → ¥52,500\n📈 3rd Anniversary Set — CHINA\n   在售 74 → 71 件\n   最低在售 ¥36,400 → ¥36,499"
- },
- {
   "job": "每週維修",
   "ts": 1797105647,
   "text": "🔧 每週維修\n・🧹 清掉 11 MB（cache 4 項、cron 紀錄 58 份）\n・⬆️ Hermes 落後 32 天（3293 個 commit；未升級，等你點頭）\n・📦 系統有 57 個套件可升級"
- },
- {
-  "job": "記憶審計",
-  "ts": 1796605318,
-  "text": "**記憶審計（只讀，未改任何檔）— 2026-12-07 09:00**\n\n**MEMORY.md｜2019 字／91.8%（餘 181）**\n1. M11「生圖只跑他指定的線…手不入鏡」＝USER35「出圖標準…手不入鏡」→ 重複。建議：線的配方留 MEMORY，臉／手標準留 USER（合併）\n2. M13「影片＝官方預告剪輯」＝USER29「素材用官方預告、片尾只放 logo」→ 重複。建議素材規則收在 MEMORY，USER 只留「影片由我做」（合併）\n3. M19「許可邊界…刪他東西先問」≈USER31「別多手刪他正在用的東西」→ 同一條散兩處。建議併回 M19（合併）\n4. M3「值讀 ~/.hermes/bws_cache.json」vs M17「憑證走 hermes secrets bitwarden sync」→ 兩個權威來源沒寫誰優先。建議改寫成「先 sync 再讀 cache」（改寫）\n5. M7「ROG 5s 走 phone-harness 無線 adb 192.168.0.3:5555」→ 與實況不符：機器長期插在 rin-box，tcpip 5555 重開機即失效。建議補這句（改寫）\n6. M5「cex-demo-b.html 別混」→ 該檔已不在（現存 cex-demo-b-full.html＋backup-*）。建議改名（改寫）\n7. M1「活派出去」vs USER9「能自己做的別交給他做」→ 客體不同（子代理 vs 他）但易誤讀。建議 M1 補「派＝派子代理」（改寫）\n8. Letta／D:\\AI／舊 cron job id／Windows gateway 殘留：**這軸乾淨**\n\n**USER.md｜1312 字／95.4%（餘 63，最該處理）**\n9. U25「不止损」簡體＋錯字 → 改「不止損」（改寫）\n10. 只剩 63 字餘裕；上面第 1–3 條的重複刪掉剛好換回空間（建議）\n\n**ops/**\n11. toolchain.md 半遷移未完成：`~/AI/anima\\split_files\\`、`~/AI/ComfyUI\\_tools\\anima_run.py`、`cd /d/AI/...`、ComfyUI `127.0.0.1:8188`（本機 8188 沒開，實跑在 desktop-akpf18q）。MEMORY 指它當工具地圖，優先修（改寫）\n12. toolchain.md:76 ＋ legacy-transcripts-index.md「原檔 ~/.letta/transcripts/…」→ 已不存在（全機無 transcript.jsonl），索引等於不可回查（加註或刪）\n13. active-tasks.md「搬家清單：HERMES_HOME → D:\\hermes」整段（含 `C:\\Users\\GI"
  }
 ]
