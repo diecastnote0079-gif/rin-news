@@ -1,18 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797222920,
-  "text": "🎮 <b>CeX 遊戲</b>（12-14 04:01 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797220919,
-  "text": "健康檢查：20261214120019（範圍 web，79502 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79502（與上次 79501 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79502 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214100019 → 20261214120019）\n\n全部正常"
+  "ts": 1797230120,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 06:01 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Embr（Switch: R2 ENG）　售RM60／回RM30\n・My Universe: Interior Designer（Switch: R2 ENG）　售RM110／回RM55\n・Northgard（Switch: R2 ENG）　售RM110／回RM55\n・Sonic Colours Ultimate（PS4: R2 ENG）　售RM100／回RM50"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797217520,
+  "ts": 1797228379,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797228119,
+  "text": "健康檢查：20261214140020（範圍 web，79505 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79505（與上次 79502 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79505 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214120019 → 20261214140020）\n\n全部正常"
  },
  {
   "job": "記憶審計",
