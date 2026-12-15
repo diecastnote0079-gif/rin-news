@@ -1,5 +1,20 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797369528,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1797365847,
+  "text": "寫了 3 條：窗戶掉下樓砸到別人的車，怎麼保險和賠償（連帶問舊款 Honda City 後大鏡的價錢）；房間不開窗，在問加風扇、循環扇和風扇離牆距離；晚上問 4D 當天有沒有開彩。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797364866,
+  "text": "檢查腳本已執行完畢，以下是結果：\n\n收件匣清理：刪除 0 筆記錄，收件匣剩下 36 筆（保留 7 天內的記錄，以及 status=new 的記錄）。\n備份：pb_data-20261216-040054.tar.gz，116.4MB，內含 data.db（是）和 storage 檔案 906 個。舊備份 pb_data-20261202-040103.tar.gz 已刪除，目前 ~/backups 有 15 個檔案。\n沒有 FAILED。\n\n（小提醒：那支腳本用了 deprecated 的 utcnow()，之後 Python 升級會叫，下次順手改掉就行 —— 不急。）"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1797364548,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-15T14:02:37Z\n • 本機最後一輪 5.9 小時前（20261215220049）\n • 決策日誌最後一筆 #60 是 2026-12-01（15 天前）→ 期間的決定沒有落點"
@@ -8,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797363983,
   "text": "4 筆待寫入記憶的建議，我寫入 1 條、丟 3 條：寫入的是把「連結先看再回應」補成「網址一律給可點連結」，因為他前後兩次要求連結可點，是真偏好；其餘 3 條重複同一件事或已寫入現在記憶（tradein 路徑早就有了）。\n順手合併兩條同義條目，騰出空間：12 小時制那條改短、漫畫角色固定那條精簡；欄位內容不變。\n處理完的 4 個檔案已移到 memory.archive，也用 pending_sweep 清乾淨了（佇列 0）。\n水位：使用者檔 94%（1,306/1,375），記憶檔 95%（2,089/2,200）；這次我沒動記憶檔。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797358668,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -53,16 +63,6 @@
   "job": "社群熱度",
   "ts": 1797291021,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3113▲ 894💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797279382,
-  "text": "寫了 2 條，都是 12-14 的生活：他房間非常小，挑冷氣只挑 CP 最高的型號；他在衡量買風扇還是冷氣，考量到冷氣每年要洗兩次。驗光單、冷氣廠牌那兩條 fut_ture 早就有了，沒有重複寫。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797278447,
-  "text": "DuckX3 的兩項維護都成功：照片收件匣刪了 0 筆，剩 36 筆；備份檔 `pb_data-20261215-040030.tar.gz`（117M，14 份為上限）內含 data.db 與 storage 的 906 個檔案，沒有 FAILED 行 (๑¯ω¯๑)"
  },
  {
   "job": "記憶審計",
