@@ -1,18 +1,18 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1797316548,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-15 06:02 UTC）\n\n<b>NEW 2 件</b>\n・Crow Country（PS5: R2 ENG）　RM70／回RM35\n・Monster Hunter Stories 3: Twisted Reflection（PS5: R2 ENG）　RM200／回RM100\n\n<b>RESTOCK 其餘 3 件</b>\n・Final Fantasy XII The Zodiac Age（Switch: R3 CHI）　售RM110／回RM55\n・Lover Pretend（Switch: R2 ENG）　售RM160／回RM80\n・Persona 3: Reload（Switch 2: R3 CHI）　售RM200／回RM100"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1797315228,
+  "ts": 1797326088,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1797323748,
+  "text": "🎮 <b>CeX 遊戲</b>（12-15 08:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797314545,
-  "text": "健康檢查：20261215140049（範圍 web，79570 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79570（與上次 79563 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79570 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215120049 → 20261215140049）\n\n全部正常"
+  "ts": 1797321806,
+  "text": "健康檢查：20261215160049（範圍 web，79587 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79587（與上次 79570 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79587 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215140049 → 20261215160049）\n\n全部正常"
  },
  {
   "job": "cex 0830",
