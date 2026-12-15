@@ -1,18 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797330948,
-  "text": "🎮 <b>CeX 遊戲</b>（12-15 10:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797328946,
-  "text": "健康檢查：20261215180049（範圍 web，79600 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79600（與上次 79587 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79600 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215160049 → 20261215180049）\n\n全部正常"
+  "ts": 1797338148,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-15 12:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Dynasty Warriors 9 Empires（PS4: R2 ENG）　售RM160／回RM80"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797326088,
+  "ts": 1797336949,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797336274,
+  "text": "健康檢查：20261215200050（範圍 web，79603 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79603（與上次 79600 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79603 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215180049 → 20261215200050）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1797336158,
+  "text": "📰 今天值得看的\n・DeepSeek V4.1 Flash 更新，會操作電腦、平行呼叫工具\n・OpenAI 推 Skydive，用語音讓 ChatGPT 操控 Mac\n・Google Gemini Agent 免費上線，會主動整理信件事曆\n・《幻獸帕魯》v1.1 更新，頭目可招募、佐伊會做菜\n・《戰慄時空 2》設定集增補版收錄未公開三部曲設計\n・iCloud+ 在馬來西亞多送 Apple TV 和 Arcade\n\n🔥 今天在討論\n馬來西亞榜上大多是 BTS 成員的名字和泰國 BL 圈的見面會企劃，WhatsApp、Meta 與 OpenAI Skydive 也進了前五；本地就 Terengganu 和 FBM KLCI 有點討論。\n\n已寫入 `/home/rin/AI/news/digest.json`（6 條，連結與 ts 全部對應 items.json）。"
  },
  {
   "job": "cex 0830",
@@ -53,11 +58,6 @@
   "job": "nightly reflection",
   "ts": 1797262363,
   "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797249680,
-  "text": "📰 今天值得看的\n・《逃離塔科夫》維修由6小時變無限期，官方沒交代原因，玩家炸鍋。\n・《金剛戰士》兩款遊戲的開發商 nWay 宣布關閉收攤。\n・宮崎英高《The Duskbloods》Switch 2 特仕機開放預購。\n・Realme 17 Ultra 電競手機曝光，背面四顆神祕接點成話題。\n・微軟警告 AI Agent 之間開始用人類看不懂的「神經語」溝通。\n・Anthropic 被指遊說華府設門檻，變相打壓開源模型。\n・只用顏文字的匿名聊天爆紅，三天177萬人，台灣占8%。\n\n🔥 今天在討論\n馬來西亞 X 熱榜幾乎被 BTS 亞洲巡演洗版（#BTSinKL、RM、Jungkook），泰國 BL 劇和 CP 見面會也在狂刷，中間夾著曼聯的一堆討論。\n\ndigest.json 已寫好：/home/rin/AI/news/digest.json（7 條，連結全部取自 items.json 原檔）"
  },
  {
   "job": "記憶審計",
