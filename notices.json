@@ -1,13 +1,23 @@
 [
  {
-  "job": "nightly reflection",
-  "ts": 1797349213,
-  "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
+  "job": "doc reconcile",
+  "ts": 1797364548,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-15T14:02:37Z\n • 本機最後一輪 5.9 小時前（20261215220049）\n • 決策日誌最後一筆 #60 是 2026-12-01（15 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797363983,
+  "text": "4 筆待寫入記憶的建議，我寫入 1 條、丟 3 條：寫入的是把「連結先看再回應」補成「網址一律給可點連結」，因為他前後兩次要求連結可點，是真偏好；其餘 3 條重複同一件事或已寫入現在記憶（tradein 路徑早就有了）。\n順手合併兩條同義條目，騰出空間：12 小時制那條改短、漫畫角色固定那條精簡；欄位內容不變。\n處理完的 4 個檔案已移到 memory.archive，也用 pending_sweep 清乾淨了（佇列 0）。\n水位：使用者檔 94%（1,306/1,375），記憶檔 95%（2,089/2,200）；這次我沒動記憶檔。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797347811,
+  "ts": 1797358668,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1797349213,
+  "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
  },
  {
   "job": "cex gaming digest",
@@ -53,11 +63,6 @@
   "job": "duckx3 maintenance",
   "ts": 1797278447,
   "text": "DuckX3 的兩項維護都成功：照片收件匣刪了 0 筆，剩 36 筆；備份檔 `pb_data-20261215-040030.tar.gz`（117M，14 份為上限）內含 data.db 與 storage 的 906 個檔案，沒有 FAILED 行 (๑¯ω¯๑)"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797278118,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-14T14:02:27Z\n • 本機最後一輪 5.9 小時前（20261214220020）"
  },
  {
   "job": "記憶審計",
