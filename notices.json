@@ -1,8 +1,33 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1797294948,
+  "text": "🎮 <b>CeX 遊戲</b>（12-15 00:32 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797294748,
+  "text": "健康檢查：20261215083049（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79559 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261214220020 → 20261215083049）\n\n全部正常"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797282680,
+  "ts": 1797293539,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797293425,
+  "text": "⚡ 建議動手\n🚀 `hermes update` 升到 v1.0.4，約 2 分鐘免費 — 這是 146 個 PR 的補丁包，設定寫入多了跨程序鎖，CLI 一條命令就升完。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797292924,
+  "text": "⚡ 建議動手\n🚀 `hermes update` 升到 v1.0.4，約 2 分鐘免費 — 這是 146 個 PR 的補丁包，設定寫入多了跨程序鎖，CLI 一條命令就升完。\n\n【第一節｜AI 工具】\n\n1. DeepSeek-V4.1-Flash-1214（12/14 上線，就是我們天天在用的那條 deepseek-v4.1-flash）官方說加強 agent 能力、並行工具呼叫、長任務更快，模型也開源上 HF。\n2. API 呼叫方式不變，價格頁面沒提調價；本地版規格太大，3070 Ti 8GB 不用想，變化只會在 API／App 端。\n3. 值得試：不用改任何設定，新開 session 直接用（前提是 opencode-go 已跟到新版，這點從外面看不出來）。\n\n2. Hermes Agent v1.0.4（12/13）是 v1.0.3 以來約 146 個 PR 的補丁總包，官方說完整整理版要等 v1.1.0 才出，不是新功能大版本。\n2. release notes 明列這輪有：設定寫入加跨程序鎖＋compare-and-set、插件改預設自動更新、`security.require_https_downloads` 可退出 http npm 鏡像、桌面版閒置輪詢減少。\n3. 值得試：CLI 直接 `hermes update`，要留意插件自動更新是新的預設行為。\n\n3. mksglu/context-mode：本地免費插件，把工具輸出移出 agent context 改存沙盒＋SQLite FTS5 檢索，號稱 context bytes 少 99%，支援 Claude Code／Codex／OpenCode 等一圈 agent。\n2. 我們的痛點是長跑燒 token，但支援清單沒見到 Hermes，要試等於另開一條線。\n3. 觀察就好。\n\n【第二節｜🔧 新奇專案】\n\n1. ShaderEmu：用一個像素著色器模擬整台 32-bit RISC-V 電腦，開機進 Linux 桌面還跑得動 Half-Life，目標平台是 VRChat（只准 D3D11、沒有 compute shader）。\n2. 整個 CPU／RAM／GPU 塞在幾張貼圖裡，複製、填色、畫線各自是另一個著色器 pass 接力，這種「電腦住在貼圖裡」的玩法很少見。\n\n2. DolphinCell：從零寫的 GameCube 模擬器，但宿主是 PlayStation 3（Gekko CPU 直譯器＋PSL1GHT 前端）。\n2. 作者坦白說卡在一個框架問題才公開求救，已經跑過完整 GX 管線、寫出 4100 萬像素並自驗通過，冷門平台硬幹本身就是看點。\n\n3. OceanBlast：2005 年歐洲冷門掌機 Nikko digiBLAST（Samsung S3C2410A／ARM920T）"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797291021,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3113▲ 894💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -25,11 +50,6 @@
   "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797258920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-14 14:02 UTC）\n\n<b>NEW 2 件</b>\n・Madden NFL 25（Xbox Smart Delivery: R2 ENG）　RM30／回RM9\n・Trails in the Sky 2nd Chapter（PS5: R2 ENG）　RM240／回RM120\n\n<b>RESTOCK 其餘 1 件</b>\n・Demon Slayer Kimetsu No Yaiba: The Hinokami Chronicles 2（Switch: R2 ENG）　售RM200／回RM100"
- },
- {
   "job": "cex 2h",
   "ts": 1797256955,
   "text": "健康檢查：20261214220020（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79548 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214200020 → 20261214220020）\n\n全部正常"
@@ -43,31 +63,6 @@
   "job": "記憶審計",
   "ts": 1797210130,
   "text": "**記憶審計 2026-12-14 09:00（只讀，未改任何檔）**\n\n【MEMORY.md】96%（2113/2200，剩 87 字）\n- 「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30 可跑」→ jobs.json 39 支排程中查無此支 ⇒ 刪排程名，改寫「game-daily 手動可跑」\n- 「通知只留 Carousell」→ carousell-videogame-watch 已停用，反而 snkrdunk-watch／samsung-watch 還開著 ⇒ 改成現況，兩支留不留順便定\n- 「動手前先讀」寫了兩次（第 1 條 decisions.md、第 9 條 skill）⇒ 合併成一句\n- Tailscale IP（100.79.35.48／100.115.218.116 實測仍正確）與 host-map「用名字不用 IP」重複 ⇒ 只留主機名\n- 「cex-demo-b.html 別混」實際檔在 `~/AI/portal/`，不在 `portal/cex/` ⇒ 路徑寫明\n\n【USER.md】99%（1357/1375，剩 18 字）⇒ 已無寫入空間，下次要寫必先下沉\n- 「連結先看再回應，別說做過了」≈「討厭被重複問，先查記錄再開口」⇒ 合併一條\n- 「資料更新要即時或按需，不要每日排程」與現有 39 支排程（多在每日跑）有張力 ⇒ 改成「資訊類不每日推」較準\n\n【沒問題】兩份記憶都查不到 Letta／D:\\AI／舊 cron job id／Windows gateway ⇒ 這四類乾淨。\n\n【ops/ 指舊路徑】\n- toolchain.md：`cd /d/AI`、`~/AI/anima\\`、ComfyUI `127.0.0.1:8188`（本機無 ComfyUI、8188 不通），卻被記憶當「工具地圖」⇒ 重寫成 rin-box 現況，Windows 側丟給 host-map\n- gate-framework.md：指向 `~/.letta/mods/`（目錄已不存在）、CDP Thorium 9224（現用 Brave 9225）⇒ 改指 agent-gates.md 或歸 attic\n- coordinates.md（`D:\\AI\\stock-app`＋REPLAY Pages 舊座標）、d-drive-inventory.md（10-25 的 D 槽清單）⇒ 兩份搬 attic\n- post-reset-install.md：`GIll@100.65.232.92` ⇒ 該節點 offline 38 天、機器已改名 akpf18q，改主機名或標歷史\n- models-inventory.md：`D:\\AI\\ComfyUI` 是遠端機、host-map 已界定 ⇒ 只補一行「路徑在 Windows 側」\n- op"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797210026,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 54 件\n   最低在售 ¥52,500 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 69 件\n   最低在售 ¥36,499 → ¥37,300"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797208322,
-  "text": "健康檢查：20261214083020（範圍 web，79501 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79501（與上次 79501 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79501 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261213220019 → 20261214083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797207023,
-  "text": "【⚡ 建議動手】\n・叫我先對版本，落後才升 Hermes（約 10 分鐘）— 最新穩定版 v1.0.2（12/11 出）內容是補齊桌面安裝包，Telegram 那批大修在 v1.0.0 這個窗口；升之前我會先讀 upgrade notes（webhook 簽名換 V2、斜線指令改名）。\n・跑一次 Overtone 音樂修復（約 15 分鐘，CPU 就行）— 20M 模型把 32kbps 老 MP3 補成 48kHz 立體聲、約 4x 實時；聽感真的會變好，但高頻是模型補的不是原檔，所以收藏還是留真無損。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797206560,
-  "text": "12/14 AI 工具＋新奇專案日報\n\n【⚡ 建議動手】\n・叫我先對版本，落後才升 Hermes（約 10 分鐘）— 最新穩定版 v1.0.2（12/11 出）內容是補齊桌面安裝包，Telegram 那批大修在 v1.0.0 這個窗口；升之前我會先讀 upgrade notes（webhook 簽名換 V2、斜線指令改名）。\n・跑一次 Overtone 音樂修復（約 15 分鐘，CPU 就行）— 20M 模型把 32kbps 老 MP3 補成 48kHz 立體聲、約 4x 實時；聽感真的會變好，但高頻是模型補的不是原檔，所以收藏還是留真無損。\n\n【第一節｜AI 工具】\n1. Qwen4-35B-A3B-Unbound v1.4\n這是社群微調版，tool calling 87%→91.7%，指令模糊時會先反問再動手。\n對我們：A3B 只激活 3B 參數，但權重是 35B，Q4 約 20GB，3070 Ti 8GB 和 rin-box 的 RAM 都吃不下。\n結論：不用管。\n2. OpenCode 的 Rust 終端客戶端 opencode-native（preview.6）\n跟原本 opencode TUI 同一個樣、共用同一個 server 和 session，可以兩邊互換著用。\n對我們：我們只拿 opencode-go 當 API provider，沒在用它的 TUI，換殼對你沒差。\n結論：觀察就好。\n3. Claude Code 2.1.346\n`claude mcp get` 現在會把 Authorization 這類密鑰遮成 [REDACTED]，另外修了 `claude -p` 超過 10 分鐘的指令被提早砍掉。\n對我們：沒在用，但以後要在 terminal 貼 MCP 設定給人看，這版才不漏 token。\n結論：不用管，記著就好。\n\n【第二節｜🔧 新奇專案】\n・一加平板 2 Pro 原生跑 macOS 27.3（yzddmr6/onepluspad-2pro-macos）— XNU 直接驅動驍龍 8 Elite，不是虛擬機，觸控、壓感筆、磁吸鍵盤觸控板全都能用。\n　有趣：平板價買一台觸控 Mac，S8 Elite 的 CPU 介於 M2–M3；代價是安裝會清空平板，但 700 多個 commit、v0.8.2 是真的跑得起來。\n・autochart（dvar0/autochart）— 本地模型把 mp3 自動生成 Rock Band／Guitar Hero（YARG、Clone Hero）全套樂器譜面。\n　有趣：以前一首歌五種樂器乘四種難度全靠人手打譜，0.3 版加了 full band；音game 圈因為反 AI 給它負評，反而證明它真的能用。\n・pirateface_cli — 用 BitTorrent 從社群 seeder 抓 Huggin"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797204625,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3109▲ 891💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
