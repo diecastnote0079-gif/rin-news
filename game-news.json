@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T02:06:23+08:00",
- "count": 254,
+ "updated": "2026-12-15T10:14:55+08:00",
+ "count": 250,
  "items": [
+  {
+   "cat": "game",
+   "title": "超任 Nintendo Classics 新增 Dragon View、Mr. Nutz、Umihara Kawase",
+   "note": "三款超任舊作即日起加入 Nintendo Classics 的超任遊戲庫。",
+   "source": "Gematsu",
+   "ts": 1797296904,
+   "added": "2026-12-15T10:14:55+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "Android 18 藍牙音質升級：SBC 雙通道模式逼近 aptX HD",
+   "note": "Android 18 導入 SBC 雙通道模式，只有 SBC 的舊藍牙耳機／喇叭音質可以明顯拉近 aptX HD。",
+   "source": "電腦王阿達",
+   "ts": 1797296666,
+   "added": "2026-12-15T10:14:55+08:00"
+  },
   {
    "cat": "game",
    "title": "《SEGA 新創造球會 2026》Ver 3.0 大改版 製作人談設計理念與 2027 規劃",
@@ -1985,54 +2001,6 @@
    "source": "Gematsu",
    "ts": 1796691658,
    "added": "2026-12-08T11:16:14+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "EGS限免：3D俯視角坦克射擊《Zi》限時免費",
-   "note": "獨立開發者 LKnarrative 的坦克射擊，12/15 前登入帳號即可免費入庫，不會出現在商店首頁",
-   "source": "4Gamers",
-   "ts": 1796679690,
-   "added": "2026-12-08T07:11:50+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "EGS限免：科幻沙盒射擊《Julai》限時免費",
-   "note": "同一個開發者的科幻沙盒射擊，自由改裝戰艦，同樣 12/15 前免費拿，首頁找不到",
-   "source": "4Gamers",
-   "ts": 1796677744,
-   "added": "2026-12-08T07:11:50+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "BlizzCon 2028 年 11 月回歸安納罕",
-   "note": "暴雪嘉年華確定 2028/11/18-19 在安納罕會展中心復辦，離上一屆隔了好幾年。",
-   "source": "Gematsu",
-   "ts": 1796667945,
-   "added": "2026-12-08T03:08:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Starfinder: Afterlight》2027/1/21 搶先體驗",
-   "note": "桌遊 Starfinder 世界觀改編的回合制故事 RPG，明年 1 月進 Early Access。",
-   "source": "Gematsu",
-   "ts": 1796667298,
-   "added": "2026-12-08T03:08:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Valor Mortis》New Game+ 更新 12/10",
-   "note": "Ghostrunner 團隊 One More Level 的一戰不死題材動作遊戲，12/10 推出 NG+ 重玩模式。",
-   "source": "Gematsu",
-   "ts": 1796665447,
-   "added": "2026-12-08T03:08:12+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Nitro Kid》2027/1/19 登主機",
-   "note": "tinyBuild 發行的 roguelike 卡牌構築，PC 版之後一次移植 PS5、Xbox Series 與 Switch。",
-   "source": "Gematsu",
-   "ts": 1796665057,
-   "added": "2026-12-08T03:08:12+08:00"
   }
  ]
 }
