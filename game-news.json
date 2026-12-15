@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T00:36:21+08:00",
- "count": 235,
+ "updated": "2026-12-16T02:38:37+08:00",
+ "count": 236,
  "items": [
+  {
+   "cat": "game",
+   "title": "《The 9th Dragon》PC 版 2027/1/28 推出",
+   "note": "1980 年代九龍城寨背景的敘事動作遊戲，幫派盤據、巷弄近身戰，PC 獨佔平台。",
+   "source": "Gematsu",
+   "ts": 1797352583,
+   "added": "2026-12-16T02:38:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Tainted Grail》系列最終作發表",
+   "note": "《A King Foretold》獨立故事 20–25 小時、50 個地城，先上 PS5／Xbox／PC。",
+   "source": "Gematsu",
+   "ts": 1797351251,
+   "added": "2026-12-16T02:38:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Monster Jam Mania》2027/2/18 多平台推出",
+   "note": "Milestone 怪獸卡車街機賽車，收錄 65 台官方車、90 多種塗裝，含 Switch 2 版。",
+   "source": "Gematsu",
+   "ts": 1797350553,
+   "added": "2026-12-16T02:38:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Vampire Survivors》宣布最終更新路線圖",
+   "note": "五週年收尾，1.17 加官方 mod 支援，後續含《Terraria》聯動。",
+   "source": "Gematsu",
+   "ts": 1797346800,
+   "added": "2026-12-16T02:38:37+08:00"
+  },
   {
    "cat": "game",
    "title": "《Crushed Nuts》機器人派對格鬥 發表當日即上架",
@@ -1857,30 +1889,6 @@
    "source": "電腦王阿達",
    "ts": 1796754868,
    "added": "2026-12-09T03:50:17+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《The Hong Kong Massacre》DLC「The Reaper」發表",
-   "note": "俯視角槍戰老作的資料片，Untold Tales 與 VRESKI 掛名，內容未公開。",
-   "source": "Gematsu",
-   "ts": 1796748776,
-   "added": "2026-12-09T01:48:10+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Cairn》2027 年春季登 Xbox Series",
-   "note": "《Furi》團隊 The Game Bakers 的攀岩生存作，結束主機獨佔，PC 同步。",
-   "source": "Gematsu",
-   "ts": 1796747268,
-   "added": "2026-12-09T01:48:10+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《The Precinct》12 月 17 日登 Switch 2",
-   "note": "霓虹黑色風警察沙盒，Switch 2 版比 PC／主機晚，趕聖誕檔尾。",
-   "source": "Gematsu",
-   "ts": 1796745765,
-   "added": "2026-12-09T01:48:10+08:00"
   }
  ]
 }
