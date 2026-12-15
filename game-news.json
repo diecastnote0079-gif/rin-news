@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T04:40:31+08:00",
- "count": 235,
+ "updated": "2026-12-16T06:42:19+08:00",
+ "count": 236,
  "items": [
   {
    "cat": "game",
@@ -12,11 +12,27 @@
   },
   {
    "cat": "game",
+   "title": "NVIDIA SHIELD 2 電視盒曝光：支援 AV1 硬解、杜比視界",
+   "note": "有人在 YouTube 開發者程式碼挖到新一代 SHIELD 電視盒代號，支援 AV1 硬解與杜比視界輸出；目前仍屬傳聞，無發售日。",
+   "source": "4Gamers",
+   "ts": 1797354000,
+   "added": "2026-12-16T06:42:19+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《The 9th Dragon》PC 版 2027/1/28 推出",
    "note": "1980 年代九龍城寨背景的敘事動作遊戲，幫派盤據、巷弄近身戰，PC 獨佔平台。",
    "source": "Gematsu",
    "ts": 1797352583,
    "added": "2026-12-16T02:38:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《The 9th Dragon》PC 版 2027 年 1 月 28 日推出",
+   "note": "以 1980 年代九龍城寨為背景的敘事動作遊戲，PC 版 1 月 28 日上市。",
+   "source": "Gematsu",
+   "ts": 1797352583,
+   "added": "2026-12-16T06:42:19+08:00"
   },
   {
    "cat": "game",
@@ -28,6 +44,14 @@
   },
   {
    "cat": "game",
+   "title": "《Tainted Grail: A King Foretold》登陸 PS5、Xbox、PC",
+   "note": "Awaken Realms 與 Questline 公開的獨立新作，讀者可留意主機版走向。",
+   "source": "Gematsu",
+   "ts": 1797351251,
+   "added": "2026-12-16T06:42:19+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《Monster Jam Mania》2027/2/18 多平台推出",
    "note": "Milestone 怪獸卡車街機賽車，收錄 65 台官方車、90 多種塗裝，含 Switch 2 版。",
    "source": "Gematsu",
@@ -36,11 +60,27 @@
   },
   {
    "cat": "game",
+   "title": "《Monster Jam Mania》登陸 PS5、Xbox、Switch 2、PC",
+   "note": "Milestone 公布的大腳怪卡車新作，PS5、Xbox Series、Switch 2、Switch、PC 全平台。",
+   "source": "Gematsu",
+   "ts": 1797350553,
+   "added": "2026-12-16T06:42:19+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《Vampire Survivors》宣布最終更新路線圖",
    "note": "五週年收尾，1.17 加官方 mod 支援，後續含《Terraria》聯動。",
    "source": "Gematsu",
    "ts": 1797346800,
    "added": "2026-12-16T02:38:37+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Vampire Survivors》公布最終更新路線圖，含《Terraria》聯動",
+   "note": "官方宣布最後一輪內容更新計劃，其中包含與《Terraria》的聯動。",
+   "source": "Gematsu",
+   "ts": 1797346800,
+   "added": "2026-12-16T06:42:19+08:00"
   },
   {
    "cat": "game",
@@ -1849,38 +1889,6 @@
    "source": "Gematsu",
    "ts": 1796775747,
    "added": "2026-12-09T09:57:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《FlatOut 4》VR 版 12 月 15 日登 PS VR2",
-   "note": "越野撞車賽車的 VR 版本，撞車物理配頭顯，兩天後上架。",
-   "source": "Gematsu",
-   "ts": 1796758450,
-   "added": "2026-12-09T05:53:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《PAYDAY: Aces High》2027 年初登 PS VR2",
-   "note": "Fast Travel Games 把 VR 劫案合作遊戲推上 PS VR2，跟 FlatOut VR 版同一天公布。",
-   "source": "Gematsu",
-   "ts": 1796758311,
-   "added": "2026-12-09T05:53:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《METEORA》2027 春季推出",
-   "note": "PlayStation 印度英雄計畫作品，宇宙背景的生存競速，PS5 獨佔。",
-   "source": "Gematsu",
-   "ts": 1796757247,
-   "added": "2026-12-09T05:53:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Camouflaj 脫離母公司恢復獨立",
-   "note": "《Batman: Arkham Shadow》《Iron Man VR》開發商結束被收購狀態，重新獨立營運。",
-   "source": "Gematsu",
-   "ts": 1796756972,
-   "added": "2026-12-09T05:53:09+08:00"
   }
  ]
 }
