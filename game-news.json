@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T02:38:37+08:00",
- "count": 236,
+ "updated": "2026-12-16T04:40:31+08:00",
+ "count": 235,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Aliens: Fireteam Elite 2》3/9 登 Switch 2",
+   "note": "Switch 2 版 3 月 9 日推出，同日發售實體版；三人合作第三人稱射擊。",
+   "source": "Gematsu",
+   "ts": 1797358390,
+   "added": "2026-12-16T04:40:31+08:00"
+  },
   {
    "cat": "game",
    "title": "《The 9th Dragon》PC 版 2027/1/28 推出",
@@ -1873,22 +1881,6 @@
    "source": "Gematsu",
    "ts": 1796756972,
    "added": "2026-12-09T05:53:09+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Lumines Arise》12 月 14 日登 Quest 3",
-   "note": "Enhance 的節奏方塊系列登上 Meta 頭戴機，比主機版晚一週多，走 VR 手勢操作",
-   "source": "Gematsu",
-   "ts": 1796756903,
-   "added": "2026-12-09T03:50:17+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "記憶體漲價夾擊 iPhone 18 量產傳延到 2027 年 1 月",
-   "note": "微博爆料指標準版 iPhone 18 量產推遲，主因 DRAM 漲價加上執行長換手後的節奏調整",
-   "source": "電腦王阿達",
-   "ts": 1796754868,
-   "added": "2026-12-09T03:50:17+08:00"
   }
  ]
 }
