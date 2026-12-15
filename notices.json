@@ -1,18 +1,23 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1797338148,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-15 12:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Dynasty Warriors 9 Empires（PS4: R2 ENG）　售RM160／回RM80"
+  "job": "nightly reflection",
+  "ts": 1797349213,
+  "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797336949,
+  "ts": 1797347811,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1797345348,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-15 14:02 UTC）\n\n<b>RESTOCK 其餘 5 件</b>\n・Grand Theft Auto V (2 Disc)（Xbox Series: R2 ENG）　售RM130／回RM86\n・Lego 2K Drive (No DLC)（PS5: R3 ENG）　售RM130／回RM65\n・Virtua Tennis 2009（PS3: R3 ENG）　售RM25／回RM6\n・WWE Smackdown Vs Raw 2010（PS3: R3 ENG）　售RM50／回RM16\n・World Soccer Winning Eleven 2015（PS3: R3 ENG）　售RM30／回RM7"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797336274,
-  "text": "健康檢查：20261215200050（範圍 web，79603 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79603（與上次 79600 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79603 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215180049 → 20261215200050）\n\n全部正常"
+  "ts": 1797343364,
+  "text": "健康檢查：20261215220049（範圍 web，79608 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79608（與上次 79603 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79608 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215200050 → 20261215220049）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -53,11 +58,6 @@
   "job": "doc reconcile",
   "ts": 1797278118,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-14T14:02:27Z\n • 本機最後一輪 5.9 小時前（20261214220020）"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797262363,
-  "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
  },
  {
   "job": "記憶審計",
