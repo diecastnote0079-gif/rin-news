@@ -1,18 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797304368,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797294948,
-  "text": "🎮 <b>CeX 遊戲</b>（12-15 00:32 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1797302148,
+  "text": "🎮 <b>CeX 遊戲</b>（12-15 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797300146,
+  "text": "健康檢查：20261215100049（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79559 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261215083049 → 20261215100049）\n\n全部正常"
  },
  {
   "job": "cex 0830",
   "ts": 1797294748,
   "text": "健康檢查：20261215083049（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79559 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261214220020 → 20261215083049）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797293539,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "ai research push",
@@ -48,11 +53,6 @@
   "job": "nightly reflection",
   "ts": 1797262363,
   "text": "今天改動 2 個 skill，共 4 條規則：image-text-recovery 加了 2 條（批量 OCR 要限制 tesseract 單線程、超大照片先縮到 1600px 再送 vision）、purchase-value-check 加了 2 條（長期使用的電器要算進安裝費、電費和清洗費；風扇不降低氣溫，只降體感或換氣）。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797256955,
-  "text": "健康檢查：20261214220020（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79548 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261214200020 → 20261214220020）\n\n全部正常"
  },
  {
   "job": "今日新聞",
