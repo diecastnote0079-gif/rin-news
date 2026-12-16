@@ -1,18 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797417348,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-16 10:06 UTC）\n\n<b>NEW 1 件</b>\n・Final Fantasy Resonance（Switch: R3 ENG）　RM200／回RM100\n\n<b>RESTOCK 其餘 6 件</b>\n・Blue Dragon (3 Discs)（Xbox 360: R2 ENG）　售RM70／回RM35\n・Infinite Undiscovery (2 Disc)（Xbox 360: R3 ENG）　售RM50／回RM25\n・Injustice 2 (No DLC)（Xbox One: R3 CHI）　售RM80／回RM40\n・Mad Max（Xbox One: R2 ENG）　售RM70／回RM35\n・Plate Up!（Switch: R2 ENG）　售RM120／回RM60\n・Remothered: Red Nun's Legacy（PS5: R3 CHI）　售RM180／回RM90"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797415606,
-  "text": "健康檢查：20261216180049（範圍 web，79631 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79631（與上次 79622 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79631 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.1 小時（20261216160049 → 20261216180049）\n\n全部正常"
+  "ts": 1797424548,
+  "text": "🎮 <b>CeX 遊戲</b>（12-16 12:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797412970,
+  "ts": 1797423828,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797422686,
+  "text": "健康檢查：20261216200049（範圍 web，79638 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79638（與上次 79631 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79638 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261216180049 → 20261216200049）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1797422542,
+  "text": "📰 今天值得看的\n・GTA 6 成就含不雅詞，Xbox 玩家遭停權\n・《ペルソナ》30 週年扭蛋，Q 版歷代主角登場\n・送修 2077 SSD 竟被 Seagate 銷毀\n・Boost eWallet 突停用，稱加強安全措施\n・聖誕和明年農曆新年，大馬過路費一律五折\n・GPT‑6.3 Astra 能憑筆跡碎紙反推資料\n・Seedance 2.6 發布，45 秒長鏡頭\n\n🔥 今天在討論\n泰國 BL 和偶像見面會霸榜：KengNamping 同 Bonnie 在 KL 的 D&G Paragon 活動、WilliamEst 搭 GrabFood、Jaewon 同 Yuta 都上榜；另一邊是聖誕 #SayMerryXmasHNY、G20 同 Jensen（輝達）的討論。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1797349213,
   "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797336158,
-  "text": "📰 今天值得看的\n・DeepSeek V4.1 Flash 更新，會操作電腦、平行呼叫工具\n・OpenAI 推 Skydive，用語音讓 ChatGPT 操控 Mac\n・Google Gemini Agent 免費上線，會主動整理信件事曆\n・《幻獸帕魯》v1.1 更新，頭目可招募、佐伊會做菜\n・《戰慄時空 2》設定集增補版收錄未公開三部曲設計\n・iCloud+ 在馬來西亞多送 Apple TV 和 Arcade\n\n🔥 今天在討論\n馬來西亞榜上大多是 BTS 成員的名字和泰國 BL 圈的見面會企劃，WhatsApp、Meta 與 OpenAI Skydive 也進了前五；本地就 Terengganu 和 FBM KLCI 有點討論。\n\n已寫入 `/home/rin/AI/news/digest.json`（6 條，連結與 ts 全部對應 items.json）。"
  },
  {
   "job": "記憶審計",
