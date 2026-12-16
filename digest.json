@@ -1,43 +1,49 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-15T20:00:00+08:00",
+  "date": "2026-12-16",
+  "updated": "2026-12-16T20:00:00+08:00",
   "items": [
     {
-      "text": "DeepSeek V4.1 Flash 更新，會操作電腦、平行呼叫工具",
-      "link": "https://cyberq.tw/2026/12/15/deepseek-v41-flash-1214-released/",
-      "source": "CyberQ",
-      "ts": 1797296214
+      "text": "GTA 6 成就含不雅詞，Xbox 玩家遭停權",
+      "link": "https://game.udn.com/game/story/122089/9943229",
+      "source": "udn 遊戲角落",
+      "ts": 1797412187
     },
     {
-      "text": "OpenAI 推 Skydive，用語音讓 ChatGPT 操控 Mac",
-      "link": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "愛范兒",
-      "ts": 1797318374
+      "text": "《ペルソナ》30 週年扭蛋，Q 版歷代主角登場",
+      "link": "https://hobby.dengeki.com/news/3263309/",
+      "source": "電撃Hobby",
+      "ts": 1797409800
     },
     {
-      "text": "Google Gemini Agent 免費上線，會主動整理信件事曆",
-      "link": "https://www.expreview.com/115758.html",
-      "source": "超能網",
-      "ts": 1797317993
+      "text": "送修 2077 SSD 竟被 Seagate 銷毀",
+      "link": "https://www.kocpc.com.tw/archives/707505",
+      "source": "電腦王阿達",
+      "ts": 1797399825
     },
     {
-      "text": "《幻獸帕魯》v1.1 更新，頭目可招募、佐伊會做菜",
-      "link": "https://www.4gamers.com.tw/news/detail/84008/palworld-v1-1-update-together-tower-bosses-recruitable-new-tyrant-difficulty",
-      "source": "4Gamers",
-      "ts": 1797324029
+      "text": "Boost eWallet 突停用，稱加強安全措施",
+      "link": "https://soyacincau.com/2026/12/16/boost-ewallet-services-suspended-security-measures/",
+      "source": "SoyaCincau",
+      "ts": 1797404215
     },
     {
-      "text": "《戰慄時空 2》設定集增補版收錄未公開三部曲設計",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316877",
-      "source": "巴哈 GNN",
-      "ts": 1797335830
-    },
-    {
-      "text": "iCloud+ 在馬來西亞多送 Apple TV 和 Arcade",
-      "link": "https://www.lowyat.net/2026/411659/apple-icloud-plus-tv-arcade-musicselect/",
+      "text": "聖誕和明年農曆新年，大馬過路費一律五折",
+      "link": "https://www.lowyat.net/2026/411735/50-toll-discounts-xmas-2026-cny-2027/",
       "source": "Lowyat",
-      "ts": 1797324862
+      "ts": 1797414393
+    },
+    {
+      "text": "GPT‑6.3 Astra 能憑筆跡碎紙反推資料",
+      "link": "https://www.kocpc.com.tw/archives/707409",
+      "source": "電腦王阿達",
+      "ts": 1797394545
+    },
+    {
+      "text": "Seedance 2.6 發布，45 秒長鏡頭",
+      "link": "https://www.kocpc.com.tw/archives/707553",
+      "source": "電腦王阿達",
+      "ts": 1797411102
     }
   ],
-  "discussion": "馬來西亞榜上大多是 BTS 成員的名字和泰國 BL 圈的見面會企劃，WhatsApp、Meta 與 OpenAI Skydive 也進了前五；本地就 Terengganu 和 FBM KLCI 有點討論。"
+  "discussion": "泰國 BL／偶像見面會霸榜：KengNamping 同 Bonnie 在 KL 的 D&G Paragon 活動、WilliamEst 搭 GrabFood、Jaewon 同 Yuta 都上榜；另一邊是聖誕 #SayMerryXmasHNY、G20 同 Jensen（輝達）的討論。"
 }
