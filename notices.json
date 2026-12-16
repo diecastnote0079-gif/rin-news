@@ -1,13 +1,33 @@
 [
  {
-  "job": "nightly reflection",
-  "ts": 1797435517,
-  "text": "anima-image：2 條。① 他沒有點名用哪條線時，一律走動畫線 Anima；「色圖線」只有他明說「色圖」才用。② 同一件事連續兩次「沒做到」時，先原文貼出這次實際跑的 prompt（POS／NEG／seed），再列改法。\n\n其餘今日教訓（portal CeX 版本、人妖性徵、草稿→完稿 denoise、橫格比例、CeX 重播、OCR 單線程、delegation backend、日期先跑 date）都已在原 skill，沒有再重複寫入。"
+  "job": "生活記錄",
+  "ts": 1797452284,
+  "text": "寫了 3 條：生圖偏好（小肉棒）、短篇漫畫故事不一定要人妖元素，以及對 Skydive 玩遊戲的好奇。昨天幾乎全是任務對話，沒有「不許記下」的跡象。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797451294,
+  "text": "DuckX3 維護跑完：清掉 0 筆收件匣（剩 36 筆），備份 `pb_data-20261217-040106.tar.gz` 116.4MB，data.db 在裡面、storage 906 個檔案齊全，舊備份刪掉一份、保留 14 份，沒有 FAILED (・∀・)"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797450948,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-16T14:04:09Z\n • 本機最後一輪 5.9 小時前（20261216220049）\n • 決策日誌最後一筆 #60 是 2026-12-01（16 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797450422,
+  "text": "讀 7 筆，補入 1 條、棄 6 條：\n- ✅ 改寫「delegate backend 必報錯、改 default 先問」，改成「delegation.backend=default 已修，config 改完要重開 session 才會生效」（已用 hermes config 核實 backend 為 default）\n- ✅ 順手刪掉模型條目裡重複的「子代理同用 deepseek」，省掉同一件事寫兩次\n- ⏭️ 其餘 6 條（v4 配色細節、cex-restock 日報、刪「格式見 cron-approval-gate」）與現有記憶重疊，或只是把同一件事換句話說，所以沒寫入\n- 7 個檔已移到 pending/memory.archive/，pending 目錄現空、sweep 跑過；水位 95%（2107/2200）"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797434688,
+  "ts": 1797445548,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1797435517,
+  "text": "anima-image：2 條。① 他沒有點名用哪條線時，一律走動畫線 Anima；「色圖線」只有他明說「色圖」才用。② 同一件事連續兩次「沒做到」時，先原文貼出這次實際跑的 prompt（POS／NEG／seed），再列改法。\n\n其餘今日教訓（portal CeX 版本、人妖性徵、草稿→完稿 denoise、橫格比例、CeX 重播、OCR 單線程、delegation backend、日期先跑 date）都已在原 skill，沒有再重複寫入。"
  },
  {
   "job": "cex gaming digest",
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1797377452,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797365847,
-  "text": "寫了 3 條：窗戶掉下樓砸到別人的車，怎麼保險和賠償（連帶問舊款 Honda City 後大鏡的價錢）；房間不開窗，在問加風扇、循環扇和風扇離牆距離；晚上問 4D 當天有沒有開彩。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797364866,
-  "text": "檢查腳本已執行完畢，以下是結果：\n\n收件匣清理：刪除 0 筆記錄，收件匣剩下 36 筆（保留 7 天內的記錄，以及 status=new 的記錄）。\n備份：pb_data-20261216-040054.tar.gz，116.4MB，內含 data.db（是）和 storage 檔案 906 個。舊備份 pb_data-20261202-040103.tar.gz 已刪除，目前 ~/backups 有 15 個檔案。\n沒有 FAILED。\n\n（小提醒：那支腳本用了 deprecated 的 utcnow()，之後 Python 升級會叫，下次順手改掉就行 —— 不急。）"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797364548,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-15T14:02:37Z\n • 本機最後一輪 5.9 小時前（20261215220049）\n • 決策日誌最後一筆 #60 是 2026-12-01（15 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797363983,
-  "text": "4 筆待寫入記憶的建議，我寫入 1 條、丟 3 條：寫入的是把「連結先看再回應」補成「網址一律給可點連結」，因為他前後兩次要求連結可點，是真偏好；其餘 3 條重複同一件事或已寫入現在記憶（tradein 路徑早就有了）。\n順手合併兩條同義條目，騰出空間：12 小時制那條改短、漫畫角色固定那條精簡；欄位內容不變。\n處理完的 4 個檔案已移到 memory.archive，也用 pending_sweep 清乾淨了（佇列 0）。\n水位：使用者檔 94%（1,306/1,375），記憶檔 95%（2,089/2,200）；這次我沒動記憶檔。"
  },
  {
   "job": "記憶審計",
