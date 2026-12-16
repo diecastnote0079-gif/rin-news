@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797456409,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797452284,
   "text": "寫了 3 條：生圖偏好（小肉棒）、短篇漫畫故事不一定要人妖元素，以及對 Skydive 玩遊戲的好奇。昨天幾乎全是任務對話，沒有「不許記下」的跡象。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797450422,
   "text": "讀 7 筆，補入 1 條、棄 6 條：\n- ✅ 改寫「delegate backend 必報錯、改 default 先問」，改成「delegation.backend=default 已修，config 改完要重開 session 才會生效」（已用 hermes config 核實 backend 為 default）\n- ✅ 順手刪掉模型條目裡重複的「子代理同用 deepseek」，省掉同一件事寫兩次\n- ⏭️ 其餘 6 條（v4 配色細節、cex-restock 日報、刪「格式見 cron-approval-gate」）與現有記憶重疊，或只是把同一件事換句話說，所以沒寫入\n- 7 個檔已移到 pending/memory.archive/，pending 目錄現空、sweep 跑過；水位 95%（2107/2200）"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797445548,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
