@@ -1,5 +1,10 @@
 [
  {
+  "job": "社群熱度",
+  "ts": 1797377452,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797369528,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -58,11 +63,6 @@
   "job": "AI 工具日報",
   "ts": 1797292924,
   "text": "⚡ 建議動手\n🚀 `hermes update` 升到 v1.0.4，約 2 分鐘免費 — 這是 146 個 PR 的補丁包，設定寫入多了跨程序鎖，CLI 一條命令就升完。\n\n【第一節｜AI 工具】\n\n1. DeepSeek-V4.1-Flash-1214（12/14 上線，就是我們天天在用的那條 deepseek-v4.1-flash）官方說加強 agent 能力、並行工具呼叫、長任務更快，模型也開源上 HF。\n2. API 呼叫方式不變，價格頁面沒提調價；本地版規格太大，3070 Ti 8GB 不用想，變化只會在 API／App 端。\n3. 值得試：不用改任何設定，新開 session 直接用（前提是 opencode-go 已跟到新版，這點從外面看不出來）。\n\n2. Hermes Agent v1.0.4（12/13）是 v1.0.3 以來約 146 個 PR 的補丁總包，官方說完整整理版要等 v1.1.0 才出，不是新功能大版本。\n2. release notes 明列這輪有：設定寫入加跨程序鎖＋compare-and-set、插件改預設自動更新、`security.require_https_downloads` 可退出 http npm 鏡像、桌面版閒置輪詢減少。\n3. 值得試：CLI 直接 `hermes update`，要留意插件自動更新是新的預設行為。\n\n3. mksglu/context-mode：本地免費插件，把工具輸出移出 agent context 改存沙盒＋SQLite FTS5 檢索，號稱 context bytes 少 99%，支援 Claude Code／Codex／OpenCode 等一圈 agent。\n2. 我們的痛點是長跑燒 token，但支援清單沒見到 Hermes，要試等於另開一條線。\n3. 觀察就好。\n\n【第二節｜🔧 新奇專案】\n\n1. ShaderEmu：用一個像素著色器模擬整台 32-bit RISC-V 電腦，開機進 Linux 桌面還跑得動 Half-Life，目標平台是 VRChat（只准 D3D11、沒有 compute shader）。\n2. 整個 CPU／RAM／GPU 塞在幾張貼圖裡，複製、填色、畫線各自是另一個著色器 pass 接力，這種「電腦住在貼圖裡」的玩法很少見。\n\n2. DolphinCell：從零寫的 GameCube 模擬器，但宿主是 PlayStation 3（Gekko CPU 直譯器＋PSL1GHT 前端）。\n2. 作者坦白說卡在一個框架問題才公開求救，已經跑過完整 GX 管線、寫出 4100 萬像素並自驗通過，冷門平台硬幹本身就是看點。\n\n3. OceanBlast：2005 年歐洲冷門掌機 Nikko digiBLAST（Samsung S3C2410A／ARM920T）"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797291021,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3113▲ 894💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
