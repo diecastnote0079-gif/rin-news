@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T06:42:19+08:00",
- "count": 236,
+ "updated": "2026-12-16T10:46:54+08:00",
+ "count": 234,
  "items": [
+  {
+   "cat": "tech",
+   "title": "微軟認 Windows 11 更新出包：無 TPM 電腦 CPU 飆高、開機變慢",
+   "note": "部分沒有 TPM 或虛擬 TPM 的電腦裝完更新後 CPU 使用率飆高。",
+   "source": "電腦王阿達",
+   "ts": 1797386041,
+   "added": "2026-12-16T10:46:54+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "電競筆電大砍千美元 RTX 5070 新機下殺 1,199 美元",
+   "note": "美促銷價 1,199 美元，比原價便宜 1,000 美元。",
+   "source": "蕃新聞",
+   "ts": 1797385567,
+   "added": "2026-12-16T10:46:54+08:00"
+  },
   {
    "cat": "game",
    "title": "《Aliens: Fireteam Elite 2》3/9 登 Switch 2",
@@ -1836,22 +1852,6 @@
   },
   {
    "cat": "game",
-   "title": "《Llamalandia》由 Raw Fury 發行 登 PS5／Switch 2",
-   "note": "單人／合作的療癒冒險，被 Raw Fury 接手發行，平台從 PC 擴到三大家機。",
-   "source": "Gematsu",
-   "ts": 1796778668,
-   "added": "2026-12-09T09:57:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Gunny Ascend》2027 年 2 月 11 日推出",
-   "note": "Roguelite 解謎小品，Xbox Series／Switch／PC 同步上。",
-   "source": "Gematsu",
-   "ts": 1796778459,
-   "added": "2026-12-09T09:57:02+08:00"
-  },
-  {
-   "cat": "game",
    "title": "《Under the Frozen Fate》蒸氣龐克 Metroidvania",
    "note": "智利團隊自製 2.5D Metroidvania，先公布 PC 版，沒給日期。",
    "source": "Gematsu",
@@ -1868,27 +1868,11 @@
   },
   {
    "cat": "game",
-   "title": "《Storyteller》特別版 2027 年 1 月 20 日上家機",
-   "note": "Annapurna 把這款拼圖敘事作打包成特別版，首次上 PS5／Xbox／Switch 2。",
-   "source": "Gematsu",
-   "ts": 1796777922,
-   "added": "2026-12-09T09:57:02+08:00"
-  },
-  {
-   "cat": "game",
    "title": "《Unrivaled Under The Sun》動漫風格鬥 RPG",
    "note": "巴西工作室的 beat'em up RPG，同樣只有 PC 版與公布，未定發售。",
    "source": "Gematsu",
    "ts": 1796777306,
    "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《SOPA》2027 年 2 月 5 日登 Switch",
-   "note": "PM Studios 發行的劇情冒險，先出 Switch 版。",
-   "source": "Gematsu",
-   "ts": 1796775747,
-   "added": "2026-12-09T09:57:02+08:00"
   }
  ]
 }
