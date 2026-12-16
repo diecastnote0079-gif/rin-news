@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-16T21:05:39+08:00",
- "count": 222,
+ "updated": "2026-12-16T23:10:32+08:00",
+ "count": 223,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Palworld: Palfarm》開發者訪談公開新細節",
+   "note": "溫馨農場模擬外傳，Pocketpair 釋出新訪談與截圖。",
+   "source": "Gematsu",
+   "ts": 1797428113,
+   "added": "2026-12-16T23:10:32+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《白銀之城》凌晨3點實況主集體開台",
+   "note": "公測後台灣多位實況主凌晨 3-5 點竟同時開播，引發討論，Twitch 空投同步放送。",
+   "source": "4Gamers",
+   "ts": 1797427009,
+   "added": "2026-12-16T23:10:32+08:00"
+  },
   {
    "cat": "game",
    "title": "《仙境傳說計畫》確認買斷制 無內購",
@@ -1769,14 +1785,6 @@
    "source": "4Gamers",
    "ts": 1796824122,
    "added": "2026-12-10T00:18:36+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Neverness to Everness》1.6 版 12 月 23 日上線",
-   "note": "免費都市開放世界動作 RPG，1.6「Crimson Vows and Final Bows」加新主線〈A Carnival Night to Forget〉同兩隻新角色 Nitsa、Ellie，PS5／PC／Steam／Epic 同步。",
-   "source": "Gematsu",
-   "ts": 1796820877,
-   "added": "2026-12-09T22:15:16+08:00"
   }
  ]
 }
