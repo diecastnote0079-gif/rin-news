@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T01:20:53+08:00",
- "count": 220,
+ "updated": "2026-12-17T05:26:54+08:00",
+ "count": 206,
  "items": [
+  {
+   "cat": "game",
+   "title": "《Marathon》2027 年 3 月推「免費入門版」",
+   "note": "Bungie 宣布射擊遊戲 Marathon 明年 3 月隨「Evolved」更新推免費入門版，可免費進場跟朋友玩再升級完整版。",
+   "source": "Gematsu",
+   "ts": 1797446118,
+   "added": "2026-12-17T05:26:54+08:00"
+  },
   {
    "cat": "game",
    "title": "Squadron 42 定 2027 年 6 月 30 日推出",
@@ -1641,126 +1649,6 @@
    "source": "Gematsu",
    "ts": 1796858390,
    "added": "2026-12-10T08:27:50+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Steam 限免：西部 FPS《Call of Juarez: Gunslinger》",
-   "note": "2013 年 Techland 出品、極度好評，12/12 前領取永久保存。",
-   "source": "4Gamers",
-   "ts": 1796842740,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Salt and Sacrilege》發表，系列第三作",
-   "note": "Ska Studios 的 Salt 系列新作，PS5／Xbox／Switch 2／Switch／PC 全上。",
-   "source": "Gematsu",
-   "ts": 1796839030,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "節奏冒險《MR. RECORDS》2027/3/25 發售",
-   "note": "PS5／Xbox Series／Switch 2／PC 同步，發售日定死。",
-   "source": "Gematsu",
-   "ts": 1796838958,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《PixelJunk Monsters 3》限時試玩版開放",
-   "note": "塔防系列續作，試玩版只開放一段時間。",
-   "source": "Gematsu",
-   "ts": 1796838837,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Midnight Horde》2027/2/15 搶先體驗",
-   "note": "肉鴿動作，Steam 先行，2027 年 2 月開跑。",
-   "source": "Gematsu",
-   "ts": 1796838663,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "三合一短篇喜劇合輯《Quest Quest》PC 已推出",
-   "note": "nap club 發行、WINGS 開發，一次收三款短篇冒險。",
-   "source": "Gematsu",
-   "ts": 1796838214,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "線上合作《Dogs vs. Robots》PC 版發表",
-   "note": "Tender Claws 新作，狗對機械人的混亂四人合作。",
-   "source": "Gematsu",
-   "ts": 1796837842,
-   "added": "2026-12-10T04:23:48+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Demi and the Fractured Dream 2027/2/11 發售（Gematsu）",
-   "note": "動作冒險新作，PS5／Xbox／PC 同步，發售日確定。",
-   "source": "Gematsu",
-   "ts": 1796837141,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Machinarium 2 2027 年推出（Gematsu）",
-   "note": "手繪解謎神作《機械迷城》隔 17 年出續作，PC Steam／Epic。",
-   "source": "Gematsu",
-   "ts": 1796836972,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "CHUMS：合作釣魚恐怖遊戲登陸 PC（Gematsu）",
-   "note": "《Thirsty Suitors》團隊新作，四人合作在海上釣到不該釣的東西。",
-   "source": "Gematsu",
-   "ts": 1796836402,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Monster Chef 2027 年 Q3 推出（Gematsu）",
-   "note": "肉鴿砍殺＋餐廳經營，Steam 上架。",
-   "source": "Gematsu",
-   "ts": 1796836252,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "ustwo 新作 Hoot：貓頭鷹冒險（Gematsu）",
-   "note": "《Monument Valley》開發商新作，家機＋PC。",
-   "source": "Gematsu",
-   "ts": 1796835895,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "PS Plus 12 月目錄陣容公布（Gematsu）",
-   "note": "2026 年 12 月 Extra／Premium 遊戲與經典目錄清單。",
-   "source": "Gematsu",
-   "ts": 1796834237,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Drunken Goddess Reflux 銷量破百萬（Gematsu）",
-   "note": "俄羅斯輪盤式喝酒生存遊戲，獨立作賣破 100 萬。",
-   "source": "Gematsu",
-   "ts": 1796833008,
-   "added": "2026-12-10T02:21:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《異於天堂》熱海／新宿篇預告（JUKSY）",
-   "note": "世嘉 STRANGER THAN HEAVEN 劇情預告收尾，12/17 特別節目公布重大消息。",
-   "source": "JUKSY 街星",
-   "ts": 1796832132,
-   "added": "2026-12-10T02:21:02+08:00"
   }
  ]
 }
