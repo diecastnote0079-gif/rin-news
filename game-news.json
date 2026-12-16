@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-16T10:46:54+08:00",
- "count": 234,
+ "updated": "2026-12-16T12:49:43+08:00",
+ "count": 229,
  "items": [
+  {
+   "cat": "game",
+   "title": "任天堂加強 eShop 內容管理 針對低品質遊戲訂新規範",
+   "note": "開發者後台新增「內容規範」，準備對低品質上架遊戲動手。",
+   "source": "巴哈 GNN",
+   "ts": 1797394156,
+   "added": "2026-12-16T12:49:43+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "送修《電馭叛客2077》限定版 SSD 原廠保證歸還卻整組丟掉",
+   "note": "Seagate 2021 年聯名款送修，客服說無法修也會還，結果直接銷毀。",
+   "source": "4Gamers",
+   "ts": 1797393149,
+   "added": "2026-12-16T12:49:43+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《人機迷網》全球銷量突破 300 萬套",
+   "note": "卡普空新 IP 達標，總監親繪賀圖謝玩家。",
+   "source": "4Gamers",
+   "ts": 1797391069,
+   "added": "2026-12-16T12:49:43+08:00"
+  },
   {
    "cat": "tech",
    "title": "微軟認 Windows 11 更新出包：無 TPM 電腦 CPU 飆高、開機變慢",
@@ -1809,70 +1833,6 @@
    "source": "4Gamers",
    "ts": 1796787227,
    "added": "2026-12-09T14:02:11+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "DroidDeck 讓安卓手機直接跑 Steam 遊戲",
-   "note": "開源專案走 Valve 相容層，iQOO 手機與平板實測本地跑 PC 遊戲。",
-   "source": "愛范兒",
-   "ts": 1796785596,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "RTX 5090 FE 送修被維修中心丟掉",
-   "note": "玩家註明「千萬別動」，維修廠嫌換新太貴照丟，最後 NVIDIA 出面讓他原價買回。",
-   "source": "電腦王阿達",
-   "ts": 1796783777,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《世紀帝國 2》2027 年推新文明 DLC",
-   "note": "30 週年布局，神秘圖暗示華南沿海／東亞漢文化圈新文明。",
-   "source": "4Gamers",
-   "ts": 1796782555,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Talaka》2027 年 1 月 21 日推出",
-   "note": "巴西非裔神話改編的節奏戰鬥 roguelite，PS5／Xbox／Switch／PC 同步。",
-   "source": "Gematsu",
-   "ts": 1796779761,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Xplorite》2027 年 3 月 18 日四平台同步",
-   "note": "動作冒險 Metroidvania，PS5／Xbox／Switch／PC 同日上。",
-   "source": "Gematsu",
-   "ts": 1796779365,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Under the Frozen Fate》蒸氣龐克 Metroidvania",
-   "note": "智利團隊自製 2.5D Metroidvania，先公布 PC 版，沒給日期。",
-   "source": "Gematsu",
-   "ts": 1796778347,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Xendroid+ 掌機模擬 Xbox 360 跑《GTA 5》",
-   "note": "開源模擬器 0.4.0，8 Elite 掌機實測，把 360 遊戲搬上掌機。",
-   "source": "Unwire HK",
-   "ts": 1796778180,
-   "added": "2026-12-09T11:59:41+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Unrivaled Under The Sun》動漫風格鬥 RPG",
-   "note": "巴西工作室的 beat'em up RPG，同樣只有 PC 版與公布，未定發售。",
-   "source": "Gematsu",
-   "ts": 1796777306,
-   "added": "2026-12-09T11:59:41+08:00"
   }
  ]
 }
