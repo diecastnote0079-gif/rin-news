@@ -1,23 +1,28 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797391248,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797388548,
+  "text": "🎮 <b>CeX 遊戲</b>（12-16 02:02 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797386548,
+  "text": "健康檢查：20261216100049（範圍 web，79609 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79609（與上次 79609 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79609 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261216083049 → 20261216100049）\n\n全部正常"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1797382855,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,800 → ¥53,300\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 72 件\n   最低在售 ¥37,228 → ¥36,480"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797381348,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-16 00:32 UTC）\n\n<b>RESTOCK 其餘 152 件</b>\n・Accel World VS Sword Art Online（PS Vita: R3 ENG）　售RM100／回RM50\n・Ace Angler Fishing Simulation  Game（Switch: R3 ENG）　售RM80／回RM40\n・Advance Wars 1+2: Re-Boot Camp（Switch: R2 ENG）　售RM210／回RM105\n・After Hours Athletes (Move)（PS3: R2 ENG）　售RM30／回RM7\n・Alaskan Road Truckers (No DLC)（PS5: R2 ENG）　售RM120／回RM60\n・Armello（PS4: R2 ENG）　售RM45／回RM14\n・Ashes Cricket 2009（PS3: R2 ENG）　售RM10／回RM2\n・Assassin's Creed Heritage Collection（PS3: R2 ENG）　售RM120／回RM39\n・Astro Bot Rescue Mission (PSVR)（PS4: R3 ENG）　售RM90／回RM45\n・Axiom Verge（Switch: R2 ENG）　售RM90／回RM45\n・Bakugan: Battle Brawlers（PS3: R2 ENG）　售RM50／回RM16\n・Battlezone (PSVR)（PS4: R2 ENG）　售RM35／回RM11\n・Bendy & The Ink Machine（PS4: R2 ENG）　售RM100／回RM50\n・Bloodstained: Ritual of the Night（PS4: R3 ENG）　售RM60／回RM30\n・Call of Duty: Vanguard (No DLC)（PS4: R3 ENG）　售RM120／回RM60\n・Cartoon Network Battle Crashers（Switch: R2 ENG）　售RM90／回RM45\n・Chicken Range（Switch: R2 ENG）　售RM45／回RM14\n・Child of Light（PS Vita: R2 ENG）　售RM45／回RM14\n・Closed Nightmare（Switch: R3 CHI）　售RM100／回RM50\n・Contraptions Collection（PS5: R2 ENG）　售RM50／回RM25\n・Dai 2 Ji Super Robot Taisen（PS3: R3 CHI）　售RM45／回RM14\n・Dance Evolution (Kinect)（Xbox 36"
- },
- {
   "job": "cex 0830",
   "ts": 1797381147,
   "text": "健康檢查：20261216083049（範圍 web，79609 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79609（與上次 79608 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79609 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261215220049 → 20261216083049）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797380388,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "ai research push",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1797349213,
   "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797343364,
-  "text": "健康檢查：20261215220049（範圍 web，79608 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79608（與上次 79603 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79608 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215200050 → 20261215220049）\n\n全部正常"
  },
  {
   "job": "今日新聞",
