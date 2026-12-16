@@ -1,13 +1,38 @@
 [
  {
-  "job": "社群熱度",
-  "ts": 1797377452,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797382855,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,800 → ¥53,300\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 72 件\n   最低在售 ¥37,228 → ¥36,480"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797381348,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-16 00:32 UTC）\n\n<b>RESTOCK 其餘 152 件</b>\n・Accel World VS Sword Art Online（PS Vita: R3 ENG）　售RM100／回RM50\n・Ace Angler Fishing Simulation  Game（Switch: R3 ENG）　售RM80／回RM40\n・Advance Wars 1+2: Re-Boot Camp（Switch: R2 ENG）　售RM210／回RM105\n・After Hours Athletes (Move)（PS3: R2 ENG）　售RM30／回RM7\n・Alaskan Road Truckers (No DLC)（PS5: R2 ENG）　售RM120／回RM60\n・Armello（PS4: R2 ENG）　售RM45／回RM14\n・Ashes Cricket 2009（PS3: R2 ENG）　售RM10／回RM2\n・Assassin's Creed Heritage Collection（PS3: R2 ENG）　售RM120／回RM39\n・Astro Bot Rescue Mission (PSVR)（PS4: R3 ENG）　售RM90／回RM45\n・Axiom Verge（Switch: R2 ENG）　售RM90／回RM45\n・Bakugan: Battle Brawlers（PS3: R2 ENG）　售RM50／回RM16\n・Battlezone (PSVR)（PS4: R2 ENG）　售RM35／回RM11\n・Bendy & The Ink Machine（PS4: R2 ENG）　售RM100／回RM50\n・Bloodstained: Ritual of the Night（PS4: R3 ENG）　售RM60／回RM30\n・Call of Duty: Vanguard (No DLC)（PS4: R3 ENG）　售RM120／回RM60\n・Cartoon Network Battle Crashers（Switch: R2 ENG）　售RM90／回RM45\n・Chicken Range（Switch: R2 ENG）　售RM45／回RM14\n・Child of Light（PS Vita: R2 ENG）　售RM45／回RM14\n・Closed Nightmare（Switch: R3 CHI）　售RM100／回RM50\n・Contraptions Collection（PS5: R2 ENG）　售RM50／回RM25\n・Dai 2 Ji Super Robot Taisen（PS3: R3 CHI）　售RM45／回RM14\n・Dance Evolution (Kinect)（Xbox 36"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797381147,
+  "text": "健康檢查：20261216083049（範圍 web，79609 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79609（與上次 79608 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79609 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261215220049 → 20261216083049）\n\n全部正常"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797369528,
+  "ts": 1797380388,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797379851,
+  "text": "今天沒有要動的"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797379364,
+  "text": "📰 AI 工具＋新奇專案日報｜12 月 16 日 ヽ(・∀・)ﾉ\n\n⚡ 建議動手\n今天沒有要動的——今天的更新主要在桌面版／語音／其他 CLI，沒有安裝後今晚就能幫到你的。\n\n第一節｜AI 工具\n1. Hermes Agent canary 20261215（v1.0.4 pre-release）：新增 Desktop 向導 Icarus，另有一批 Desktop／語音／TTS 修復；agent 層只有兩項改動：「provider 失敗原因寫進 turn-end hook」同「長 429 要有備用 key」。\n   對我們的用處：Desktop 同語音用不到；失敗原因同 429 換 key 係我寫 cron 時會遇到的，但改動唔大。\n   結論：觀察就好，canary 不用急升。\n2. Claude Code v2.1.348：修 2.1.347 的 gateway 回歸——403 beta header 令每條訊息失敗、gateway 400/422 重送 13 次、非 Claude 模型 resume 失敗。\n   對我們的用處：只有走 gateway 跑非 Claude 模型才中；我們走 opencode-go ＋ Hermes，不關事。\n   結論：不用管。\n3. opencode-native 0.1.0-preview.6（12/11）：Rust 寫的新 terminal client，共用同一個 server；改動集中在 subagent 彈窗、plugin host 同 CPU 相容錯誤提示。\n   對我們的用處：我們只用 opencode-go 當 provider，沒用 opencode CLI，而且仲係 preview。\n   結論：觀察就好。\n4. [context-mode](https://github.com/mksglu/context-mode)：免費本地插件（ELv2、要 Node 24.15+），tool 輸出存 SQLite，只餵 agent 要的片段，自稱省 99.4% bytes，支援 11 個 coding agent。\n   對我們的用處：方向同我們的成本紀律一致，但 Hermes 不在名單；你有用 Codex／OpenCode CLI 才裝得到。\n   結論：觀察就好。\n\n第二節｜🔧 新奇專案\n- [horizon](https://github.com/horizon-rust/horizon)：Minecraft 26.3 用 Rust 從零重寫，可開原版存檔、連原版 server，自稱比 Java＋Sodium 多 38% FPS。\n  做法少見：用整個遊戲重寫證明 Rust 可勝過 JVM，有自家 mod API 同 launcher（要自備 Java 版）。\n- [ZRuby](https://gi"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797377452,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -35,11 +60,6 @@
   "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797345348,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-15 14:02 UTC）\n\n<b>RESTOCK 其餘 5 件</b>\n・Grand Theft Auto V (2 Disc)（Xbox Series: R2 ENG）　售RM130／回RM86\n・Lego 2K Drive (No DLC)（PS5: R3 ENG）　售RM130／回RM65\n・Virtua Tennis 2009（PS3: R3 ENG）　售RM25／回RM6\n・WWE Smackdown Vs Raw 2010（PS3: R3 ENG）　售RM50／回RM16\n・World Soccer Winning Eleven 2015（PS3: R3 ENG）　售RM30／回RM7"
- },
- {
   "job": "cex 2h",
   "ts": 1797343364,
   "text": "健康檢查：20261215220049（範圍 web，79608 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79608（與上次 79603 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79608 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261215200050 → 20261215220049）\n\n全部正常"
@@ -48,21 +68,6 @@
   "job": "今日新聞",
   "ts": 1797336158,
   "text": "📰 今天值得看的\n・DeepSeek V4.1 Flash 更新，會操作電腦、平行呼叫工具\n・OpenAI 推 Skydive，用語音讓 ChatGPT 操控 Mac\n・Google Gemini Agent 免費上線，會主動整理信件事曆\n・《幻獸帕魯》v1.1 更新，頭目可招募、佐伊會做菜\n・《戰慄時空 2》設定集增補版收錄未公開三部曲設計\n・iCloud+ 在馬來西亞多送 Apple TV 和 Arcade\n\n🔥 今天在討論\n馬來西亞榜上大多是 BTS 成員的名字和泰國 BL 圈的見面會企劃，WhatsApp、Meta 與 OpenAI Skydive 也進了前五；本地就 Terengganu 和 FBM KLCI 有點討論。\n\n已寫入 `/home/rin/AI/news/digest.json`（6 條，連結與 ts 全部對應 items.json）。"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797294748,
-  "text": "健康檢查：20261215083049（範圍 web，79559 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79559（與上次 79559 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79559 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261214220020 → 20261215083049）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797293425,
-  "text": "⚡ 建議動手\n🚀 `hermes update` 升到 v1.0.4，約 2 分鐘免費 — 這是 146 個 PR 的補丁包，設定寫入多了跨程序鎖，CLI 一條命令就升完。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797292924,
-  "text": "⚡ 建議動手\n🚀 `hermes update` 升到 v1.0.4，約 2 分鐘免費 — 這是 146 個 PR 的補丁包，設定寫入多了跨程序鎖，CLI 一條命令就升完。\n\n【第一節｜AI 工具】\n\n1. DeepSeek-V4.1-Flash-1214（12/14 上線，就是我們天天在用的那條 deepseek-v4.1-flash）官方說加強 agent 能力、並行工具呼叫、長任務更快，模型也開源上 HF。\n2. API 呼叫方式不變，價格頁面沒提調價；本地版規格太大，3070 Ti 8GB 不用想，變化只會在 API／App 端。\n3. 值得試：不用改任何設定，新開 session 直接用（前提是 opencode-go 已跟到新版，這點從外面看不出來）。\n\n2. Hermes Agent v1.0.4（12/13）是 v1.0.3 以來約 146 個 PR 的補丁總包，官方說完整整理版要等 v1.1.0 才出，不是新功能大版本。\n2. release notes 明列這輪有：設定寫入加跨程序鎖＋compare-and-set、插件改預設自動更新、`security.require_https_downloads` 可退出 http npm 鏡像、桌面版閒置輪詢減少。\n3. 值得試：CLI 直接 `hermes update`，要留意插件自動更新是新的預設行為。\n\n3. mksglu/context-mode：本地免費插件，把工具輸出移出 agent context 改存沙盒＋SQLite FTS5 檢索，號稱 context bytes 少 99%，支援 Claude Code／Codex／OpenCode 等一圈 agent。\n2. 我們的痛點是長跑燒 token，但支援清單沒見到 Hermes，要試等於另開一條線。\n3. 觀察就好。\n\n【第二節｜🔧 新奇專案】\n\n1. ShaderEmu：用一個像素著色器模擬整台 32-bit RISC-V 電腦，開機進 Linux 桌面還跑得動 Half-Life，目標平台是 VRChat（只准 D3D11、沒有 compute shader）。\n2. 整個 CPU／RAM／GPU 塞在幾張貼圖裡，複製、填色、畫線各自是另一個著色器 pass 接力，這種「電腦住在貼圖裡」的玩法很少見。\n\n2. DolphinCell：從零寫的 GameCube 模擬器，但宿主是 PlayStation 3（Gekko CPU 直譯器＋PSL1GHT 前端）。\n2. 作者坦白說卡在一個框架問題才公開求救，已經跑過完整 GX 管線、寫出 4100 萬像素並自驗通過，冷門平台硬幹本身就是看點。\n\n3. OceanBlast：2005 年歐洲冷門掌機 Nikko digiBLAST（Samsung S3C2410A／ARM920T）"
  },
  {
   "job": "記憶審計",
