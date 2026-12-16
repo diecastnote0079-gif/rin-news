@@ -1,18 +1,23 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1797424548,
-  "text": "🎮 <b>CeX 遊戲</b>（12-16 12:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "job": "nightly reflection",
+  "ts": 1797435517,
+  "text": "anima-image：2 條。① 他沒有點名用哪條線時，一律走動畫線 Anima；「色圖線」只有他明說「色圖」才用。② 同一件事連續兩次「沒做到」時，先原文貼出這次實際跑的 prompt（POS／NEG／seed），再列改法。\n\n其餘今日教訓（portal CeX 版本、人妖性徵、草稿→完稿 denoise、橫格比例、CeX 重播、OCR 單線程、delegation backend、日期先跑 date）都已在原 skill，沒有再重複寫入。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797423828,
+  "ts": 1797434688,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1797431748,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-16 14:03 UTC）\n\n<b>RESTOCK 其餘 9 件</b>\n・Borderlands: The Pre-Sequel（PS3: R2 ENG）　售RM15／回RM3\n・Call Of Duty Modern Warfare Remastered（Xbox One: R2 ENG）　售RM80／回RM40\n・Condemned 2: Bloodshot (18)（PS3: R2 ENG）　售RM80／回RM26\n・Enemy Front（PS3: R2 ENG）　售RM45／回RM14\n・Fairytale Fights（PS3: R2 ENG）　售RM70／回RM23\n・Ico & Shadow Of The Colossus HD Coll.（PS3: R2 ENG）　售RM80／回RM26\n・Medal Of Honor - Airborne（PS3: R2 ENG）　售RM60／回RM19\n・No More Heroes（PS3: R2 ENG）　售RM120／回RM39\n・Pro Evolution Soccer 2019 (No DLC)（Xbox One: R2 ENG）　售RM35／回RM11"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797422686,
-  "text": "健康檢查：20261216200049（範圍 web，79638 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79638（與上次 79631 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79638 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261216180049 → 20261216200049）\n\n全部正常"
+  "ts": 1797429856,
+  "text": "健康檢查：20261216220049（範圍 web，79665 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79665（與上次 79638 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79665 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261216200049 → 20261216220049）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797363983,
   "text": "4 筆待寫入記憶的建議，我寫入 1 條、丟 3 條：寫入的是把「連結先看再回應」補成「網址一律給可點連結」，因為他前後兩次要求連結可點，是真偏好；其餘 3 條重複同一件事或已寫入現在記憶（tradein 路徑早就有了）。\n順手合併兩條同義條目，騰出空間：12 小時制那條改短、漫畫角色固定那條精簡；欄位內容不變。\n處理完的 4 個檔案已移到 memory.archive，也用 pending_sweep 清乾淨了（佇列 0）。\n水位：使用者檔 94%（1,306/1,375），記憶檔 95%（2,089/2,200）；這次我沒動記憶檔。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797349213,
-  "text": "改了 2 個 skill，各 1 條：`duckx3-fb-news` 加上一條規則，說明 `items.json`／`game-news.json` 的 JSON 結構是 dict，要用 `d['items']` 讀，今天監看 cron 已連續踩到兩次 KeyError，這問題重複了 143 次；`hermes-runtime-ops`（topic-07）的 `execute_code` 被 BLOCKED 規則，補上所有 cron 和無人值守回合都適用。"
  },
  {
   "job": "記憶審計",
