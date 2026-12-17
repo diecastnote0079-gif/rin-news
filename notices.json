@@ -1,5 +1,25 @@
 [
  {
+  "job": "cex 2h",
+  "ts": 1797473024,
+  "text": "健康檢查：20261217100007（範圍 web，79665 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79665（與上次 79665 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79665 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261217083042 → 20261217100007）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797469213,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,300 → ¥53,200\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 71 件\n   最低在售 ¥36,480 → ¥36,489"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797467707,
+  "text": "🎮 <b>CeX 遊戲</b>（12-17 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797467659,
+  "text": "健康檢查：20261217083042（範圍 web，79665 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79665（與上次 79665 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79665 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261216220049 → 20261217083042）\n\n全部正常"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797467261,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -45,29 +65,9 @@
   "text": "anima-image：2 條。① 他沒有點名用哪條線時，一律走動畫線 Anima；「色圖線」只有他明說「色圖」才用。② 同一件事連續兩次「沒做到」時，先原文貼出這次實際跑的 prompt（POS／NEG／seed），再列改法。\n\n其餘今日教訓（portal CeX 版本、人妖性徵、草稿→完稿 denoise、橫格比例、CeX 重播、OCR 單線程、delegation backend、日期先跑 date）都已在原 skill，沒有再重複寫入。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797431748,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-16 14:03 UTC）\n\n<b>RESTOCK 其餘 9 件</b>\n・Borderlands: The Pre-Sequel（PS3: R2 ENG）　售RM15／回RM3\n・Call Of Duty Modern Warfare Remastered（Xbox One: R2 ENG）　售RM80／回RM40\n・Condemned 2: Bloodshot (18)（PS3: R2 ENG）　售RM80／回RM26\n・Enemy Front（PS3: R2 ENG）　售RM45／回RM14\n・Fairytale Fights（PS3: R2 ENG）　售RM70／回RM23\n・Ico & Shadow Of The Colossus HD Coll.（PS3: R2 ENG）　售RM80／回RM26\n・Medal Of Honor - Airborne（PS3: R2 ENG）　售RM60／回RM19\n・No More Heroes（PS3: R2 ENG）　售RM120／回RM39\n・Pro Evolution Soccer 2019 (No DLC)（Xbox One: R2 ENG）　售RM35／回RM11"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797429856,
-  "text": "健康檢查：20261216220049（範圍 web，79665 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79665（與上次 79638 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79665 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261216200049 → 20261216220049）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1797422542,
   "text": "📰 今天值得看的\n・GTA 6 成就含不雅詞，Xbox 玩家遭停權\n・《ペルソナ》30 週年扭蛋，Q 版歷代主角登場\n・送修 2077 SSD 竟被 Seagate 銷毀\n・Boost eWallet 突停用，稱加強安全措施\n・聖誕和明年農曆新年，大馬過路費一律五折\n・GPT‑6.3 Astra 能憑筆跡碎紙反推資料\n・Seedance 2.6 發布，45 秒長鏡頭\n\n🔥 今天在討論\n泰國 BL 和偶像見面會霸榜：KengNamping 同 Bonnie 在 KL 的 D&G Paragon 活動、WilliamEst 搭 GrabFood、Jaewon 同 Yuta 都上榜；另一邊是聖誕 #SayMerryXmasHNY、G20 同 Jensen（輝達）的討論。\n\ndigest.json 已寫好：`/home/rin/AI/news/digest.json`"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797382855,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,800 → ¥53,300\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 72 件\n   最低在售 ¥37,228 → ¥36,480"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797381147,
-  "text": "健康檢查：20261216083049（範圍 web，79609 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79609（與上次 79608 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79609 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261215220049 → 20261216083049）\n\n全部正常"
  },
  {
   "job": "記憶審計",
