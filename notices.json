@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797543246,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797538603,
   "text": "我已寫入 4 條生活事實：① 他叫我別再用粵語寫，說看著彆扭；② 他試過 Hermes app，覺得沒有 Telegram 方便；③ 他自稱 ComfyUI 小白；④ 他希望額度用到剩約 2%，並在額度用完前找事做。昨天大部分都是工作、生圖與收購通知，生活面只有這些。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797536834,
   "text": "處理了兩件待處理的記憶建議（共 7 個動作）：\n\n- 新增 1 條：Hermes app 走 `rin-box.tail5b551c.ts.net:9443`（tailscale 轉接到 9120）；當 gateway 被 hook 擋住時，用 TG（Telegram）傳送 `/restart` 來重啟它。我已用 `tailscale serve status` 與 config 核對過，確認這是真的。\n- 刪除細節 6 處：ROG 手機的 `ph_fix_macos.py` 重裝步驟、舊 IP 的 tailscale status、app 的 public_url 重複寫法、粉專數字 ID、IMAP 的 LIST 寫法；這些在 skill 或 DOCS 裡都有，因此我把它們從記憶中刪去。共省下 85 字。\n- 沒有丟棄任何一條建議；兩份 JSON 已移入 memory.archive，待處理队列清空、sweep 乾淨。\n- 記憶體佔用 94%（2,068/2,200 字），比昨天寫入前的 93% 多 1 個百分點，因為新增的 app 條目佔了空間。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797532386,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
