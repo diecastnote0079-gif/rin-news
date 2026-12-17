@@ -1,13 +1,33 @@
 [
  {
-  "job": "nightly reflection",
-  "ts": 1797521599,
-  "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
+  "job": "生活記錄",
+  "ts": 1797538603,
+  "text": "我已寫入 4 條生活事實：① 他叫我別再用粵語寫，說看著彆扭；② 他試過 Hermes app，覺得沒有 Telegram 方便；③ 他自稱 ComfyUI 小白；④ 他希望額度用到剩約 2%，並在額度用完前找事做。昨天大部分都是工作、生圖與收購通知，生活面只有這些。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797537624,
+  "text": "清理與備份兩邊都成功：\n\n- 收件匣：刪除 0 筆（7 天內或 status=new 都保留），現有 36 筆\n- 備份：`pb_data-20261218-040012.tar.gz`，116.4MB（122,042,486 bytes），內含 `pb_data/data.db` 和 storage 906 個檔案，舊備份已輪替，目前 14 份\n- 無 FAILED"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797537306,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.8 小時前（上限 5）：2026-12-17T14:04:47Z\n • 本機最後一輪 5.8 小時前（20261217220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（17 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797536834,
+  "text": "處理了兩件待處理的記憶建議（共 7 個動作）：\n\n- 新增 1 條：Hermes app 走 `rin-box.tail5b551c.ts.net:9443`（tailscale 轉接到 9120）；當 gateway 被 hook 擋住時，用 TG（Telegram）傳送 `/restart` 來重啟它。我已用 `tailscale serve status` 與 config 核對過，確認這是真的。\n- 刪除細節 6 處：ROG 手機的 `ph_fix_macos.py` 重裝步驟、舊 IP 的 tailscale status、app 的 public_url 重複寫法、粉專數字 ID、IMAP 的 LIST 寫法；這些在 skill 或 DOCS 裡都有，因此我把它們從記憶中刪去。共省下 85 字。\n- 沒有丟棄任何一條建議；兩份 JSON 已移入 memory.archive，待處理队列清空、sweep 乾淨。\n- 記憶體佔用 94%（2,068/2,200 字），比昨天寫入前的 93% 多 1 個百分點，因為新增的 app 條目佔了空間。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797521526,
+  "ts": 1797532386,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1797521599,
+  "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
  },
  {
   "job": "cex gaming digest",
@@ -53,26 +73,6 @@
   "job": "社群熱度",
   "ts": 1797463852,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797452284,
-  "text": "寫了 3 條：生圖偏好（小肉棒）、短篇漫畫故事不一定要人妖元素，以及對 Skydive 玩遊戲的好奇。昨天幾乎全是任務對話，沒有「不許記下」的跡象。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797451294,
-  "text": "DuckX3 維護跑完：清掉 0 筆收件匣（剩 36 筆），備份 `pb_data-20261217-040106.tar.gz` 116.4MB，data.db 在裡面、storage 906 個檔案齊全，舊備份刪掉一份、保留 14 份，沒有 FAILED (・∀・)"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797450948,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-16T14:04:09Z\n • 本機最後一輪 5.9 小時前（20261216220049）\n • 決策日誌最後一筆 #60 是 2026-12-01（16 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797450422,
-  "text": "讀 7 筆，補入 1 條、棄 6 條：\n- ✅ 改寫「delegate backend 必報錯、改 default 先問」，改成「delegation.backend=default 已修，config 改完要重開 session 才會生效」（已用 hermes config 核實 backend 為 default）\n- ✅ 順手刪掉模型條目裡重複的「子代理同用 deepseek」，省掉同一件事寫兩次\n- ⏭️ 其餘 6 條（v4 配色細節、cex-restock 日報、刪「格式見 cron-approval-gate」）與現有記憶重疊，或只是把同一件事換句話說，所以沒寫入\n- 7 個檔已移到 pending/memory.archive/，pending 目錄現空、sweep 跑過；水位 95%（2107/2200）"
  },
  {
   "job": "記憶審計",
