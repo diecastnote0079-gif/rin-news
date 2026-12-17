@@ -1,18 +1,23 @@
 [
  {
-  "job": "cex 2h",
-  "ts": 1797516294,
-  "text": "健康檢查：20261217220007（範圍 web，79736 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79736（與上次 79728 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79736 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217200007 → 20261217220007）\n\n全部正常"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797510908,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 12:05 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Trails in the Sky 2nd Chapter（PS5: R2 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 2 件</b>\n・Final Fantasy Resonance（Switch: R3 CHI）　售RM210／回RM105\n・Hogwarts Legacy (No DLC)（Switch: R3 CHI）　售RM160／回RM80"
+  "job": "nightly reflection",
+  "ts": 1797521599,
+  "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797510666,
+  "ts": 1797521526,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797518109,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 14:04 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Etrian Odyssey 2 Untold: The Fafnir Knight（3DS: R2 ENG）　售RM200／回RM100\n・Overlord: Escape From Nazarick（Switch: R2 ENG）　售RM60／回RM30\n・Sonic Frontiers（PS4: R2 ENG）　售RM130／回RM65\n・Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants（PS5: R2 ENG）　售RM80／回RM26"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797516294,
+  "text": "健康檢查：20261217220007（範圍 web，79736 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79736（與上次 79728 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79736 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217200007 → 20261217220007）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1797450422,
   "text": "讀 7 筆，補入 1 條、棄 6 條：\n- ✅ 改寫「delegate backend 必報錯、改 default 先問」，改成「delegation.backend=default 已修，config 改完要重開 session 才會生效」（已用 hermes config 核實 backend 為 default）\n- ✅ 順手刪掉模型條目裡重複的「子代理同用 deepseek」，省掉同一件事寫兩次\n- ⏭️ 其餘 6 條（v4 配色細節、cex-restock 日報、刪「格式見 cron-approval-gate」）與現有記憶重疊，或只是把同一件事換句話說，所以沒寫入\n- 7 個檔已移到 pending/memory.archive/，pending 目錄現空、sweep 跑過；水位 95%（2107/2200）"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797435517,
-  "text": "anima-image：2 條。① 他沒有點名用哪條線時，一律走動畫線 Anima；「色圖線」只有他明說「色圖」才用。② 同一件事連續兩次「沒做到」時，先原文貼出這次實際跑的 prompt（POS／NEG／seed），再列改法。\n\n其餘今日教訓（portal CeX 版本、人妖性徵、草稿→完稿 denoise、橫格比例、CeX 重播、OCR 單線程、delegation backend、日期先跑 date）都已在原 skill，沒有再重複寫入。"
  },
  {
   "job": "記憶審計",
