@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-18T03:09:33+08:00",
- "count": 190,
+ "updated": "2026-12-18T05:17:06+08:00",
+ "count": 192,
  "items": [
+  {
+   "cat": "game",
+   "title": "Steam 2026 冬季特賣開跑　多款刷新歷史低價",
+   "note": "賣到 1 月 5 日，《漫威午夜之子》《全軍破敵戰鎚3》一折，《柏德之門3》《33號遠征隊》破新低，年內新作《仁王3》六折。",
+   "source": "4Gamers",
+   "ts": 1797537772,
+   "added": "2026-12-18T05:17:06+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "AMD Zen 6 22 核筆電處理器曝光",
+   "note": "Geekbench 流出疑似 Ryzen AI 9 HX 570，傳為 Medusa Point 接替 Strix Point。",
+   "source": "4Gamers",
+   "ts": 1797534000,
+   "added": "2026-12-18T05:17:06+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《Everholm》2027 年 1 月 7 日登主機",
+   "note": "溫馨生活模擬《Everholm》明年 1 月 7 日推出 PS5、Xbox Series、Switch 版。",
+   "source": "Gematsu",
+   "ts": 1797533856,
+   "added": "2026-12-18T05:17:06+08:00"
+  },
   {
    "cat": "game",
    "title": "Riot 透露 3～4 款新作開發中，認《2XKO》成績差、LOL MMO 仍無期",
@@ -1513,14 +1537,6 @@
    "source": "4Gamers",
    "ts": 1796934362,
    "added": "2026-12-11T07:00:02+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《BioShock》合輯免費更新 改名 Legacy Collection",
-   "note": "2K 免費更新：三代各自加報紙／日記收集品、新成就獎盃、4K 60fps 與技術優化，已擁有者直接升級。",
-   "source": "Gematsu",
-   "ts": 1796929788,
-   "added": "2026-12-11T04:57:40+08:00"
   }
  ]
 }
