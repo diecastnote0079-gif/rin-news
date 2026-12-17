@@ -1,23 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1797509166,
-  "text": "健康檢查：20261217200007（範圍 web，79728 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79728（與上次 79710 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79728 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217180007 → 20261217200007）\n\n全部正常"
+  "ts": 1797516294,
+  "text": "健康檢查：20261217220007（範圍 web，79736 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79736（與上次 79728 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79736 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217200007 → 20261217220007）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797510908,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 12:05 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Trails in the Sky 2nd Chapter（PS5: R2 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 2 件</b>\n・Final Fantasy Resonance（Switch: R3 CHI）　售RM210／回RM105\n・Hogwarts Legacy (No DLC)（Switch: R3 CHI）　售RM160／回RM80"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797510666,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
   "ts": 1797508904,
   "text": "📰 今天值得看\n・《吸血鬼倖存者》明年 2 月出泰拉瑞亞聯動 DLC\n・《怪獸公主》搭檔肉鴿倖存者今上 Steam，免費 R18 DLC\n・《多可比》隔 5 年再出片，2028 年推出\n・沙國 PIF 將 EA 併入 Savvy，Pokémon GO 都歸佢\n・Gemini Titanium 48 小時搵過百個零時差漏洞\n・《閃亂神樂》紅姫 1/4 白色忍裝 figure 開訂\n\n🔥 今天在討論\nMCU 新戲一輪人名霸咗半個榜，泰劇 BL 幾對 CP 新企劃、K-pop 同原神角色跟住上；本地就 #SPM2026 同 Zahid 在吵。\n\n已寫入 `/home/rin/AI/news/digest.json`（6 條，全部 link 對回 items.json）。"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797503708,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 10:03 UTC）\n\n<b>NEW 1 件</b>\n・Xenoblade Chronicles 3（Switch 2: R3 ENG）　RM240／回RM120\n\n<b>RESTOCK 其餘 2 件</b>\n・Capcom Fighting Collection 2（PS4: R3 ENG）　售RM200／回RM100\n・Fat Princess Adventures（PS4: R3 ENG）　售RM120／回RM60"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797499807,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "go renew monthly",
