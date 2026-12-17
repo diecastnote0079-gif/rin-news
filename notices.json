@@ -1,23 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797488948,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1797480226,
-  "text": "健康檢查：20261217120007（範圍 web，79668 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79668（與上次 79665 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79668 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217100007 → 20261217120007）\n\n全部正常"
+  "ts": 1797487440,
+  "text": "健康檢查：20261217140007（範圍 web，79680 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79680（與上次 79668 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79680 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217120007 → 20261217140007）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797482108,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 04:03 UTC）\n\n<b>RESTOCK 高價 7 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Daemon X Machina Orbital Ed. w/Statue & Artbook（Switch: R2 ENG）　售RM380／回RM190\n・Darksiders II (2) Collector's Ed. w/Mask & Artbook (No DLC)（PS3: R2 ENG）　售RM240／回RM120\n・Grand Theft Auto: San Andreas（PS2: R2 ENG）　售RM200／回RM133\n・Kirby Air Riders（Switch 2: R2 ENG）　售RM270／回RM135\n・NarutoxBoruto Ult.Ninja Storm Connections Pre.Col.Ed w/2xFig/6xCard/Scroll（PS5: R3 ENG）　售RM525／回RM262\n・Silent Hill HD Collection（Xbox 360: R2 ENG）　售RM200／回RM133\n・Sly 3: Honour Among Thieves（PS2: R2 ENG）　售RM240／回RM160\n\n<b>RESTOCK 其餘 169 件</b>\n・All Star Cheerleader 2（Wii: R2 ENG）　售RM10／回RM2\n・Alwa's Collection（Switch: R2 ENG）　售RM145／回RM72\n・Amazing Spider-Man（Wii U: R2 ENG）　售RM110／回RM55\n・Anarchy Reigns（PS3: R2 ENG）　售RM60／回RM19\n・Armored Core 4（PS3: R3 CHI）　售RM200／回RM100\n・Ashwalkers: A Survival Journey（Switch: R2 ENG）　售RM150／回RM75\n・Assassins Creed Brotherhood（Xbox 360: R3 ENG）　售RM30／回RM9\n・Baldo: The Guardian Owls（Switch: R2 ENG）　售RM180／回RM90\n・Beyond a Steel Sky（Switch: R2 ENG）　售RM80／回RM12\n・Biomutant（Xbox One: R2 ENG）　售RM70／回RM35\n・Birushana Sensa: Genpei Hika Musou（Switch: R3 CHI）　售RM170／回RM85\n・Blaster Master Zero Trilogy: MetaFight Chroni"
  },
  {
   "job": "go renew monthly",
   "ts": 1797480020,
   "text": "阿夜，月結提醒 ⏰\n\n**OpenCode Go 今晚 01:13 重設**（距離現在還有 13 小時 13 分）\n- 沒綁信用卡，**要你自己手動續訂**\n- 月度剩 **10%**（已用 90%）\n- 週度剩 31%（12-21 08:00 重設）\n- Rolling 100%（30 分鐘後重設）\n\n（´･ω･`）今天到凌晨只剩一成額度了，大工程別現在開，等 01:13 後再跑比較省。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797478086,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797474907,
-  "text": "🎮 <b>CeX 遊戲</b>（12-17 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "SNKRDUNK 卡價",
