@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-18T19:38:31+08:00",
- "count": 176,
+ "updated": "2026-12-18T21:45:15+08:00",
+ "count": 172,
  "items": [
+  {
+   "cat": "game",
+   "title": "Brook 推出「Ras1ution 3」賽車方向盤轉接器",
+   "note": "PS5、PS4、Switch 2 都能接，PS5 上模擬 Thrustmaster T598 與 Logitech G29，MOZA、Fanatec 方向盤也相容，NT$3,880。",
+   "source": "巴哈 GNN",
+   "ts": 1797598143,
+   "added": "2026-12-18T21:45:15+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《仁王 3》DLC 第二彈「天草大亂」發布 新場景「島原」",
+   "note": "PS5／Steam 12/17 上線，新場景「島原」收拾第一彈的陰謀，外加終局挑戰「修羅戰場」；單買 NT68、季票 NT,140。",
+   "source": "巴哈 GNN",
+   "ts": 1797595510,
+   "added": "2026-12-18T21:45:15+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《再蹲億下！》韓國健身網紅金雞蛋企劃體感新作亮相",
+   "note": "用視訊鏡頭偵測深蹲讓角色跳，支援線上合作；Steam 頁面已開，發售日未定。",
+   "source": "巴哈 GNN",
+   "ts": 1797594808,
+   "added": "2026-12-18T21:45:15+08:00"
+  },
   {
    "cat": "game",
    "title": "AGON QD-MiniLED 雙模電競螢幕 AG327UXM 開賣 一鍵切換 4K 160Hz 與 FHD 320Hz",
@@ -1353,62 +1377,6 @@
    "source": "Gematsu",
    "ts": 1796992213,
    "added": "2026-12-12T01:29:50+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《喋血復仇 2》TGA 正式發表 2027 年 5 月多平台",
-   "note": "Turtle Rock 的超自然殭屍合作射擊續作，TGA 上公布，2027/5 登 PC／PS5／Xbox。",
-   "source": "4Gamers",
-   "ts": 1796990996,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《餓狼傳說》×《鐵拳 8》麗奈參戰",
-   "note": "SNK 宣布《鐵拳 8》的麗奈以合作角色加入《餓狼傳說 City of the Wolves》，角色預告公開。",
-   "source": "巴哈 GNN",
-   "ts": 1796990190,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Pokemon Pokopia》擴充票第 2 彈上線",
-   "note": "Switch 2 的寶可夢慢活作，付費擴充票第 2 彈「樂陶陶百變裝飾」已發布。",
-   "source": "巴哈 GNN",
-   "ts": 1796990017,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《利維坦：巨獸》Switch eShop 上市",
-   "note": "吉爾吉斯兩人獨立團隊的存在主義恐怖作，12/10 上台灣 eShop，支援繁中。",
-   "source": "巴哈 GNN",
-   "ts": 1796989912,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《繪圖方塊 S CLIMAX》發售",
-   "note": "Jupiter 把 9 部系列共 1,020 道謎題收成一片，Switch 系新作已推出。",
-   "source": "巴哈 GNN",
-   "ts": 1796989453,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Guidus Zero》推出 Switch 版",
-   "note": "Com2uS 的動作 Roguelike，走過手機與 PC 後正式登上 Switch。",
-   "source": "巴哈 GNN",
-   "ts": 1796989230,
-   "added": "2026-12-11T21:22:24+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《大反派千金 莉莉的計略》Switch 2／PS5 發售",
-   "note": "Alliance Arts 的惡役千金回合制策略，12/3 已推出 Switch 2 與 PS5 版。",
-   "source": "巴哈 GNN",
-   "ts": 1796988742,
-   "added": "2026-12-11T21:22:24+08:00"
   }
  ]
 }
