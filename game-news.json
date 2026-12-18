@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T07:20:28+08:00",
+ "updated": "2026-12-18T09:22:59+08:00",
  "count": 190,
  "items": [
+  {
+   "cat": "game",
+   "title": "《空戰奇兵8：Theve之翼》試玩版開放下載",
+   "note": "登 PS5 等平台，試玩版即日開放下載",
+   "source": "Gematsu",
+   "ts": 1797554715,
+   "added": "2026-12-18T09:22:59+08:00"
+  },
   {
    "cat": "tech",
    "title": "Intel Nova Lake BFC 晶片照曝光",
@@ -1513,14 +1521,6 @@
    "source": "4Gamers",
    "ts": 1796953922,
    "added": "2026-12-11T11:03:50+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Ghost Haunting》2027 年 3 月 10 日推出",
-   "note": "像素風點擊解謎冒險，明年 3 月 10 日上 PS5／Xbox Series／Switch。",
-   "source": "Gematsu",
-   "ts": 1796939778,
-   "added": "2026-12-11T09:01:39+08:00"
   }
  ]
 }
