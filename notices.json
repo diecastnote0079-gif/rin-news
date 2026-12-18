@@ -1,18 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797575826,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797568508,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 04:03 UTC）\n\n<b>NEW 1 件</b>\n・Lego Lord of the Rings（DS: R2 ENG）　RM60／回RM30\n\n<b>RESTOCK 高價 8 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Daemon X Machina Orbital Ed. w/Statue & Artbook（Switch: R2 ENG）　售RM380／回RM190\n・Darksiders II (2) Collector's Ed. w/Mask & Artbook (No DLC)（PS3: R2 ENG）　售RM240／回RM120\n・Final Fantasy: The 4 Heroes Of Light（DS: R2 ENG）　售RM210／回RM140\n・Grand Theft Auto: San Andreas（PS2: R2 ENG）　售RM200／回RM133\n・Kirby Air Riders（Switch 2: R2 ENG）　售RM270／回RM135\n・NarutoxBoruto Ult.Ninja Storm Connections Pre.Col.Ed w/2xFig/6xCard/Scroll（PS5: R3 ENG）　售RM525／回RM262\n・Silent Hill HD Collection（Xbox 360: R2 ENG）　售RM200／回RM133\n・Sly 3: Honour Among Thieves（PS2: R2 ENG）　售RM240／回RM160\n\n<b>RESTOCK 其餘 169 件</b>\n・All Star Cheerleader 2（Wii: R2 ENG）　售RM10／回RM2\n・Alwa's Collection（Switch: R2 ENG）　售RM145／回RM72\n・Amazing Spider-Man（Wii U: R2 ENG）　售RM110／回RM55\n・Anarchy Reigns（PS3: R2 ENG）　售RM60／回RM19\n・Armored Core 4（PS3: R3 CHI）　售RM200／回RM100\n・Ashwalkers: A Survival Journey（Switch: R2 ENG）　售RM150／回RM75\n・Assassins Creed Brotherhood（Xbox 360: R3 ENG）　售RM30／回RM9\n・Baldo: The Guardian Owls（Switch: R2 ENG）　售RM180／回RM90\n・Batman: The Telltale Series (Episode 1 Only)（PS3: R2 ENG）　售RM35／回RM8\n・Be"
+  "ts": 1797575708,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 06:03 UTC）\n\n<b>NEW 5 件</b>\n・Assassin's Creed Shadows (No DLC)（PS5: R3 CHI）　RM140／回RM70\n・G-Force（PSP: R2 ENG）　RM25／回RM8\n・Langrisser I & II（Switch: R3 CHI）　RM200／回RM100\n・Pro Evolution Soccer 2010（PSP: R2 ENG）　RM20／回RM5\n・WWII: Battle Over The Pacific（PSP: R2 ENG）　RM25／回RM8\n\n<b>RESTOCK 其餘 4 件</b>\n・Dragonball Z: Budokai HD Collection（PS3: R3 ENG）　售RM100／回RM33\n・Game of Thrones - A Telltale Games Series (Episodes 1-5 Only)（PS3: R2 ENG）　售RM45／回RM14\n・Lego Lord of the Rings（DS: R2 ENG）　售RM60／回RM30\n・MotoGP 13（PS3: R2 ENG）　售RM35／回RM8"
  },
  {
   "job": "cex 2h",
-  "ts": 1797566629,
-  "text": "健康檢查：20261218120007（範圍 web，79745 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79745（與上次 79735 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79745 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218100007 → 20261218120007）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797564966,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "ts": 1797573828,
+  "text": "健康檢查：20261218140007（範圍 web，79770 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79770（與上次 79745 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79770 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218120007 → 20261218140007）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
