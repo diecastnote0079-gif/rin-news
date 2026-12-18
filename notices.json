@@ -1,18 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797597546,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797590108,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 10:03 UTC）\n\n<b>NEW 1 件</b>\n・Way of the Hunter - Wild Expeditions (No DLC)（PS5: R2 ENG）　RM100／回RM50\n\n<b>RESTOCK 其餘 1 件</b>\n・Stalker 2: Heart of Chornobyl（PS5: R2 ENG）　售RM220／回RM110"
+  "ts": 1797597308,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 12:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Sniper Ghost Warrior Contracts（PS4: R2 ENG）　售RM90／回RM45"
  },
  {
   "job": "cex 2h",
-  "ts": 1797588227,
-  "text": "健康檢查：20261218180007（範圍 web，79809 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79809（與上次 79799 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79809 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218160008 → 20261218180007）\n\n全部正常"
+  "ts": 1797595442,
+  "text": "健康檢查：20261218200007（範圍 web，79821 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79821（與上次 79809 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79821 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218180007 → 20261218200007）\n\n全部正常"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797586686,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "今日新聞",
+  "ts": 1797595288,
+  "text": "📰 今天值得看的\n・Steam 冬季特賣開跑，好幾款成人向／紳士遊戲都降到歷史新低\n・點點點佔地遊戲《Claim Your Country》爆紅，台灣玩家拼命點，還去打外星人\n・《幻獸帕魯》加入 Xbox 免費遊玩日，Game Pass Essential 會員限時玩\n・Mistral 5 開放權重模型發表，宣稱 422B 的 Flash 追平 DeepSeek\n・Google 推資安模型 Gemini Titanium，48 小時找出上百個零時差漏洞\n・高達「まちぼうけ」扭蛋系列 12/21 開賣，阿姆羅、夏亞等四人坐姿登場\n・沒登入 Google 帳號，之後搜尋結果會被限制\n\n🔥 今天在討論\n馬來西亞 X 的話題由 Marvel《復仇者 Doomsday》帶頭，Loki、Thor、Steve Rogers 這些角色的名字輪流出現；泰劇《Scarlet Heart Ullavee》和泰星 Perth、Ohming 的活動也很熱鬧；本地則穿插討論 SPM 2026、Epstein 檔案和 RMAF。\n\n已寫入 /home/rin/AI/news/digest.json（新聞台前端可直接讀）。"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1797521599,
   "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797508904,
-  "text": "📰 今天值得看\n・《吸血鬼倖存者》明年 2 月出泰拉瑞亞聯動 DLC\n・《怪獸公主》搭檔肉鴿倖存者今上 Steam，免費 R18 DLC\n・《多可比》隔 5 年再出片，2028 年推出\n・沙國 PIF 將 EA 併入 Savvy，Pokémon GO 都歸佢\n・Gemini Titanium 48 小時搵過百個零時差漏洞\n・《閃亂神樂》紅姫 1/4 白色忍裝 figure 開訂\n\n🔥 今天在討論\nMCU 新戲一輪人名霸咗半個榜，泰劇 BL 幾對 CP 新企劃、K-pop 同原神角色跟住上；本地就 #SPM2026 同 Zahid 在吵。\n\n已寫入 `/home/rin/AI/news/digest.json`（6 條，全部 link 對回 items.json）。"
  },
  {
   "job": "go renew monthly",
