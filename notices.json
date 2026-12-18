@@ -1,8 +1,33 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1797554108,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 00:34 UTC）\n\n<b>NEW 1 件</b>\n・PAC-MAN WORLD Re-PAC 2（Switch: R3 CHI）　RM100／回RM50"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797543246,
+  "ts": 1797554108,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797554089,
+  "text": "健康檢查：20261218083007（範圍 web，79735 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79735（與上次 79736 差 -0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79735 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261217220007 → 20261218083007）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797552611,
+  "text": "【⚡ 建議動手】\n1. 把 Hermes 升級到 v1.0.6：執行 `hermes update`（約 2 分鐘）→ 傳送大圖被供應商拒絕時不再重置對話，桌面版崩潰後也會作出通知。\n2. 把桌面機註冊為 agent 裝置：先執行 `hermes machines add`，並在 Windows 開啟 OpenSSH Server（約 15 分鐘）→ 之後我就能在聊天裡直接讀取 desktop 的檔案、執行指令，不必你動手。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797552122,
+  "text": "【⚡ 建議動手】\n1. 把 Hermes 升級到 v1.0.6：執行 `hermes update`（約 2 分鐘）→ 傳送大圖被供應商拒絕時不再重置對話，桌面版崩潰後也會作出通知。\n2. 把桌面機註冊為 agent 裝置：先執行 `hermes machines add`，並在 Windows 開啟 OpenSSH Server（約 15 分鐘）→ 之後我就能在聊天裡直接讀取 desktop 的檔案、執行指令，不必你動手。\n【第一節｜AI 工具】\n1. Hermes Agent v1.0.6（12/16 11:03pm）：修好「配對成功但手機推播斷線」、桌面崩潰會告知、聊天大圖自動縮小且不再重置 session；v1.0.5 另加了具名 SSH 機器作為 agent 裝置。\n   對我們：傳截圖時不再被重置最直接；推播修復只適用 Hermes Cloud 路徑，你用自家 gateway 未必受惠。\n   結論：值得試。\n2. HyperFrames（heygen-com，Apache 2.0，今日 GitHub trending，108k★）：用 HTML／CSS／JS 寫動畫直接 render 成 MP4 的影片框架，附 CLI 及給 Claude Code／Codex 用的 skills。\n   對我們：現有 reel_build.py 剪官方預告不受影響；片頭字卡、字幕層可考慮這條路，但不必整組搬。\n   結論：觀察就好。\n3. OpenCode v2.5.1：桌面多分頁不再每個分頁重算、模型選擇器跟其他客戶端同步、OpenAI 拒答時顯示「Provider blocked the response」；Rust 版終端 opencode-native 仍在 0.1.0-preview.6。\n   對我們：你走 Hermes，改動都在 OpenCode 客戶端層，沒有影響。\n   結論：不用管。\n4. Alpie Seed 9B（12/17，r/LocalLLaMA）：以 Qwen3.5-9B 微調的 9B 多模態模型，Apache 2.0，GGUF 3–6GB，作者稱手機也跑得動。\n   對我們：3070 Ti 8GB 能載 4-bit，但文字已有 deepseek flash、生圖歸 ComfyUI，只算多一個本地備用。\n   結論：觀察就好。\n【第二節｜🔧 新奇專案】\n1. horizon-rust/horizon：Minecraft 26.3 從零用 Rust 重寫，原版存檔與原版伺服器照樣能玩。\n   玩法：同一個世界換引擎——官方稱啟動快 3.5 倍、比 Java 加 Sodium 多 38% FPS，還自帶 mod API。\n2. BitterSecurity/Decepticon：開源自走紅隊 agent，用 Docker 起一套（Ne"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797550209,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3847▲ 1063💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3837💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -30,11 +55,6 @@
   "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797518109,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-17 14:04 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Etrian Odyssey 2 Untold: The Fafnir Knight（3DS: R2 ENG）　售RM200／回RM100\n・Overlord: Escape From Nazarick（Switch: R2 ENG）　售RM60／回RM30\n・Sonic Frontiers（PS4: R2 ENG）　售RM130／回RM65\n・Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants（PS5: R2 ENG）　售RM80／回RM26"
- },
- {
   "job": "cex 2h",
   "ts": 1797516294,
   "text": "健康檢查：20261217220007（範圍 web，79736 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79736（與上次 79728 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79736 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261217200007 → 20261217220007）\n\n全部正常"
@@ -53,26 +73,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1797469213,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   最低在售 ¥53,300 → ¥53,200\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 71 件\n   最低在售 ¥36,480 → ¥36,489"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797467659,
-  "text": "健康檢查：20261217083042（範圍 web，79665 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79665（與上次 79665 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79665 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261216220049 → 20261217083042）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797466257,
-  "text": "⚡ 建議動手\n・把 Hermes 升到 v1.0.4（約 5 分鐘）：這個版本加入 config 寫入鎖和手動 /compress（詳見第 1 則）。升級後我會重新讀一次 config，有問題可退回 v1.0.3。\n・把 Ponytail 放進 Hermes（約 5 分鐘）：它是一個要求 agent「只寫必要程式碼」的 skill，作者實測 token 少 45%；它只是一個 SKILL.md，不合用就刪。\n・llmfit（約 2 分鐘）：用一條指令裝好，跑一次就知道 RTX 3070 Ti 8GB 和 SER5 各能跑哪些模型、估計幾 tok/s。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797465847,
-  "text": "AI 工具＋新奇專案日報｜2026-12-17（四）\n\n⚡ 建議動手\n・把 Hermes 升到 v1.0.4（約 5 分鐘）：這個版本加入 config 寫入鎖和手動 /compress（詳見第 1 則）。升級後我會重新讀一次 config，有問題可退回 v1.0.3。\n・把 Ponytail 放進 Hermes（約 5 分鐘）：它是一個要求 agent「只寫必要程式碼」的 skill，作者實測 token 少 45%；它只是一個 SKILL.md，不合用就刪。\n・llmfit（約 2 分鐘）：用一條指令裝好，跑一次就知道 RTX 3070 Ti 8GB 和 SER5 各能跑哪些模型、估計幾 tok/s。\n\n第一節｜AI 工具\n1. Hermes Agent v1.0.4 — v1.0.3 之後累積約 146 個 PR 的穩定 patch 版。\n   看得到的具體改動：插件自動更新改為預設開啟（會註明做了什麼）、在支援的路線上可用 Responses-API 的 compaction_trigger 手動 /compress、config 寫入加上跨進程鎖和 compare-and-set、新增 security.require_https_downloads 可退出手動 http npm mirror。\n   結論：值得升——cron 和長 session 剛好會碰到前兩項。\n2. Qwen4-35B-A3B — 12/4 開源、Apache 2.0；35B MoE 每 token 只啟用 3B、帶視覺、原生 1M context。\n   第三方實測：RTX 3070 8GB 加 24GB RAM 跑 UD-IQ2_XXS（21.8GB 檔）約 47 tok/s、吃 7.2GB VRAM，那張 n-gram 表要放在系統 RAM。\n   結論：觀察就好——desktop 只有 15.9GB RAM，IQ2 也放不下，加到 32GB 再回來看。\n3. Ponytail — MIT 的 agent skill，讓 agent 學「房間裡最懶的資深工程師」：程式碼寫到最少，但該有的驗證照寫。\n   作者在 Claude Code 跑 39 題的結果（自報）：code −53%、時間 −41%、成本 −26%、token −45%，高風險邏輯帶測試比例 98% 對 68%；支援清單裡有 Hermes Agent。\n   結論：值得試——省的是 token，而且只是一個檔案。\n\n第二節｜🔧 新奇專案\n・horizon（horizon-rust/horizon）：用 Rust 由零重寫 Minecraft 26.3，能直接開原本存檔、連原版 Java 伺服器，還自帶 Rust 版官方 SMP。\n  有趣：同一個世界換掉引擎；官方 SMP 用 Horizon 或原版 2"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797463852,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 2. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 3. [HN 2871▲ 3838💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n 4. [HN 2785▲ 1302💬] NSA advises immediate transition to post-quantum cryptography\n    https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
