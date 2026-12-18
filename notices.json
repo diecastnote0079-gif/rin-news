@@ -1,23 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797561308,
-  "text": "🎮 <b>CeX 遊戲</b>（12-18 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1797568508,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 04:03 UTC）\n\n<b>NEW 1 件</b>\n・Lego Lord of the Rings（DS: R2 ENG）　RM60／回RM30\n\n<b>RESTOCK 高價 8 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Daemon X Machina Orbital Ed. w/Statue & Artbook（Switch: R2 ENG）　售RM380／回RM190\n・Darksiders II (2) Collector's Ed. w/Mask & Artbook (No DLC)（PS3: R2 ENG）　售RM240／回RM120\n・Final Fantasy: The 4 Heroes Of Light（DS: R2 ENG）　售RM210／回RM140\n・Grand Theft Auto: San Andreas（PS2: R2 ENG）　售RM200／回RM133\n・Kirby Air Riders（Switch 2: R2 ENG）　售RM270／回RM135\n・NarutoxBoruto Ult.Ninja Storm Connections Pre.Col.Ed w/2xFig/6xCard/Scroll（PS5: R3 ENG）　售RM525／回RM262\n・Silent Hill HD Collection（Xbox 360: R2 ENG）　售RM200／回RM133\n・Sly 3: Honour Among Thieves（PS2: R2 ENG）　售RM240／回RM160\n\n<b>RESTOCK 其餘 169 件</b>\n・All Star Cheerleader 2（Wii: R2 ENG）　售RM10／回RM2\n・Alwa's Collection（Switch: R2 ENG）　售RM145／回RM72\n・Amazing Spider-Man（Wii U: R2 ENG）　售RM110／回RM55\n・Anarchy Reigns（PS3: R2 ENG）　售RM60／回RM19\n・Armored Core 4（PS3: R3 CHI）　售RM200／回RM100\n・Ashwalkers: A Survival Journey（Switch: R2 ENG）　售RM150／回RM75\n・Assassins Creed Brotherhood（Xbox 360: R3 ENG）　售RM30／回RM9\n・Baldo: The Guardian Owls（Switch: R2 ENG）　售RM180／回RM90\n・Batman: The Telltale Series (Episode 1 Only)（PS3: R2 ENG）　售RM35／回RM8\n・Be"
  },
  {
   "job": "cex 2h",
-  "ts": 1797559428,
-  "text": "健康檢查：20261218100007（範圍 web，79735 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79735（與上次 79735 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79735 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261218083007 → 20261218100007）\n\n全部正常"
+  "ts": 1797566629,
+  "text": "健康檢查：20261218120007（範圍 web，79745 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79745（與上次 79735 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79745 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218100007 → 20261218120007）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797564966,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
   "ts": 1797555614,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 56 件\n   最低在售 ¥53,200 → ¥53,000\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 72 件\n   最低在售 ¥36,489 → ¥36,400"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797554108,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 0830",
