@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797608406,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1797607910,
+  "text": "今天已更新 2 個技能，各 1 條：\n\n- `chinese-writing`：搜尋到的簡體中文資料，貼出前先轉成繁體，不要整段照抄。\n- `blocked-page-recovery`：遇到登入牆（Shopee 等）時，不要叫阿夜傳截圖或報價；直接走本機 Chromium 的 CDP 路線。\n\n另外，今天有兩件事已經寫進技能：CeX digest 剔除重複、Windows OpenSSH 預設 shell 改 Git Bash，這次沒有再重寫。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1797604533,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-18 14:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Donkey Kong Bananza（Switch 2: R3 CHI）　售RM280／回RM140\n\n<b>RESTOCK 其餘 4 件</b>\n・Do Not Open（PS5: R2 ENG）　售RM70／回RM35\n・Lego: The Hobbit（3DS: R2 ENG）　售RM40／回RM13\n・Unravel Two（Switch: R2 ENG）　售RM160／回RM80\n・Zelda Breath of Wild Hyrule Warriors: Age of Calamity（Switch: R3 CHI）　售RM170／回RM85"
@@ -8,11 +18,6 @@
   "job": "cex 2h",
   "ts": 1797602627,
   "text": "健康檢查：20261218220007（範圍 web，79830 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79830（與上次 79821 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79830 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218200007 → 20261218220007）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797597546,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797536834,
   "text": "處理了兩件待處理的記憶建議（共 7 個動作）：\n\n- 新增 1 條：Hermes app 走 `rin-box.tail5b551c.ts.net:9443`（tailscale 轉接到 9120）；當 gateway 被 hook 擋住時，用 TG（Telegram）傳送 `/restart` 來重啟它。我已用 `tailscale serve status` 與 config 核對過，確認這是真的。\n- 刪除細節 6 處：ROG 手機的 `ph_fix_macos.py` 重裝步驟、舊 IP 的 tailscale status、app 的 public_url 重複寫法、粉專數字 ID、IMAP 的 LIST 寫法；這些在 skill 或 DOCS 裡都有，因此我把它們從記憶中刪去。共省下 85 字。\n- 沒有丟棄任何一條建議；兩份 JSON 已移入 memory.archive，待處理队列清空、sweep 乾淨。\n- 記憶體佔用 94%（2,068/2,200 字），比昨天寫入前的 93% 多 1 個百分點，因為新增的 app 條目佔了空間。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797521599,
-  "text": "兩個 skill 各加一條：anima-image（不要自行扣圖或加保護 tag，照原 prompt 交付）、chinese-writing（送出前掃粵語字再改書面語）。"
  },
  {
   "job": "go renew monthly",
