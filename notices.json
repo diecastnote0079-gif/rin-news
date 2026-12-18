@@ -1,5 +1,25 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797624985,
+  "text": "寫了 6 條：他問 118 Mall 有什麼逛、查 Samsung 顯示器規格、關心顯卡會不會降價、問 14 Pro Max 安全更新還剩幾年、問可無限制做 NSFW 的影片生成服務，以及 12-18 晚生圖到凌晨 1 點多。全晚沒有「不許記下」的跡象 (・ω・)"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797624016,
+  "text": "清理完成：刪除 0 筆收件匣記錄，收件匣還剩 36 筆。\n\n備份完成：`pb_data-20261219-040010.tar.gz`，116.4MB；內含 data.db ✓、storage 圖檔 906 個。舊備份 `pb_data-20261205-040032.tar.gz` 已輪替刪除，目前保留 14 份。\n\n沒有 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797623706,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-18T14:03:40Z\n • 本機最後一輪 5.9 小時前（20261218220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（18 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797623382,
+  "text": "本次共落了 1 條：Tailscale Serve 全映射（443→portal 8790、8443→CeX 8791、9443→Hermes 9120、9444→生圖間 8899），並清掉舊條目裡重複的 port 寫法與一個過期日期。\n另外丟了 4 條建議：Windows SSH=Git Bash 和 machines agent:on 已經詳細寫在 windows-remote-admin 這個 skill 裡，其餘則是同一批重複的 consolidation 建議。\n4 個 pending 檔已移到 memory.archive，pending_sweep.py 也跑完清掉殘留了；目前記憶水位是 2,016/2,200（91.6%）。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797619268,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1797550209,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3847▲ 1063💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3114▲ 897💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 3. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n 4. [HN 2871▲ 3837💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797538603,
-  "text": "我已寫入 4 條生活事實：① 他叫我別再用粵語寫，說看著彆扭；② 他試過 Hermes app，覺得沒有 Telegram 方便；③ 他自稱 ComfyUI 小白；④ 他希望額度用到剩約 2%，並在額度用完前找事做。昨天大部分都是工作、生圖與收購通知，生活面只有這些。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797537624,
-  "text": "清理與備份兩邊都成功：\n\n- 收件匣：刪除 0 筆（7 天內或 status=new 都保留），現有 36 筆\n- 備份：`pb_data-20261218-040012.tar.gz`，116.4MB（122,042,486 bytes），內含 `pb_data/data.db` 和 storage 906 個檔案，舊備份已輪替，目前 14 份\n- 無 FAILED"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797537306,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.8 小時前（上限 5）：2026-12-17T14:04:47Z\n • 本機最後一輪 5.8 小時前（20261217220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（17 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797536834,
-  "text": "處理了兩件待處理的記憶建議（共 7 個動作）：\n\n- 新增 1 條：Hermes app 走 `rin-box.tail5b551c.ts.net:9443`（tailscale 轉接到 9120）；當 gateway 被 hook 擋住時，用 TG（Telegram）傳送 `/restart` 來重啟它。我已用 `tailscale serve status` 與 config 核對過，確認這是真的。\n- 刪除細節 6 處：ROG 手機的 `ph_fix_macos.py` 重裝步驟、舊 IP 的 tailscale status、app 的 public_url 重複寫法、粉專數字 ID、IMAP 的 LIST 寫法；這些在 skill 或 DOCS 裡都有，因此我把它們從記憶中刪去。共省下 85 字。\n- 沒有丟棄任何一條建議；兩份 JSON 已移入 memory.archive，待處理队列清空、sweep 乾淨。\n- 記憶體佔用 94%（2,068/2,200 字），比昨天寫入前的 93% 多 1 個百分點，因為新增的 app 條目佔了空間。"
  },
  {
   "job": "go renew monthly",
