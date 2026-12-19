@@ -1,18 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797684428,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797676508,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-19 10:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Destiny (No DLC)（PS4: R3 ENG）　售RM15／回RM2\n・Digimon Story: Cyber Sleuth（PS Vita: R3 ENG）　售RM150／回RM75"
+  "ts": 1797683708,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-19 12:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Musashi: Samurai Legend（PS2: R2 ENG）　售RM200／回RM133\n\n<b>RESTOCK 其餘 1 件</b>\n・Kinect Sports Rivals (Kinect Required)（Xbox One: R3 ENG）　售RM40／回RM13"
  },
  {
   "job": "cex 2h",
-  "ts": 1797674627,
-  "text": "健康檢查：20261219180008（範圍 web，79869 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79869（與上次 79857 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79869 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261219160007 → 20261219180008）\n\n全部正常"
+  "ts": 1797681827,
+  "text": "健康檢查：20261219200008（範圍 web，79887 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79887（與上次 79869 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79887 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261219180008 → 20261219200008）\n\n全部正常"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797673566,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "今日新聞",
+  "ts": 1797681666,
+  "text": "📰 今天值得看的\n・《我英》新劇場版確定，堀越耕平親自任總指揮\n・《神樂鉢》動畫定檔 2027 年 4 月，諏訪部順一參演\n・矢吹健太朗親繪《出包王女》貓裝造型推出模型\n・大馬網安威脅升到「警戒」，多家銀行服務中斷\n・DuitNow 每筆上限暫降 RM10,000 防風險\n・GPT 語音操控電腦功能 Skydive 登陸 Windows\n\n🔥 今天在討論\n聖誕節 1.2M 領跑，泰劇同泰 BL 好幾部洗版，Marvel 那邊 Doomsday、Secret Wars、Loki 一整排，夾住 Mamamoo、Jay Park、BTOB 恩光等韓星，還有 UiTM 同烏克蘭。\n\n摘要已寫入 /home/rin/AI/news/digest.json（6 條，逐條對應）。"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1797607910,
   "text": "今天已更新 2 個技能，各 1 條：\n\n- `chinese-writing`：搜尋到的簡體中文資料，貼出前先轉成繁體，不要整段照抄。\n- `blocked-page-recovery`：遇到登入牆（Shopee 等）時，不要叫阿夜傳截圖或報價；直接走本機 Chromium 的 CDP 路線。\n\n另外，今天有兩件事已經寫進技能：CeX digest 剔除重複、Windows OpenSSH 預設 shell 改 Git Bash，這次沒有再重寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797595288,
-  "text": "📰 今天值得看的\n・Steam 冬季特賣開跑，好幾款成人向／紳士遊戲都降到歷史新低\n・點點點佔地遊戲《Claim Your Country》爆紅，台灣玩家拼命點，還去打外星人\n・《幻獸帕魯》加入 Xbox 免費遊玩日，Game Pass Essential 會員限時玩\n・Mistral 5 開放權重模型發表，宣稱 422B 的 Flash 追平 DeepSeek\n・Google 推資安模型 Gemini Titanium，48 小時找出上百個零時差漏洞\n・高達「まちぼうけ」扭蛋系列 12/21 開賣，阿姆羅、夏亞等四人坐姿登場\n・沒登入 Google 帳號，之後搜尋結果會被限制\n\n🔥 今天在討論\n馬來西亞 X 的話題由 Marvel《復仇者 Doomsday》帶頭，Loki、Thor、Steve Rogers 這些角色的名字輪流出現；泰劇《Scarlet Heart Ullavee》和泰星 Perth、Ohming 的活動也很熱鬧；本地則穿插討論 SPM 2026、Epstein 檔案和 RMAF。\n\n已寫入 /home/rin/AI/news/digest.json（新聞台前端可直接讀）。"
  },
  {
   "job": "go renew monthly",

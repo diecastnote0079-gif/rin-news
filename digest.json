@@ -1,49 +1,43 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T20:00:00+08:00",
-  "items": [
-    {
-      "text": "Steam 冬季特賣開跑，多款紳士遊戲創新低",
-      "link": "https://www.4gamers.com.tw/news/detail/84078/steam-2026-winter-sales-historical-lows-with-high-rated-adult-games",
-      "source": "4Gamers",
-      "ts": 1797588312
-    },
-    {
-      "text": "免費網頁佔地遊戲爆紅，台灣玩家猛點打外星人",
-      "link": "https://www.4gamers.com.tw/news/detail/84074/claim-your-country-clickclickclick-spirit-real-time-territory-war",
-      "source": "4Gamers",
-      "ts": 1797576568
-    },
-    {
-      "text": "幻獸帕魯加入 Xbox 免費遊玩日",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317117",
-      "source": "巴哈 GNN",
-      "ts": 1797590714
-    },
-    {
-      "text": "Mistral 5 開源，稱追平 DeepSeek",
-      "link": "https://www.inside.com.tw/article/43214-mistral-5-nano-flash-open-weight-deepseek",
-      "source": "INSIDE",
-      "ts": 1797580920
-    },
-    {
-      "text": "Google 資安模型 48 小時揪出上百個漏洞",
-      "link": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
-      "source": "INSIDE",
-      "ts": 1797487740
-    },
-    {
-      "text": "高達「まちぼうけ」扭蛋 12/21 開賣",
-      "link": "https://hobby.dengeki.com/news/3273874/",
-      "source": "電撃Hobby",
-      "ts": 1797591467
-    },
-    {
-      "text": "未登入 Google 搜尋將被限制結果",
-      "link": "https://www.lowyat.net/2026/411934/google-search-results-sign-in/",
-      "source": "Lowyat",
-      "ts": 1797583247
-    }
-  ],
-  "discussion": "Marvel《復仇者 Doomsday》一票角色名（Loki、Thor、Steve Rogers）在刷，泰劇《Scarlet Heart Ullavee》和泰星 Perth、Ohming 的活動也在燒；本地穿插 SPM 2026、Epstein 檔案和 RMAF 的討論。"
+ "date": "2026-12-19",
+ "updated": "2026-12-19T20:00:00+08:00",
+ "items": [
+  {
+   "text": "我英新劇場版確定，堀越耕平任總指揮",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317147",
+   "source": "巴哈 GNN",
+   "ts": 1797666994
+  },
+  {
+   "text": "《神樂鉢》動畫定檔 2027 年 4 月",
+   "link": "https://gnn.gamer.com.tw/detail.php?sn=317139",
+   "source": "巴哈 GNN",
+   "ts": 1797650236
+  },
+  {
+   "text": "矢吹健太朗親繪《出包王女》貓裝模型",
+   "link": "https://hobby.dengeki.com/event/3271384/",
+   "source": "電撃Hobby",
+   "ts": 1797674176
+  },
+  {
+   "text": "大馬網安升「警戒」，銀行服務中斷",
+   "link": "https://www.lowyat.net/2026/411957/msia-cybersecurity-threat-level-alert/",
+   "source": "Lowyat",
+   "ts": 1797652708
+  },
+  {
+   "text": "DuitNow 每筆上限暫降 RM10,000",
+   "link": "https://soyacincau.com/2026/12/19/duitnow-qr-transfer-now-limited-to-rm10000-per-transaction/",
+   "source": "SoyaCincau",
+   "ts": 1797672879
+  },
+  {
+   "text": "GPT 語音操控電腦登陸 Windows",
+   "link": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+   "source": "科技新報",
+   "ts": 1797650107
+  }
+ ],
+ "discussion": "🔥 聖誕節 1.2M 領跑，泰劇同泰 BL 好幾部洗版，Marvel 那邊 Doomsday、Secret Wars、Loki 一整排，中間夾住 Mamamoo、Jay Park、BTOB 恩光等韓星，還有 UiTM 跟烏克蘭。"
 }
