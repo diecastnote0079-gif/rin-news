@@ -1,5 +1,30 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797711353,
+  "text": "已寫進 7 條生活事實：包括他早上以 RM1,000 買下二手 iPhone 14 Pro Max（屏幕有小花、設定時 Apple Music 卡在登入、晚上說這部機對他好像沒什麼用），傍晚 Subang Jaya 一直下雨、他問了幾次雨停不停，也在看一台開 RM1,000 的二手 MSI 32 吋顯示器，晚上去了 Nu Empire。"
+ },
+ {
+  "job": "每週維修",
+  "ts": 1797710450,
+  "text": "🔧 每週維修\n・🧹 清掉 1162 MB（cache 122 項、cron 紀錄 104 份）\n・⬆️ Hermes 落後 4 天（2031 個 commit；未升級，等你點頭）\n・📦 系統有 58 個套件可升級"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797710422,
+  "text": "收件匣：移除 0 筆（全部都在 7 天內或 status=new），現有 36 筆。\n\n備份：pb_data-20261220-040012.tar.gz，117MB，內含 data.db 與 storage（906 個檔案／1362 個 tar 條目），已刪最舊一份，保留 14 份。\n\n沒有 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797710106,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-19T14:03:40Z\n • 本機最後一輪 5.9 小時前（20261219220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（19 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797709576,
+  "text": "這次寫入 1 條變動：CeX voucher 的真實來源改為 ~/AI/portal/vouchers.json（import_vouchers.py 讀 Gmail；舊的 state 檔會與 portal 不一致）。另外 3 條是重複的 Tailscale 建議（都說 desktop 的 SSH 預設 shell 改成 Git Bash），已經有記錄，因此沒有寫入。為了把記憶用量壓在 92% 以內，我順手刪除了已經寫在 comfyui skill 裡的 Qwen-Edit 那條限制，也把路徑寫得精簡一些。已處理的 4 個檔案移到 memory.archive 並執行 pending_sweep.py（exit 0）；現在記憶水位 91%（2,007/2,200）。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797706147,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -50,26 +75,6 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3973▲ 1084💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3226▲ 671💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 895💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1797624985,
-  "text": "寫了 6 條：他問 118 Mall 有什麼逛、查 Samsung 顯示器規格、關心顯卡會不會降價、問 14 Pro Max 安全更新還剩幾年、問可無限制做 NSFW 的影片生成服務，以及 12-18 晚生圖到凌晨 1 點多。全晚沒有「不許記下」的跡象 (・ω・)"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797624016,
-  "text": "清理完成：刪除 0 筆收件匣記錄，收件匣還剩 36 筆。\n\n備份完成：`pb_data-20261219-040010.tar.gz`，116.4MB；內含 data.db ✓、storage 圖檔 906 個。舊備份 `pb_data-20261205-040032.tar.gz` 已輪替刪除，目前保留 14 份。\n\n沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797623706,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-18T14:03:40Z\n • 本機最後一輪 5.9 小時前（20261218220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（18 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797623382,
-  "text": "本次共落了 1 條：Tailscale Serve 全映射（443→portal 8790、8443→CeX 8791、9443→Hermes 9120、9444→生圖間 8899），並清掉舊條目裡重複的 port 寫法與一個過期日期。\n另外丟了 4 條建議：Windows SSH=Git Bash 和 machines agent:on 已經詳細寫在 windows-remote-admin 這個 skill 裡，其餘則是同一批重複的 consolidation 建議。\n4 個 pending 檔已移到 memory.archive，pending_sweep.py 也跑完清掉殘留了；目前記憶水位是 2,016/2,200（91.6%）。"
- },
- {
   "job": "go renew monthly",
   "ts": 1797480020,
   "text": "阿夜，月結提醒 ⏰\n\n**OpenCode Go 今晚 01:13 重設**（距離現在還有 13 小時 13 分）\n- 沒綁信用卡，**要你自己手動續訂**\n- 月度剩 **10%**（已用 90%）\n- 週度剩 31%（12-21 08:00 重設）\n- Rolling 100%（30 分鐘後重設）\n\n（´･ω･`）今天到凌晨只剩一成額度了，大工程別現在開，等 01:13 後再跑比較省。"
@@ -78,10 +83,5 @@
   "job": "記憶審計",
   "ts": 1797210130,
   "text": "**記憶審計 2026-12-14 09:00（只讀，未改任何檔）**\n\n【MEMORY.md】96%（2113/2200，剩 87 字）\n- 「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30 可跑」→ jobs.json 39 支排程中查無此支 ⇒ 刪排程名，改寫「game-daily 手動可跑」\n- 「通知只留 Carousell」→ carousell-videogame-watch 已停用，反而 snkrdunk-watch／samsung-watch 還開著 ⇒ 改成現況，兩支留不留順便定\n- 「動手前先讀」寫了兩次（第 1 條 decisions.md、第 9 條 skill）⇒ 合併成一句\n- Tailscale IP（100.79.35.48／100.115.218.116 實測仍正確）與 host-map「用名字不用 IP」重複 ⇒ 只留主機名\n- 「cex-demo-b.html 別混」實際檔在 `~/AI/portal/`，不在 `portal/cex/` ⇒ 路徑寫明\n\n【USER.md】99%（1357/1375，剩 18 字）⇒ 已無寫入空間，下次要寫必先下沉\n- 「連結先看再回應，別說做過了」≈「討厭被重複問，先查記錄再開口」⇒ 合併一條\n- 「資料更新要即時或按需，不要每日排程」與現有 39 支排程（多在每日跑）有張力 ⇒ 改成「資訊類不每日推」較準\n\n【沒問題】兩份記憶都查不到 Letta／D:\\AI／舊 cron job id／Windows gateway ⇒ 這四類乾淨。\n\n【ops/ 指舊路徑】\n- toolchain.md：`cd /d/AI`、`~/AI/anima\\`、ComfyUI `127.0.0.1:8188`（本機無 ComfyUI、8188 不通），卻被記憶當「工具地圖」⇒ 重寫成 rin-box 現況，Windows 側丟給 host-map\n- gate-framework.md：指向 `~/.letta/mods/`（目錄已不存在）、CDP Thorium 9224（現用 Brave 9225）⇒ 改指 agent-gates.md 或歸 attic\n- coordinates.md（`D:\\AI\\stock-app`＋REPLAY Pages 舊座標）、d-drive-inventory.md（10-25 的 D 槽清單）⇒ 兩份搬 attic\n- post-reset-install.md：`GIll@100.65.232.92` ⇒ 該節點 offline 38 天、機器已改名 akpf18q，改主機名或標歷史\n- models-inventory.md：`D:\\AI\\ComfyUI` 是遠端機、host-map 已界定 ⇒ 只補一行「路徑在 Windows 側」\n- op"
- },
- {
-  "job": "每週維修",
-  "ts": 1797105647,
-  "text": "🔧 每週維修\n・🧹 清掉 11 MB（cache 4 項、cron 紀錄 58 份）\n・⬆️ Hermes 落後 32 天（3293 個 commit；未升級，等你點頭）\n・📦 系統有 57 個套件可升級"
  }
 ]

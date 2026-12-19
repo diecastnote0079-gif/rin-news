@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T03:42:19+08:00",
+ "updated": "2026-12-20T05:44:15+08:00",
  "checks": [
   {
    "k": "freshness",
    "st": "ok",
-   "v": "資料 5.6 小時前抓的"
+   "v": "資料 7.7 小時前抓的"
   },
   {
    "k": "volume",
@@ -71,11 +71,11 @@
  ],
  "attempts": [],
  "maint": {
-  "freed_mb": 11,
-  "cache": 4,
-  "behind_days": 32,
-  "behind_commits": 3293,
-  "pkg": 57
+  "freed_mb": 1162,
+  "cache": 122,
+  "behind_days": 4,
+  "behind_commits": 2031,
+  "pkg": 58
  },
  "docsync": {
   "age_h": 5.9,
