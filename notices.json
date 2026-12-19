@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1797647708,
+  "text": "🎮 <b>CeX 遊戲</b>（12-19 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797645827,
+  "text": "健康檢查：20261219100007（範圍 web，79834 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79834（與上次 79834 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79834 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261219083007 → 20261219100007）\n\n全部正常"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797642014,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 71 件"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797640986,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797640508,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-19 00:33 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Assassins Creed - The Ezio Collection（Xbox One: R2 ENG）　售RM90／回RM45\n・Call of Duty: Black Ops Cold War (No DLC)（Xbox One: R2 ENG）　售RM90／回RM45"
  },
  {
   "job": "cex 0830",
@@ -55,19 +65,9 @@
   "text": "今天已更新 2 個技能，各 1 條：\n\n- `chinese-writing`：搜尋到的簡體中文資料，貼出前先轉成繁體，不要整段照抄。\n- `blocked-page-recovery`：遇到登入牆（Shopee 等）時，不要叫阿夜傳截圖或報價；直接走本機 Chromium 的 CDP 路線。\n\n另外，今天有兩件事已經寫進技能：CeX digest 剔除重複、Windows OpenSSH 預設 shell 改 Git Bash，這次沒有再重寫。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1797602627,
-  "text": "健康檢查：20261218220007（範圍 web，79830 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79830（與上次 79821 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79830 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261218200007 → 20261218220007）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1797595288,
   "text": "📰 今天值得看的\n・Steam 冬季特賣開跑，好幾款成人向／紳士遊戲都降到歷史新低\n・點點點佔地遊戲《Claim Your Country》爆紅，台灣玩家拼命點，還去打外星人\n・《幻獸帕魯》加入 Xbox 免費遊玩日，Game Pass Essential 會員限時玩\n・Mistral 5 開放權重模型發表，宣稱 422B 的 Flash 追平 DeepSeek\n・Google 推資安模型 Gemini Titanium，48 小時找出上百個零時差漏洞\n・高達「まちぼうけ」扭蛋系列 12/21 開賣，阿姆羅、夏亞等四人坐姿登場\n・沒登入 Google 帳號，之後搜尋結果會被限制\n\n🔥 今天在討論\n馬來西亞 X 的話題由 Marvel《復仇者 Doomsday》帶頭，Loki、Thor、Steve Rogers 這些角色的名字輪流出現；泰劇《Scarlet Heart Ullavee》和泰星 Perth、Ohming 的活動也很熱鬧；本地則穿插討論 SPM 2026、Epstein 檔案和 RMAF。\n\n已寫入 /home/rin/AI/news/digest.json（新聞台前端可直接讀）。"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797555614,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 56 件\n   最低在售 ¥53,200 → ¥53,000\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 72 件\n   最低在售 ¥36,489 → ¥36,400"
  },
  {
   "job": "go renew monthly",
