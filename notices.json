@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797695286,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1797694319,
+  "text": "今天更新 2 個 skill，各改進 1 條：\n\n- `hunting-cex`（references/cex-vouchers.md）：兩個帳本的 voucher 狀態對不上時，先自己去 Gmail 掃訂單確認信定案，不要叫阿夜確認。\n- `anima-image`（references/anima-prompt-format.md）：同一人設連續出圖時，每輪至少換一個大變數（姿勢類型／衣著材質／場景），不要只換姿勢詞，避免連續兩輪同樣是床＋蕾絲被說看悶了。\n\nCeX 重複回架要在結尾報數量的規則，已在 `hunting-cex` 裡，這次沒重寫。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1797690908,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-19 14:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Pro Evolution Soccer 2018（PS4: R3 CHI）　售RM30／回RM9"
@@ -8,11 +18,6 @@
   "job": "cex 2h",
   "ts": 1797689027,
   "text": "健康檢查：20261219220007（範圍 web，79903 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79903（與上次 79887 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79903 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261219200008 → 20261219220007）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797684428,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797623382,
   "text": "本次共落了 1 條：Tailscale Serve 全映射（443→portal 8790、8443→CeX 8791、9443→Hermes 9120、9444→生圖間 8899），並清掉舊條目裡重複的 port 寫法與一個過期日期。\n另外丟了 4 條建議：Windows SSH=Git Bash 和 machines agent:on 已經詳細寫在 windows-remote-admin 這個 skill 裡，其餘則是同一批重複的 consolidation 建議。\n4 個 pending 檔已移到 memory.archive，pending_sweep.py 也跑完清掉殘留了；目前記憶水位是 2,016/2,200（91.6%）。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797607910,
-  "text": "今天已更新 2 個技能，各 1 條：\n\n- `chinese-writing`：搜尋到的簡體中文資料，貼出前先轉成繁體，不要整段照抄。\n- `blocked-page-recovery`：遇到登入牆（Shopee 等）時，不要叫阿夜傳截圖或報價；直接走本機 Chromium 的 CDP 路線。\n\n另外，今天有兩件事已經寫進技能：CeX digest 剔除重複、Windows OpenSSH 預設 shell 改 Git Bash，這次沒有再重寫。"
  },
  {
   "job": "go renew monthly",
