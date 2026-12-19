@@ -1,5 +1,15 @@
 [
  {
+  "job": "phone presence watch",
+  "ts": 1797722948,
+  "text": "你回來了。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797717006,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797711353,
   "text": "已寫進 7 條生活事實：包括他早上以 RM1,000 買下二手 iPhone 14 Pro Max（屏幕有小花、設定時 Apple Music 卡在登入、晚上說這部機對他好像沒什麼用），傍晚 Subang Jaya 一直下雨、他問了幾次雨停不停，也在看一台開 RM1,000 的二手 MSI 32 吋顯示器，晚上去了 Nu Empire。"
@@ -23,11 +33,6 @@
   "job": "pending review nightly",
   "ts": 1797709576,
   "text": "這次寫入 1 條變動：CeX voucher 的真實來源改為 ~/AI/portal/vouchers.json（import_vouchers.py 讀 Gmail；舊的 state 檔會與 portal 不一致）。另外 3 條是重複的 Tailscale 建議（都說 desktop 的 SSH 預設 shell 改成 Git Bash），已經有記錄，因此沒有寫入。為了把記憶用量壓在 92% 以內，我順手刪除了已經寫在 comfyui skill 裡的 Qwen-Edit 那條限制，也把路徑寫得精簡一些。已處理的 4 個檔案移到 memory.archive 並執行 pending_sweep.py（exit 0）；現在記憶水位 91%（2,007/2,200）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797706147,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
