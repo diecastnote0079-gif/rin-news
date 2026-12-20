@@ -1,18 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797771306,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797762908,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 10:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Michael Jackson: The Experience (kinect)（Xbox 360: R3 ENG）　售RM50／回RM25\n・Strayed Lights（Switch: R2 ENG）　售RM45／回RM14"
+  "ts": 1797770108,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 12:03 UTC）\n\n<b>RESTOCK 高價 2 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Dark Cloud（PS2: R2 ENG）　售RM180／回RM120\n・Dragonball Z Budokai Tenkaichi 2（PS2: R2 ENG）　售RM220／回RM146\n\n<b>RESTOCK 其餘 9 件</b>\n・Assetto Corsa Ultimate Edition（PS4: R2 ENG）　售RM170／回RM85\n・Bluey's Quest for the Gold Pen（Switch: R3 CHI）　售RM130／回RM65\n・Days of Doom（Switch: R2 ENG）　售RM60／回RM30\n・Dead Island（Xbox 360: R3 ENG）　售RM45／回RM14\n・Grid Legends（PS5: R2 ENG）　售RM110／回RM55\n・Portal 2（Xbox 360: R3 ENG）　售RM90／回RM45\n・Sleeping Dogs (18)（Xbox 360: R3 CHI）　售RM70／回RM35\n・Splinter Cell Conviction（Xbox 360: R2 ENG）　售RM60／回RM30\n・Titanfall 2（PC）　售RM35／回RM11"
  },
  {
   "job": "cex 2h",
-  "ts": 1797761027,
-  "text": "健康檢查：20261220180008（範圍 web，79941 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79941（與上次 79937 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79941 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220160007 → 20261220180008）\n\n全部正常"
+  "ts": 1797768227,
+  "text": "健康檢查：20261220200007（範圍 web，79947 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79947（與上次 79941 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79947 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220180008 → 20261220200007）\n\n全部正常"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797760446,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "今日新聞",
+  "ts": 1797768074,
+  "text": "📰 今天值得看的\n・《酒鬼女神》賣破 300 萬，官方不出付費 DLC，只考慮免費更新\n・航海王 30 週年劇場版《GOD VALLEY》2027 年 8 月日本上映\n・航海王童年造型的 G.E.M. 公仔共八款，PB 抽選開賣\n・美國再將 9 家馬國公司列入黑名單，禁止購買 NVIDIA 晶片\n・《家庭教師 REBORN!》隔 16 年宣布全新動畫\n・Anthropic 禁止下一代 Claude Opus 用於預訓練研究，防止 AI 失控\n・OpenAI 宣稱證明 BSD 猜想，千禧年難題仍需數學界驗證\n\n🔥 今天在討論\n泰國 BL／GL 的見面會與新劇話題很熱：Film×Lunar 在 KL、Junior Mark 澳門場、I Will Always Save You 剛出新一集；本地同時進行 Comic Fiesta 2026，hololive 也上了熱搜。\n\ndigest.json 已寫到 /home/rin/AI/news/digest.json。"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -68,11 +73,6 @@
   "job": "nightly reflection",
   "ts": 1797694319,
   "text": "今天更新 2 個 skill，各改進 1 條：\n\n- `hunting-cex`（references/cex-vouchers.md）：兩個帳本的 voucher 狀態對不上時，先自己去 Gmail 掃訂單確認信定案，不要叫阿夜確認。\n- `anima-image`（references/anima-prompt-format.md）：同一人設連續出圖時，每輪至少換一個大變數（姿勢類型／衣著材質／場景），不要只換姿勢詞，避免連續兩輪同樣是床＋蕾絲被說看悶了。\n\nCeX 重複回架要在結尾報數量的規則，已在 `hunting-cex` 裡，這次沒重寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797681666,
-  "text": "📰 今天值得看的\n・《我英》新劇場版確定，堀越耕平親自任總指揮\n・《神樂鉢》動畫定檔 2027 年 4 月，諏訪部順一參演\n・矢吹健太朗親繪《出包王女》貓裝造型推出模型\n・大馬網安威脅升到「警戒」，多家銀行服務中斷\n・DuitNow 每筆上限暫降 RM10,000 防風險\n・GPT 語音操控電腦功能 Skydive 登陸 Windows\n\n🔥 今天在討論\n聖誕節 1.2M 領跑，泰劇同泰 BL 好幾部洗版，Marvel 那邊 Doomsday、Secret Wars、Loki 一整排，夾住 Mamamoo、Jay Park、BTOB 恩光等韓星，還有 UiTM 同烏克蘭。\n\n摘要已寫入 /home/rin/AI/news/digest.json（6 條，逐條對應）。"
  },
  {
   "job": "go renew monthly",
