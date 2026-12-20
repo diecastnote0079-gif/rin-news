@@ -1,18 +1,23 @@
 [
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797771306,
+  "ts": 1797782166,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "nightly reflection",
+  "ts": 1797780931,
+  "text": "今天改了 **anima-image** 2 條：references/commercial-illustration.md 1 條、references/illustration-styles.md 1 條。"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797770108,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 12:03 UTC）\n\n<b>RESTOCK 高價 2 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Dark Cloud（PS2: R2 ENG）　售RM180／回RM120\n・Dragonball Z Budokai Tenkaichi 2（PS2: R2 ENG）　售RM220／回RM146\n\n<b>RESTOCK 其餘 9 件</b>\n・Assetto Corsa Ultimate Edition（PS4: R2 ENG）　售RM170／回RM85\n・Bluey's Quest for the Gold Pen（Switch: R3 CHI）　售RM130／回RM65\n・Days of Doom（Switch: R2 ENG）　售RM60／回RM30\n・Dead Island（Xbox 360: R3 ENG）　售RM45／回RM14\n・Grid Legends（PS5: R2 ENG）　售RM110／回RM55\n・Portal 2（Xbox 360: R3 ENG）　售RM90／回RM45\n・Sleeping Dogs (18)（Xbox 360: R3 CHI）　售RM70／回RM35\n・Splinter Cell Conviction（Xbox 360: R2 ENG）　售RM60／回RM30\n・Titanfall 2（PC）　售RM35／回RM11"
+  "ts": 1797777308,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 14:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・FIFA 15（PS4: R3 ENG）　售RM25／回RM6\n・Iron Man VR (PSVR)（PS4: R2 ENG）　售RM40／回RM13\n・Sebastien Loeb Rally EVO（PS4: R2 ENG）　售RM50／回RM25"
  },
  {
   "job": "cex 2h",
-  "ts": 1797768227,
-  "text": "健康檢查：20261220200007（範圍 web，79947 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79947（與上次 79941 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79947 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220180008 → 20261220200007）\n\n全部正常"
+  "ts": 1797775428,
+  "text": "健康檢查：20261220220008（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79947 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220200007 → 20261220220008）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1797709576,
   "text": "這次寫入 1 條變動：CeX voucher 的真實來源改為 ~/AI/portal/vouchers.json（import_vouchers.py 讀 Gmail；舊的 state 檔會與 portal 不一致）。另外 3 條是重複的 Tailscale 建議（都說 desktop 的 SSH 預設 shell 改成 Git Bash），已經有記錄，因此沒有寫入。為了把記憶用量壓在 92% 以內，我順手刪除了已經寫在 comfyui skill 裡的 Qwen-Edit 那條限制，也把路徑寫得精簡一些。已處理的 4 個檔案移到 memory.archive 並執行 pending_sweep.py（exit 0）；現在記憶水位 91%（2,007/2,200）。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797694319,
-  "text": "今天更新 2 個 skill，各改進 1 條：\n\n- `hunting-cex`（references/cex-vouchers.md）：兩個帳本的 voucher 狀態對不上時，先自己去 Gmail 掃訂單確認信定案，不要叫阿夜確認。\n- `anima-image`（references/anima-prompt-format.md）：同一人設連續出圖時，每輪至少換一個大變數（姿勢類型／衣著材質／場景），不要只換姿勢詞，避免連續兩輪同樣是床＋蕾絲被說看悶了。\n\nCeX 重複回架要在結尾報數量的規則，已在 `hunting-cex` 裡，這次沒重寫。"
  },
  {
   "job": "go renew monthly",
