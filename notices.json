@@ -1,23 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1797734108,
-  "text": "🎮 <b>CeX 遊戲</b>（12-20 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1797741308,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 04:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Harry Potter And The Half-Blood Prince（PS3: R2 ENG）　售RM80／回RM26\n・Hot Wheels Let's Race: Ultimate Speed（PS5: R2 ENG）　售RM110／回RM55"
  },
  {
   "job": "cex 2h",
-  "ts": 1797732228,
-  "text": "健康檢查：20261220100007（範圍 web，79904 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79904（與上次 79904 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79904 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261220083007 → 20261220100007）\n\n全部正常"
+  "ts": 1797739424,
+  "text": "健康檢查：20261220120007（範圍 web，79917 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79917（與上次 79904 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79917 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220100007 → 20261220120007）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797738726,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
   "ts": 1797728413,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 54 件\n   最低在售 ¥53,000 → ¥53,300"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797727866,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 0830",
