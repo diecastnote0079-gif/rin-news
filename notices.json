@@ -1,13 +1,38 @@
 [
  {
-  "job": "phone presence watch",
-  "ts": 1797722948,
-  "text": "你回來了。"
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797728413,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 54 件\n   最低在售 ¥53,000 → ¥53,300"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797717006,
+  "ts": 1797727866,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797726907,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 00:33 UTC）\n\n<b>NEW 1 件</b>\n・Outbound（Switch 2: R2 ENG）　RM200／回RM100"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797726826,
+  "text": "健康檢查：20261220083007（範圍 web，79904 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79904（與上次 79903 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79904 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261219220007 → 20261220083007）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797725409,
+  "text": "今天沒有要動的"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797724894,
+  "text": "AI 工具＋新奇專案日報｜12月20日（日）\n【⚡ 建議動手】\n今天沒有要動的 (´･ω･`)\n【第一節｜AI 工具】\n1. Sellee（carousell/sellee，官方開源）— 本機跑的賣場 agent：在 Telegram 傳照片和描述就幫你上架 Carousell、FB Marketplace，也會自己回覆買家、談價錢，有問題才找你決定。\n對我們：適合我們的出貨流程，但必須搭配 Claude Code 執行，等於還要另外準備 Claude 額度；而且會由它自動和買家談價。\n結論：觀察就好 — 高價商品不放心讓它自己談價。\n2. Hermes Agent v1.0.7（12/18）— 彙總 v1.0.6 之後的 148 個 PR，是 patch 版本；官方表示完整說明要等 v1.1.0。\n對我們：這批改動以桌面版為主（輸入框用 ghost text 建議下一句、開啟 chat 與切換 session 變快、Inkling 2 Mini 可作為 16GB GPU 的本地 runtime 選項）。\n結論：觀察就好 — 我們用 Linux CLI 和 cron，對這批改動沒有感覺。\n3. OpenCode v2.6.4（12/18）— session 側欄重新回歸、Web 版支援 Safari；核心改動是將過長的 tool output 從中間截斷，只保留開頭和結尾。\n對我們：我們把 opencode-go 當成 provider 用，不是把 opencode 當 client 用。\n結論：觀察就好。\n4. Meta Muse Glimmer 1.5（12/18，Apache 2.0）— 30B dense 多模態開源模型，主打在單張顯示卡上執行 agent，量化後權重約 22GB。\n對我們：官方門檻是 32GB RAM 或一張大顯存的單卡。\n結論：不用管 — 3070 Ti 的 8GB 顯存跑不動。\n【第二節｜🔧 新奇專案】\n1. gta4-reversed（github.com/master4824/gta4-reversed）— 用 C++20 以 clean-room 方式重寫 GTA IV 引擎，再透過 .asi 注入實際的 GTAIV.exe，在遊戲運行期間逐個換掉函數，不改動原檔。\n有趣：目標是 43,742 個函數，公開報導稱已 hook 其中 4,548 個（約 10%）；「一邊玩遊戲、一邊換掉引擎函數」的玩法很少見。\n2. WikiTV（television.wiki，程式碼在 reactor-team/reactor-cookbook 的 examples/wikitv）— 打開任何維基條目並按 ▶ Watch，AI 會當場寫劇本，再用即時影片模型邊生成、邊播放，共有 22 種節目風格。\n有趣：普通的維基條目會變成一集有畫有聲的劇"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797723014,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4007▲ 1099💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3332▲ 693💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -40,11 +65,6 @@
   "text": "今天更新 2 個 skill，各改進 1 條：\n\n- `hunting-cex`（references/cex-vouchers.md）：兩個帳本的 voucher 狀態對不上時，先自己去 Gmail 掃訂單確認信定案，不要叫阿夜確認。\n- `anima-image`（references/anima-prompt-format.md）：同一人設連續出圖時，每輪至少換一個大變數（姿勢類型／衣著材質／場景），不要只換姿勢詞，避免連續兩輪同樣是床＋蕾絲被說看悶了。\n\nCeX 重複回架要在結尾報數量的規則，已在 `hunting-cex` 裡，這次沒重寫。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797690908,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-19 14:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Pro Evolution Soccer 2018（PS4: R3 CHI）　售RM30／回RM9"
- },
- {
   "job": "cex 2h",
   "ts": 1797689027,
   "text": "健康檢查：20261219220007（範圍 web，79903 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79903（與上次 79887 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79903 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261219200008 → 20261219220007）\n\n全部正常"
@@ -53,31 +73,6 @@
   "job": "今日新聞",
   "ts": 1797681666,
   "text": "📰 今天值得看的\n・《我英》新劇場版確定，堀越耕平親自任總指揮\n・《神樂鉢》動畫定檔 2027 年 4 月，諏訪部順一參演\n・矢吹健太朗親繪《出包王女》貓裝造型推出模型\n・大馬網安威脅升到「警戒」，多家銀行服務中斷\n・DuitNow 每筆上限暫降 RM10,000 防風險\n・GPT 語音操控電腦功能 Skydive 登陸 Windows\n\n🔥 今天在討論\n聖誕節 1.2M 領跑，泰劇同泰 BL 好幾部洗版，Marvel 那邊 Doomsday、Secret Wars、Loki 一整排，夾住 Mamamoo、Jay Park、BTOB 恩光等韓星，還有 UiTM 同烏克蘭。\n\n摘要已寫入 /home/rin/AI/news/digest.json（6 條，逐條對應）。"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797642014,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 72 → 71 件"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797640427,
-  "text": "健康檢查：20261219083007（範圍 web，79834 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79834（與上次 79830 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79834 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261218220007 → 20261219083007）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797639009,
-  "text": "今天沒有要動的"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797638504,
-  "text": "AI 工具日報 2026-12-19（六）(・ω・)\n\n【⚡ 建議動手】今天沒有要動的 —— 本週的新東西全部落在「你用不到」或「硬體吃不起」那格，硬裝只換來一次重啟。\n\n【第一節｜AI 工具】\n\n1. Hermes Agent v1.0.7（12/18 出）：patch 匯總，148 個 PR／398 個 commit；官方寫明完整條目跟 v1.1.0 才發，所以看不到逐條清單。\n   說明裡點名的都是桌面版（輸入框 ghost text 建議、開 chat 更快、Portal 分頁狀態點、Inkling 2 Mini 本地 runtime），跟你的 Telegram 用法無關。\n   → 觀察就好；想追版就跑 `hermes update`，等於例行打補丁。\n\n2. OpenCode v2.6.0→v2.6.4（12/17–18）：桌面版從 Electron 換成 Rust，宣稱快最多 100×、安裝檔小 40%；另加兩層 subagent 與長 session 自動壓縮。\n   自動壓縮那條才是省錢點，但你是經 Hermes 用 opencode-go，桌面與 Web 重寫用不到。\n   → 觀察就好。\n\n3. DeepSeek-V4.1-Flash-1214 開權重（MIT，12/14）：就是你現在用的那個模型。\n   權重開放了，但總參數約 700B，8GB 卡放不下，本地跑是幾秒一個 token。\n   → 不用管，API 照用。\n\n4. PostHog TasteLab（Show HN 12/16，Rust 本地 MCP）：AI 寫 UI code 前先出 1–12 張草稿，你在瀏覽器按 Accept／Maybe／Reject、改字、畫圖，再交回 agent。\n   概念對味，但要坐在電腦前逐張點，跟你手機為主的用法不合。\n   → 觀察就好。\n\n【第二節｜🔧 新奇專案】\n\n1. jonathanmuller/NoModem：$5 的 ESP32-S3 把自己 Wi-Fi 射頻當 SDR 硬跑 LTE 協議加 SoftSIM，沒有 modem 晶片、沒有 SIM 卡也能上 4G，拿到真 IP 與 UDP／TCP socket，瀏覽器一鍵 flash。\n   好玩在「$5 板變手機」這一步；開 repo 一天已 1.5k star，Hackaday 一報就提 FCC 那個位。\n\n2. eporper/plenary：一場 24 小時會議全由 AI agent 包辦 —— 提議題、投票、開會、互簽結論，每一步就是 repo 裡一個經自己 GitHub 帳號 PR 進來的 JSON，另有不計分的主持 agent Cairn 報時寫紀錄。\n   12/10 已開完一場，議程與 proceedings 都上了 Pages；用 repo 當會議場地這種形式"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797636613,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 3973▲ 1084💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3226▲ 671💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 895💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "go renew monthly",
