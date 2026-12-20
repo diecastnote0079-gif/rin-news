@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797749588,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1797748508,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 06:03 UTC）\n\n<b>NEW 1 件</b>\n・Rio（Wii: R2 ENG）　RM20／回RM5\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Asura's Wrath（PS3: R3 ENG）　售RM280／回RM140\n\n<b>RESTOCK 其餘 5 件</b>\n・Air Conflicts: Pacific Carriers（PS4: R2 ENG）　售RM90／回RM45\n・Alone in the Dark: Inferno（PS3: R2 ENG）　售RM60／回RM19\n・Chronicles Of Riddick: Assault On Dark（PS3: R3 ENG）　售RM60／回RM19\n・Grid (2019) No DLC（PS4: R3 ENG）　售RM100／回RM50\n・Monkey King: Hero Is Back（PS4: R2 ENG）　售RM60／回RM30"
+  "ts": 1797755708,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 08:03 UTC）\n\n<b>NEW 3 件</b>\n・Bluey's Quest for the Gold Pen（Switch: R3 CHI）　RM130／回RM65\n・Root Letter（PS4: R3 CHI）　RM40／回RM13\n・Under Night In-Birth Exe: Late [CL-R]（PS4: R3 CHI）　RM50／回RM25\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Pokemon Black Version 2（DS: R2 ENG）　售RM800／回RM533\n\n<b>RESTOCK 其餘 6 件</b>\n・EA Sports FC 26（PS5: R2 ENG）　售RM150／回RM37\n・Gear Club Unlimited 2（PS4: R3 CHI）　售RM120／回RM60\n・MotoGP 14（PS3: R2 ENG）　售RM30／回RM7\n・Story of Seasons: Trio of Towns（3DS: R2 ENG）　售RM90／回RM45\n・Stranglehold（PS3: R2 ENG）　售RM70／回RM23\n・White Day: A Labyrinth Named School（PS4: R3 CHI）　售RM60／回RM30"
  },
  {
   "job": "cex 2h",
-  "ts": 1797746623,
-  "text": "健康檢查：20261220140007（範圍 web，79927 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79927（與上次 79917 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79927 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220120007 → 20261220140007）\n\n全部正常"
+  "ts": 1797753828,
+  "text": "健康檢查：20261220160007（範圍 web，79937 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79937（與上次 79927 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79937 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220140007 → 20261220160007）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797749588,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
