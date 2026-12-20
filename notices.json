@@ -1,5 +1,20 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797803886,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "生活記錄",
+  "ts": 1797797770,
+  "text": "寫了 2 條，主題是作息跟電費：你昨凌晨 1 點多才收手，早上 8:25 又開工，一整天在試生圖，到晚上 10 點多才停，中間 21:00 去洗澡；晚上問生圖與打遊戲哪個較耗電，在意電費，而我實測打遊戲耗電多得多。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797796820,
+  "text": "兩部分都成功：收件匣清掉 0 筆（剩 36 筆，7 天內與 status=new 全保留）；備份 `pb_data-20261221-040010.tar.gz`，117MB，內含 data.db 與 1362 個 storage 檔案，備份共 14 份。無 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1797796506,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-20T14:03:41Z\n • 本機最後一輪 5.9 小時前（20261220220008）\n • 決策日誌最後一筆 #60 是 2026-12-01（20 天前）→ 期間的決定沒有落點"
@@ -8,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797795931,
   "text": "這輪 0 條落地、1 條丟掉。\n丟掉的那一條：建議把記憶中的「動漫 AniSee-V2、色圖 Qwen-Image2.1-Turbo」改成「動漫／色圖預設 anima-aesthetic-v1.1」；但查證後，skill 裡動漫線仍是 AniSee-V2，anima-aesthetic-v1.1 只是某個 batch 用過的模型，放進長期記憶會記錯，所以沒有寫入。\npending 已清空，處理過的檔案已移到 memory.archive。\n記憶佔用仍是 92%（2039/2200 字），這輪沒有動到記憶，所以沒有再合併條目。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797793027,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -60,19 +70,9 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4007▲ 1099💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3332▲ 693💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2935▲ 2128💬] Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]\n    https://alpo.ge/remark.pdf\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1797711353,
-  "text": "已寫進 7 條生活事實：包括他早上以 RM1,000 買下二手 iPhone 14 Pro Max（屏幕有小花、設定時 Apple Music 卡在登入、晚上說這部機對他好像沒什麼用），傍晚 Subang Jaya 一直下雨、他問了幾次雨停不停，也在看一台開 RM1,000 的二手 MSI 32 吋顯示器，晚上去了 Nu Empire。"
- },
- {
   "job": "每週維修",
   "ts": 1797710450,
   "text": "🔧 每週維修\n・🧹 清掉 1162 MB（cache 122 項、cron 紀錄 104 份）\n・⬆️ Hermes 落後 4 天（2031 個 commit；未升級，等你點頭）\n・📦 系統有 58 個套件可升級"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797710422,
-  "text": "收件匣：移除 0 筆（全部都在 7 天內或 status=new），現有 36 筆。\n\n備份：pb_data-20261220-040012.tar.gz，117MB，內含 data.db 與 storage（906 個檔案／1362 個 tar 條目），已刪最舊一份，保留 14 份。\n\n沒有 FAILED。"
  },
  {
   "job": "go renew monthly",
