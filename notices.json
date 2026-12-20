@@ -1,7 +1,17 @@
 [
  {
+  "job": "doc reconcile",
+  "ts": 1797796506,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-20T14:03:41Z\n • 本機最後一輪 5.9 小時前（20261220220008）\n • 決策日誌最後一筆 #60 是 2026-12-01（20 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797795931,
+  "text": "這輪 0 條落地、1 條丟掉。\n丟掉的那一條：建議把記憶中的「動漫 AniSee-V2、色圖 Qwen-Image2.1-Turbo」改成「動漫／色圖預設 anima-aesthetic-v1.1」；但查證後，skill 裡動漫線仍是 AniSee-V2，anima-aesthetic-v1.1 只是某個 batch 用過的模型，放進長期記憶會記錯，所以沒有寫入。\npending 已清空，處理過的檔案已移到 memory.archive。\n記憶佔用仍是 92%（2039/2200 字），這輪沒有動到記憶，所以沒有再合併條目。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797782166,
+  "ts": 1797793027,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -63,16 +73,6 @@
   "job": "duckx3 maintenance",
   "ts": 1797710422,
   "text": "收件匣：移除 0 筆（全部都在 7 天內或 status=new），現有 36 筆。\n\n備份：pb_data-20261220-040012.tar.gz，117MB，內含 data.db 與 storage（906 個檔案／1362 個 tar 條目），已刪最舊一份，保留 14 份。\n\n沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797710106,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-19T14:03:40Z\n • 本機最後一輪 5.9 小時前（20261219220007）\n • 決策日誌最後一筆 #60 是 2026-12-01（19 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797709576,
-  "text": "這次寫入 1 條變動：CeX voucher 的真實來源改為 ~/AI/portal/vouchers.json（import_vouchers.py 讀 Gmail；舊的 state 檔會與 portal 不一致）。另外 3 條是重複的 Tailscale 建議（都說 desktop 的 SSH 預設 shell 改成 Git Bash），已經有記錄，因此沒有寫入。為了把記憶用量壓在 92% 以內，我順手刪除了已經寫在 comfyui skill 裡的 Qwen-Edit 那條限制，也把路徑寫得精簡一些。已處理的 4 個檔案移到 memory.archive 並執行 pending_sweep.py（exit 0）；現在記憶水位 91%（2,007/2,200）。"
  },
  {
   "job": "go renew monthly",
