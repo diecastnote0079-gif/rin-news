@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797890755,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797884200,
   "text": "寫了 4 條：The Curve／IPC 附近逛遊戲玩具店、Daiso 精油想蓋掉房間做完愛和汗味、剛買了 Transformers: War for Cybertron（Xbox 360）、看中特價 RM9 的 PSVR2 PC Adapter 但缺貨。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797882382,
   "text": "已清空記憶寫入佇列：處理了 2 筆，實際寫入 1 條，棄用 1 條。\n寫入：desktop-akpf18q 補上 RTX 3070 Ti 8GB（用 nvidia-smi 實測對過），並保留「練不了模型」。\n棄用：出圖偏好那筆（close-up 近景、動畫線畫風、不喜歡未來科幻風）與現有「網紅臉真人照片線」有衝突，我不確定那是他講的還是審查推的，先不動，你來判斷。\n記憶水位：91%（2,010／2,200），沒過 92% 不用合併；pending 資料夾已清空。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797879895,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
