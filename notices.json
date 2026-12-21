@@ -1,18 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797858175,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797849355,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-21 10:04 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Bioshock: The Collection (2 Disc)（PS4: R3 ENG）　售RM100／回RM50\n・Senran Kagura Peach Beach Splash（PS4: R3 CHI）　售RM120／回RM60\n・Unit 13（PS Vita: R3 ENG）　售RM45／回RM14"
+  "ts": 1797856555,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-21 12:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・WWE Smackdown vs Raw 2011（PS3: R3 ENG）　售RM80／回RM26"
  },
  {
   "job": "cex 2h",
-  "ts": 1797847475,
-  "text": "健康檢查：20261221180056（範圍 web，79992 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79992（與上次 79985 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79992 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221160055 → 20261221180056）\n\n全部正常"
+  "ts": 1797854675,
+  "text": "健康檢查：20261221200056（範圍 web，80001 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80001（與上次 79992 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80001 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221180056 → 20261221200056）\n\n全部正常"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797847316,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "今日新聞",
+  "ts": 1797854502,
+  "text": "📰 今天值得看的\n・GTA6 上市一個月，只有約 11% 玩家打通主線\n・Keychron 官網下載被換成惡意程式，12 月初下載過的工具需要當心\n・Anthropic 認了偷偷降低模型能力，開源社群自訂新授權反制，AI 圈吵翻\n・Google 開源 SpannerCG，AI agent 寫程式時 token 用量最多省一半\n・《尼爾：自動人形》2B 出 1/6 可動人偶，散熱裙可拆\n・ASUS V700 mini 塔機進馬來西亞，搭 Ryzen AI 處理器，RM5,099 起\n・EGS 聖誕節限免《Graveyard Keeper》，今天領取可永久保留\n\n🔥 今天在討論\n泰國 BL、GL 圈在刷 TeeTee 的畢業應援，以及幾個新企劃（FortPeat、LenaMiu 都在聊）；本地政治圈在討論 Anwar 的內閣和 Zahid，另外就是聖誕和阿仙奴。\n\ndigest.json 已寫好：/home/rin/AI/news/digest.json。"
  },
  {
   "job": "記憶審計",
@@ -68,11 +73,6 @@
   "job": "nightly reflection",
   "ts": 1797780931,
   "text": "今天改了 **anima-image** 2 條：references/commercial-illustration.md 1 條、references/illustration-styles.md 1 條。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797768074,
-  "text": "📰 今天值得看的\n・《酒鬼女神》賣破 300 萬，官方不出付費 DLC，只考慮免費更新\n・航海王 30 週年劇場版《GOD VALLEY》2027 年 8 月日本上映\n・航海王童年造型的 G.E.M. 公仔共八款，PB 抽選開賣\n・美國再將 9 家馬國公司列入黑名單，禁止購買 NVIDIA 晶片\n・《家庭教師 REBORN!》隔 16 年宣布全新動畫\n・Anthropic 禁止下一代 Claude Opus 用於預訓練研究，防止 AI 失控\n・OpenAI 宣稱證明 BSD 猜想，千禧年難題仍需數學界驗證\n\n🔥 今天在討論\n泰國 BL／GL 的見面會與新劇話題很熱：Film×Lunar 在 KL、Junior Mark 澳門場、I Will Always Save You 剛出新一集；本地同時進行 Comic Fiesta 2026，hololive 也上了熱搜。\n\ndigest.json 已寫到 /home/rin/AI/news/digest.json。"
  },
  {
   "job": "每週維修",
