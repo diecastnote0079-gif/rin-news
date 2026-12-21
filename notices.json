@@ -1,18 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797836456,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797827755,
-  "text": "🎮 <b>CeX 遊戲</b>（12-21 04:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1797834955,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-21 06:04 UTC）\n\n<b>NEW 2 件</b>\n・Chibi-Robo! Zip Lash（3DS: R2 ENG）　RM30／回RM9\n・Screamride（Xbox 360: R3 CHI）　RM30／回RM9\n\n<b>RESTOCK 其餘 3 件</b>\n・Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!（3DS: R2 ENG）　售RM50／回RM25\n・Mass Effect: Legendary Edition (2 Disc)（PS4: R3 ENG）　售RM170／回RM85\n・Spongebob Squarepants: Plankton's Robotic Revenge（3DS: R2 ENG）　售RM55／回RM27"
  },
  {
   "job": "cex 2h",
-  "ts": 1797825875,
-  "text": "健康檢查：20261221120056（範圍 web，79958 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79958（與上次 79957 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79958 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221100056 → 20261221120056）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797825595,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "ts": 1797833075,
+  "text": "健康檢查：20261221140056（範圍 web，79969 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79969（與上次 79958 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79969 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221120056 → 20261221140056）\n\n全部正常"
  },
  {
   "job": "記憶審計",
