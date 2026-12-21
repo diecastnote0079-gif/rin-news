@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797858175,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "nightly reflection",
+  "ts": 1797867168,
+  "text": "今天更新了 3 個 skill，共寫入 4 條規則：\n\n- **anima-image**（3 條）：他要求「畫師風格的網頁」時，直接提供風格示範圖庫，而不是 Danbooru 原畫頁；他問「怎麼做到商業級」但沒有提到要賣時，先說明製作流程，不先講授權；Z-Image 真人與動畫線構圖搭配的規則原本已經寫過，所以沒有重複。\n- **hunting-cex**（2 條，位置在 references）：他提到 voucher 有變動時，我自己查 Gmail 對帳，不問他券號，也不改舊券金額；他問「高價稀有遊戲」時，以普通發行版為主，限定版另列。"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1797856555,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-21 12:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・WWE Smackdown vs Raw 2011（PS3: R3 ENG）　售RM80／回RM26"
+  "ts": 1797863755,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-21 14:04 UTC）\n\n<b>NEW 3 件</b>\n・Adventures of Elliot, The: The Millenium Tales（PS5: R3 CHI）　RM200／回RM100\n・Godzilla: Destroy All Monsters Melee Remastered（Switch 2: R3 ENG）　RM150／回RM75\n・Mario Tennis Ace（Switch 2: R3 CHI）　RM150／回RM75"
  },
  {
   "job": "cex 2h",
-  "ts": 1797854675,
-  "text": "健康檢查：20261221200056（範圍 web，80001 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80001（與上次 79992 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80001 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221180056 → 20261221200056）\n\n全部正常"
+  "ts": 1797861877,
+  "text": "健康檢查：20261221220057（範圍 web，80007 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80007（與上次 80001 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80007 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261221200056 → 20261221220057）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797858175,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1797795931,
   "text": "這輪 0 條落地、1 條丟掉。\n丟掉的那一條：建議把記憶中的「動漫 AniSee-V2、色圖 Qwen-Image2.1-Turbo」改成「動漫／色圖預設 anima-aesthetic-v1.1」；但查證後，skill 裡動漫線仍是 AniSee-V2，anima-aesthetic-v1.1 只是某個 batch 用過的模型，放進長期記憶會記錯，所以沒有寫入。\npending 已清空，處理過的檔案已移到 memory.archive。\n記憶佔用仍是 92%（2039/2200 字），這輪沒有動到記憶，所以沒有再合併條目。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797780931,
-  "text": "今天改了 **anima-image** 2 條：references/commercial-illustration.md 1 條、references/illustration-styles.md 1 條。"
  },
  {
   "job": "每週維修",
