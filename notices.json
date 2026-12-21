@@ -1,5 +1,20 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797825595,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797820555,
+  "text": "🎮 <b>CeX 遊戲</b>（12-21 02:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797818676,
+  "text": "健康檢查：20261221100056（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79957 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261221083008 → 20261221100056）\n\n全部正常"
+ },
+ {
   "job": "記憶審計",
   "ts": 1797814920,
   "text": "記憶審計出爐（只讀、沒動任何檔）⚙️\n\n**記憶水位**\n- MEMORY.md 92.7%（2039/2200）、USER.md 91.8%（1262/1375）⇒ 兩份都近上限，下次要加東西前得先合併，否則一寫就滿。\n\n**MEMORY.md 問題**\n1. 第 15 行「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30」——查無此任務：本機 cron 39 個都不是（只有 BD2 來說是 desktop 的 Windows 排程，現存只有 RinLG／RinRO／RinVG）。建議：問他要不要重掛，否則改成「~/AI/game-daily（YES-BD2，現無排程）」。\n2. 第 3 行「~/AI/tradein :8792」——目前 8792 沒在聽（server.py 預設 8792，屬按需啟動）。建議補「要用再起」，不然會被當常駐服務查不到。\n3. 第 1 行「Bitwarden 管密碼／API key」與 USER.md 第 7 行「帳號：Bitwarden 管密碼」重疊（一邊是操作路徑、一邊是他偏好）。建議保留兩邊但 USER 那句減成「Bitwarden 管密碼、2FA 不開；Shopee 走 FB」。\n\n**USER.md 問題**\n4. 第 31 行出圖標準尾句「人妖圖性徵畫小肉棒」與第 35 行「性癖：喜歡人妖，不喜歡男娘」可併成一條。\n\n**乾淨的部分**\n- 兩份記憶裡沒有 Letta、沒有 D:\\AI、沒有舊 cron id、沒有「Windows 是主機」這類殘留；主機／Tailscale Serve 四條／HA 8123／參考簿 8788 全部對得上實際狀態 ✓\n\n**reference/ops**\n5. host-map.md 已是遷移後權威，但仍有 6 份舊文件指 D:\\AI／Letta：local-hygiene.md、post-reset-install.md、memory-provider.md、subagent-team-design.md、lhdn-tax-history.md、coordinates.md（最後一份還把 Windows 排程 Rin CeX Daily 寫成現行）。建議：在 ops/MEMORY.md 索引幫這批標「歷史（2026-11-05 前）」，不必逐份改。\n6. 附帶：D:\\AI 在 desktop 上還在，所以那些路徑不是死路徑；但 desktop 有 3 個仍啟用的舊排程（RinLG／RinRO／RinVG 跑 D:\\AI\\listgame.ps1、ro.ps1、verify_games.ps1），host-map 的「已停用」清單沒列到它們。\n\n要動的話你點頭我再改，現在沒動任何檔 🚫✏️"
@@ -8,16 +23,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1797814814,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 55 件\n   最低在售 ¥53,300 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 70 件\n   最低在售 ¥36,400 → ¥36,000"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797814748,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797813308,
-  "text": "🎮 <b>CeX 遊戲</b>（12-21 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1797780931,
   "text": "今天改了 **anima-image** 2 條：references/commercial-illustration.md 1 條、references/illustration-styles.md 1 條。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797775428,
-  "text": "健康檢查：20261220220008（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79947 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220200007 → 20261220220008）\n\n全部正常"
  },
  {
   "job": "今日新聞",
