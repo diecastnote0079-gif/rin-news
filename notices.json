@@ -1,7 +1,27 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797884200,
+  "text": "寫了 4 條：The Curve／IPC 附近逛遊戲玩具店、Daiso 精油想蓋掉房間做完愛和汗味、剛買了 Transformers: War for Cybertron（Xbox 360）、看中特價 RM9 的 PSVR2 PC Adapter 但缺貨。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797883268,
+  "text": "DuckX3 維護跑完，兩部分都成功：清收件匣刪了 0 筆（36 筆全在保留範圍內，沒有 status=new 可清）；備份 `pb_data-20261222-040059.tar.gz` 116.4MB，內含 data.db ✓ 和 906 個 storage 檔案，舊備份刪了 1 份，現在留 14 份。沒有 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797882956,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-21T14:04:30Z\n • 本機最後一輪 5.9 小時前（20261221220057）\n • 決策日誌最後一筆 #60 是 2026-12-01（21 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797882382,
+  "text": "已清空記憶寫入佇列：處理了 2 筆，實際寫入 1 條，棄用 1 條。\n寫入：desktop-akpf18q 補上 RTX 3070 Ti 8GB（用 nvidia-smi 實測對過），並保留「練不了模型」。\n棄用：出圖偏好那筆（close-up 近景、動畫線畫風、不喜歡未來科幻風）與現有「網紅臉真人照片線」有衝突，我不確定那是他講的還是審查推的，先不動，你來判斷。\n記憶水位：91%（2,010／2,200），沒過 92% 不用合併；pending 資料夾已清空。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797869035,
+  "ts": 1797879895,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -53,26 +73,6 @@
   "job": "社群熱度",
   "ts": 1797809413,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4027▲ 1102💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3373▲ 697💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2871▲ 3836💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797797770,
-  "text": "寫了 2 條，主題是作息跟電費：你昨凌晨 1 點多才收手，早上 8:25 又開工，一整天在試生圖，到晚上 10 點多才停，中間 21:00 去洗澡；晚上問生圖與打遊戲哪個較耗電，在意電費，而我實測打遊戲耗電多得多。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797796820,
-  "text": "兩部分都成功：收件匣清掉 0 筆（剩 36 筆，7 天內與 status=new 全保留）；備份 `pb_data-20261221-040010.tar.gz`，117MB，內含 data.db 與 1362 個 storage 檔案，備份共 14 份。無 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797796506,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-20T14:03:41Z\n • 本機最後一輪 5.9 小時前（20261220220008）\n • 決策日誌最後一筆 #60 是 2026-12-01（20 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797795931,
-  "text": "這輪 0 條落地、1 條丟掉。\n丟掉的那一條：建議把記憶中的「動漫 AniSee-V2、色圖 Qwen-Image2.1-Turbo」改成「動漫／色圖預設 anima-aesthetic-v1.1」；但查證後，skill 裡動漫線仍是 AniSee-V2，anima-aesthetic-v1.1 只是某個 batch 用過的模型，放進長期記憶會記錯，所以沒有寫入。\npending 已清空，處理過的檔案已移到 memory.archive。\n記憶佔用仍是 92%（2039/2200 字），這輪沒有動到記憶，所以沒有再合併條目。"
  },
  {
   "job": "每週維修",
