@@ -1,13 +1,43 @@
 [
  {
-  "job": "社群熱度",
-  "ts": 1797809413,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4027▲ 1102💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3373▲ 697💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2871▲ 3836💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+  "job": "記憶審計",
+  "ts": 1797814920,
+  "text": "記憶審計出爐（只讀、沒動任何檔）⚙️\n\n**記憶水位**\n- MEMORY.md 92.7%（2039/2200）、USER.md 91.8%（1262/1375）⇒ 兩份都近上限，下次要加東西前得先合併，否則一寫就滿。\n\n**MEMORY.md 問題**\n1. 第 15 行「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30」——查無此任務：本機 cron 39 個都不是（只有 BD2 來說是 desktop 的 Windows 排程，現存只有 RinLG／RinRO／RinVG）。建議：問他要不要重掛，否則改成「~/AI/game-daily（YES-BD2，現無排程）」。\n2. 第 3 行「~/AI/tradein :8792」——目前 8792 沒在聽（server.py 預設 8792，屬按需啟動）。建議補「要用再起」，不然會被當常駐服務查不到。\n3. 第 1 行「Bitwarden 管密碼／API key」與 USER.md 第 7 行「帳號：Bitwarden 管密碼」重疊（一邊是操作路徑、一邊是他偏好）。建議保留兩邊但 USER 那句減成「Bitwarden 管密碼、2FA 不開；Shopee 走 FB」。\n\n**USER.md 問題**\n4. 第 31 行出圖標準尾句「人妖圖性徵畫小肉棒」與第 35 行「性癖：喜歡人妖，不喜歡男娘」可併成一條。\n\n**乾淨的部分**\n- 兩份記憶裡沒有 Letta、沒有 D:\\AI、沒有舊 cron id、沒有「Windows 是主機」這類殘留；主機／Tailscale Serve 四條／HA 8123／參考簿 8788 全部對得上實際狀態 ✓\n\n**reference/ops**\n5. host-map.md 已是遷移後權威，但仍有 6 份舊文件指 D:\\AI／Letta：local-hygiene.md、post-reset-install.md、memory-provider.md、subagent-team-design.md、lhdn-tax-history.md、coordinates.md（最後一份還把 Windows 排程 Rin CeX Daily 寫成現行）。建議：在 ops/MEMORY.md 索引幫這批標「歷史（2026-11-05 前）」，不必逐份改。\n6. 附帶：D:\\AI 在 desktop 上還在，所以那些路徑不是死路徑；但 desktop 有 3 個仍啟用的舊排程（RinLG／RinRO／RinVG 跑 D:\\AI\\listgame.ps1、ro.ps1、verify_games.ps1），host-map 的「已停用」清單沒列到它們。\n\n要動的話你點頭我再改，現在沒動任何檔 🚫✏️"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797814814,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 55 件\n   最低在售 ¥53,300 → ¥53,900\n📈 3rd Anniversary Set — CHINA\n   在售 71 → 70 件\n   最低在售 ¥36,400 → ¥36,000"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1797803886,
+  "ts": 1797814748,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797813308,
+  "text": "🎮 <b>CeX 遊戲</b>（12-21 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797813228,
+  "text": "健康檢查：20261221083008（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79957 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261220220008 → 20261221083008）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1797811809,
+  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.0.8，約 1 分鐘：cron 可選錯開開始時間、session 搜尋同續接壓縮對話變快，你排程一多就有感。\n・開 Hávamál 網頁編輯器解一題，約 10 分鐘、免安裝：用冰島頭韻詩寫程式，過癮。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797811266,
+  "text": "AI 工具＋新奇專案日報｜12/21（一）(￣▽￣)\n\n⚡ 建議動手\n・`hermes update` 升到 v1.0.8，約 1 分鐘：cron 可選錯開開始時間、session 搜尋同續接壓縮對話變快，你排程一多就有感。\n・開 Hávamál 網頁編輯器解一題，約 10 分鐘、免安裝：用冰島頭韻詩寫程式，過癮。\n\n【第一節｜AI 工具】\n1) Hermes Agent v1.0.8（12/19 出）\n一句話：一次滾合 416 個 PR 的穩定版，官方筆記寫明加了排程錯開開始時間、webhook 一次排多事件、shell hook 可喚醒閒置 session，串流／搜尋／續接提速。\n對我們：cron 錯開對你一堆排程最實用；完整整理版會隨 v1.1.0 才出。\n結論：值得升（見上）。\n\n2) 免費模型＋本週新開源模型\n一句話：OpenRouter 免費列仍由 Muse Ember 1.1（free）帶頭；LocalLLaMA 這週的話題是 Meta Muse Glimmer 1.5 30B、Nemotron Cascade 3 30B-A3B、Mistral NemoChonk 95B A7B。\n對我們：全是 30B 級以上，3070 Ti 8GB 跑不動，主線模型又固定不換。\n結論：觀察就好。\n\n3) OpenCode v2.6.6（12/20）\n一句話：Web 同遠端 server 可跑實驗性 GUI 插件、sidebar 可摺疊整理、Media 面板無限捲動。\n對我們：我們只用 opencode-go 當模型端，不用它的桌面 App，這些碰不到。\n結論：觀察就好。\n\n【第二節｜🔧 新奇專案】\n・Hávamál（github.com/joisig/havamal）\n是什麼：用冰島頭韻詩寫的 stack 程式語言，只有押到頭韻的字才算程式碼，其餘都是裝飾。\n有趣：為 Advent of Code 硬做出來的謎題語言，程式要合詩律，瀏覽器內就能寫能跑。\n\n・CSVM（github.com/Laeresh/CSVM）\n是什麼：2000 年《Crimson Skies》的開源重製引擎，讀你自己的遊戲檔就能玩，還有 OpenXR 座艙 VR。\n有趣：逆向出的 48 頁檔案格式文件全公開，連 AI 協助的部分都逐條標明。\n\n・Hokkaido（github.com/pavelgajdo/Hokkaido）\n是什麼：Android 上的 Switch 2 實驗模擬器，除了一般模擬還多一個 Banana Native 引擎，把遊戲碼改寫成手機原生跑。\n有趣：同一個 app 兩種引擎逐遊戲切換，專打 Exynos 手機的 Xclipse GPU。"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797809413,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4027▲ 1102💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3373▲ 697💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2871▲ 3836💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -35,11 +65,6 @@
   "text": "今天改了 **anima-image** 2 條：references/commercial-illustration.md 1 條、references/illustration-styles.md 1 條。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797777308,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-20 14:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・FIFA 15（PS4: R3 ENG）　售RM25／回RM6\n・Iron Man VR (PSVR)（PS4: R2 ENG）　售RM40／回RM13\n・Sebastien Loeb Rally EVO（PS4: R2 ENG）　售RM50／回RM25"
- },
- {
   "job": "cex 2h",
   "ts": 1797775428,
   "text": "健康檢查：20261220220008（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79947 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261220200007 → 20261220220008）\n\n全部正常"
@@ -50,26 +75,6 @@
   "text": "📰 今天值得看的\n・《酒鬼女神》賣破 300 萬，官方不出付費 DLC，只考慮免費更新\n・航海王 30 週年劇場版《GOD VALLEY》2027 年 8 月日本上映\n・航海王童年造型的 G.E.M. 公仔共八款，PB 抽選開賣\n・美國再將 9 家馬國公司列入黑名單，禁止購買 NVIDIA 晶片\n・《家庭教師 REBORN!》隔 16 年宣布全新動畫\n・Anthropic 禁止下一代 Claude Opus 用於預訓練研究，防止 AI 失控\n・OpenAI 宣稱證明 BSD 猜想，千禧年難題仍需數學界驗證\n\n🔥 今天在討論\n泰國 BL／GL 的見面會與新劇話題很熱：Film×Lunar 在 KL、Junior Mark 澳門場、I Will Always Save You 剛出新一集；本地同時進行 Comic Fiesta 2026，hololive 也上了熱搜。\n\ndigest.json 已寫到 /home/rin/AI/news/digest.json。"
  },
  {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797728413,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 56 → 54 件\n   最低在售 ¥53,000 → ¥53,300"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797726826,
-  "text": "健康檢查：20261220083007（範圍 web，79904 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79904（與上次 79903 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79904 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261219220007 → 20261220083007）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797725409,
-  "text": "今天沒有要動的"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797724894,
-  "text": "AI 工具＋新奇專案日報｜12月20日（日）\n【⚡ 建議動手】\n今天沒有要動的 (´･ω･`)\n【第一節｜AI 工具】\n1. Sellee（carousell/sellee，官方開源）— 本機跑的賣場 agent：在 Telegram 傳照片和描述就幫你上架 Carousell、FB Marketplace，也會自己回覆買家、談價錢，有問題才找你決定。\n對我們：適合我們的出貨流程，但必須搭配 Claude Code 執行，等於還要另外準備 Claude 額度；而且會由它自動和買家談價。\n結論：觀察就好 — 高價商品不放心讓它自己談價。\n2. Hermes Agent v1.0.7（12/18）— 彙總 v1.0.6 之後的 148 個 PR，是 patch 版本；官方表示完整說明要等 v1.1.0。\n對我們：這批改動以桌面版為主（輸入框用 ghost text 建議下一句、開啟 chat 與切換 session 變快、Inkling 2 Mini 可作為 16GB GPU 的本地 runtime 選項）。\n結論：觀察就好 — 我們用 Linux CLI 和 cron，對這批改動沒有感覺。\n3. OpenCode v2.6.4（12/18）— session 側欄重新回歸、Web 版支援 Safari；核心改動是將過長的 tool output 從中間截斷，只保留開頭和結尾。\n對我們：我們把 opencode-go 當成 provider 用，不是把 opencode 當 client 用。\n結論：觀察就好。\n4. Meta Muse Glimmer 1.5（12/18，Apache 2.0）— 30B dense 多模態開源模型，主打在單張顯示卡上執行 agent，量化後權重約 22GB。\n對我們：官方門檻是 32GB RAM 或一張大顯存的單卡。\n結論：不用管 — 3070 Ti 的 8GB 顯存跑不動。\n【第二節｜🔧 新奇專案】\n1. gta4-reversed（github.com/master4824/gta4-reversed）— 用 C++20 以 clean-room 方式重寫 GTA IV 引擎，再透過 .asi 注入實際的 GTAIV.exe，在遊戲運行期間逐個換掉函數，不改動原檔。\n有趣：目標是 43,742 個函數，公開報導稱已 hook 其中 4,548 個（約 10%）；「一邊玩遊戲、一邊換掉引擎函數」的玩法很少見。\n2. WikiTV（television.wiki，程式碼在 reactor-team/reactor-cookbook 的 examples/wikitv）— 打開任何維基條目並按 ▶ Watch，AI 會當場寫劇本，再用即時影片模型邊生成、邊播放，共有 22 種節目風格。\n有趣：普通的維基條目會變成一集有畫有聲的劇"
- },
- {
   "job": "每週維修",
   "ts": 1797710450,
   "text": "🔧 每週維修\n・🧹 清掉 1162 MB（cache 122 項、cron 紀錄 104 份）\n・⬆️ Hermes 落後 4 天（2031 個 commit；未升級，等你點頭）\n・📦 系統有 58 個套件可升級"
@@ -78,10 +83,5 @@
   "job": "go renew monthly",
   "ts": 1797480020,
   "text": "阿夜，月結提醒 ⏰\n\n**OpenCode Go 今晚 01:13 重設**（距離現在還有 13 小時 13 分）\n- 沒綁信用卡，**要你自己手動續訂**\n- 月度剩 **10%**（已用 90%）\n- 週度剩 31%（12-21 08:00 重設）\n- Rolling 100%（30 分鐘後重設）\n\n（´･ω･`）今天到凌晨只剩一成額度了，大工程別現在開，等 01:13 後再跑比較省。"
- },
- {
-  "job": "記憶審計",
-  "ts": 1797210130,
-  "text": "**記憶審計 2026-12-14 09:00（只讀，未改任何檔）**\n\n【MEMORY.md】96%（2113/2200，剩 87 字）\n- 「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30 可跑」→ jobs.json 39 支排程中查無此支 ⇒ 刪排程名，改寫「game-daily 手動可跑」\n- 「通知只留 Carousell」→ carousell-videogame-watch 已停用，反而 snkrdunk-watch／samsung-watch 還開著 ⇒ 改成現況，兩支留不留順便定\n- 「動手前先讀」寫了兩次（第 1 條 decisions.md、第 9 條 skill）⇒ 合併成一句\n- Tailscale IP（100.79.35.48／100.115.218.116 實測仍正確）與 host-map「用名字不用 IP」重複 ⇒ 只留主機名\n- 「cex-demo-b.html 別混」實際檔在 `~/AI/portal/`，不在 `portal/cex/` ⇒ 路徑寫明\n\n【USER.md】99%（1357/1375，剩 18 字）⇒ 已無寫入空間，下次要寫必先下沉\n- 「連結先看再回應，別說做過了」≈「討厭被重複問，先查記錄再開口」⇒ 合併一條\n- 「資料更新要即時或按需，不要每日排程」與現有 39 支排程（多在每日跑）有張力 ⇒ 改成「資訊類不每日推」較準\n\n【沒問題】兩份記憶都查不到 Letta／D:\\AI／舊 cron job id／Windows gateway ⇒ 這四類乾淨。\n\n【ops/ 指舊路徑】\n- toolchain.md：`cd /d/AI`、`~/AI/anima\\`、ComfyUI `127.0.0.1:8188`（本機無 ComfyUI、8188 不通），卻被記憶當「工具地圖」⇒ 重寫成 rin-box 現況，Windows 側丟給 host-map\n- gate-framework.md：指向 `~/.letta/mods/`（目錄已不存在）、CDP Thorium 9224（現用 Brave 9225）⇒ 改指 agent-gates.md 或歸 attic\n- coordinates.md（`D:\\AI\\stock-app`＋REPLAY Pages 舊座標）、d-drive-inventory.md（10-25 的 D 槽清單）⇒ 兩份搬 attic\n- post-reset-install.md：`GIll@100.65.232.92` ⇒ 該節點 offline 38 天、機器已改名 akpf18q，改主機名或標歷史\n- models-inventory.md：`D:\\AI\\ComfyUI` 是遠端機、host-map 已界定 ⇒ 只補一行「路徑在 Windows 側」\n- op"
  }
 ]
