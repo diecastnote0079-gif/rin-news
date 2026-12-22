@@ -1,23 +1,23 @@
 [
  {
-  "job": "cex 2h",
-  "ts": 1797905073,
-  "text": "健康檢查：20261222100055（範圍 web，80007 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80007（與上次 80007 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80007 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261222083056 → 20261222100055）\n\n全部正常"
+  "job": "gadgetbridge to ha",
+  "ts": 1797912476,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1797901615,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "cex 2h",
+  "ts": 1797912274,
+  "text": "健康檢查：20261222120056（範圍 web，80013 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80013（與上次 80007 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80013 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222100055 → 20261222120056）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797906955,
+  "text": "🎮 <b>CeX 遊戲</b>（12-22 02:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "SNKRDUNK 卡價",
   "ts": 1797901262,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 54 件\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 69 件"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797899755,
-  "text": "🎮 <b>CeX 遊戲</b>（12-22 00:34 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
