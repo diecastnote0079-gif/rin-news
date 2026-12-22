@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026-12-21T20:01:38+08:00",
+  "date": "2026-12-22",
+  "updated": "2026-12-22T20:00:00+08:00",
   "items": [
     {
-      "text": "GTA6 上市一個月，只有約 11% 玩家打通主線",
-      "link": "https://www.4gamers.com.tw/news/detail/84124/gta-6-completion-rate-hits-just-10-one-month-after-launch",
-      "source": "4Gamers",
-      "ts": 1797843266
+      "text": "Anthropic 推 Claude Opus／Sonnet 5.6，免費版也換新模型",
+      "link": "https://cyberq.tw/2026/12/22/anthropic-releases-opus-56-and-sonnet-56/",
+      "source": "CyberQ",
+      "ts": 1797898800
     },
     {
-      "text": "Keychron 官網下載被換成惡意程式，12 月初載過的工具要當心",
-      "link": "https://www.4gamers.com.tw/news/detail/84120/keychron-software-tool-swap-with-maleware",
-      "source": "4Gamers",
-      "ts": 1797826261
+      "text": "OpenAI 同晚丟 GPT-Ada，號稱超強但一般人用不上",
+      "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "愛范兒",
+      "ts": 1797871556
     },
     {
-      "text": "Anthropic 認了偷降智，開源圈自訂新授權反制，AI 圈大炎上",
-      "link": "https://www.kocpc.com.tw/archives/708067",
-      "source": "電腦王阿達",
-      "ts": 1797837750
+      "text": "Meta 讓 AI 助理互相加好友、代你喬時間",
+      "link": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
+      "source": "INSIDE",
+      "ts": 1797914940
     },
     {
-      "text": "Google 開源 SpannerCG，AI agent 寫程式 token 最多省一半",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aRGp2RlFlVGEwbHF2c2xsd0hnVVZjNFN4U0IwVGkwWlp5QUdHZkZULVBHVlUydDM0aGFwZWNneENZZnJZalBEZW1wZHZrZw?oc=5",
-      "source": "iThome",
-      "ts": 1797828667
-    },
-    {
-      "text": "《尼爾：自動人形》2B 出 1/6 可動人偶，散熱裙可拆",
-      "link": "https://hobby.dengeki.com/news/3275636/",
-      "source": "電撃Hobby",
-      "ts": 1797836400
-    },
-    {
-      "text": "ASUS V700 mini 塔機進大馬，搭 Ryzen AI 處理器，RM5,099 起",
-      "link": "https://www.lowyat.net/2026/411994/asus-launches-v700-mini-tower-in-malaysia-starts-at-rm5099/",
+      "text": "Gigabyte 把 RTX 3070 Ti 重新拿來生產",
+      "link": "https://www.lowyat.net/2026/412117/gigabyte-begins-reproduction-of-nvidia-rtx-3070-ti-graphics-cards/",
       "source": "Lowyat",
-      "ts": 1797824247
+      "ts": 1797934706
     },
     {
-      "text": "EGS 聖誕限免《Graveyard Keeper》，今天領了永久留",
-      "link": "https://www.4gamers.com.tw/news/detail/84119/epic-games-store-holiday-giveaway-graveyard-keeper-is-free-to-claim-for-24-hours",
-      "source": "4Gamers",
-      "ts": 1797784773
+      "text": "GTA 6 開賣一個月，只有 11% 玩家打完主線",
+      "link": "https://unwire.hk/2026/12/22/gta-6-story-completion-ps5-xbox/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-story-completion-ps5-xbox",
+      "source": "Unwire HK",
+      "ts": 1797926080
+    },
+    {
+      "text": "PlayStation 辦實體片分享被罵翻，火速刪文",
+      "link": "https://game.udn.com/game/story/122089/9954983",
+      "source": "udn 遊戲角落",
+      "ts": 1797928174
+    },
+    {
+      "text": "《NIKKE》エレグ 1/4 大比例模型開訂",
+      "link": "https://hobby.dengeki.com/news/3277692/",
+      "source": "電撃Hobby",
+      "ts": 1797931800
     }
   ],
-  "discussion": "泰國 BL／GL 圈在刷 TeeTee 畢業應援同幾個新企劃（FortPeat、LenaMiu 都有），本地政治是 Anwar 內閣、Zahid 一輪嘴，順帶聖誕與阿仙奴。"
+  "discussion": "馬來西亞 X 上本地政治佔了大半（UMNO、Zahid、Anwar、內閣與元首），同時一堆人在追泰劇和泰 BL 新企劃，韓團偶像（太妍、Hyunjin）和冬至／聖誕也刷得很大，Claude 5.6 順手上了熱搜。"
 }
