@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T08:54:16+08:00",
+ "updated": "2026-12-22T10:56:20+08:00",
  "count": 167,
  "items": [
+  {
+   "cat": "game",
+   "title": "日清先向粉絲道歉！《人機迷網》黛安娜迷肉杯麵裝",
+   "note": "CAPCOM 把日清杯麵直接做成遊戲服裝，黛安娜頭頂謎肉，日清官方帳號先發文致歉。",
+   "source": "4Gamers",
+   "ts": 1797906015,
+   "added": "2026-12-22T10:56:20+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Valve 退回第三方試玩活動提案，Steam 新品節 2027 開天窗",
+   "note": "2027 年 2 月 Steam 新品節停辦後，廠商申請同時段自辦試玩活動也被 Valve 更新規定擋掉。",
+   "source": "4Gamers",
+   "ts": 1797904858,
+   "added": "2026-12-22T10:56:20+08:00"
+  },
   {
    "cat": "game",
    "title": "《Saturday AM: Battle Manga》追加 PS5 版，2027 年推出",
@@ -1321,22 +1337,6 @@
    "source": "udn 遊戲角落",
    "ts": 1797303979,
    "added": "2026-12-15T12:18:21+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "超任 Nintendo Classics 新增 Dragon View、Mr. Nutz、Umihara Kawase",
-   "note": "三款超任舊作即日起加入 Nintendo Classics 的超任遊戲庫。",
-   "source": "Gematsu",
-   "ts": 1797296904,
-   "added": "2026-12-15T10:14:55+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Android 18 藍牙音質升級：SBC 雙通道模式逼近 aptX HD",
-   "note": "Android 18 導入 SBC 雙通道模式，只有 SBC 的舊藍牙耳機／喇叭音質可以明顯拉近 aptX HD。",
-   "source": "電腦王阿達",
-   "ts": 1797296666,
-   "added": "2026-12-15T10:14:55+08:00"
   }
  ]
 }
