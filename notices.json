@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1797977636,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1797970600,
   "text": "昨晚寫了 3 條：傍晚在 Bukit Tinggi LRT 站一帶想吃肉骨茶，嫌走路太遠鬧脾氣說「餓死算了」，但仍堅持只要肉骨茶；下午找遊戲店，問過 AEON Bukit Tinggi、Bukit Raja、Shaw Centrepoint 和 LRT3 沿線；問真正含可可脂的巧克力要多少錢，以及超市能買到哪些。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1797968786,
   "text": "這次佇列裡只有 1 筆，內容是建議為「生圖偏好」那段記憶做 patch，我把它丟了：\n- 內容是「close-up 近景、衣服細節＋配飾要足、不喜歡未來科幻風」，這部分已經記在 anima-image skill 裡，補進記憶只會重複，而且會擠壓記憶容量，所以沒寫入。\n- 這 1 筆已移到 `memory.archive/`；sweep 腳本跑完，rc=0，佇列已空。\n\n現在記憶用量：USER 1295／1375（94%）、MEMORY 2108／2200（95%），沒有新增，也不需要合併。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797966775,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
