@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T04:46:25+08:00",
- "count": 166,
+ "updated": "2026-12-22T08:54:16+08:00",
+ "count": 167,
  "items": [
   {
    "cat": "game",
@@ -9,6 +9,14 @@
    "source": "Gematsu",
    "ts": 1797881408,
    "added": "2026-12-22T04:46:25+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "MSI推GA102晶片版RTX 3070 Ti顯卡",
+   "note": "NVIDIA 重新供貨 3070 Ti，微星新版 VENTUS 3X PLUS 換成 GA102（3080 那顆）晶片，跟原版 GA104 不同",
+   "source": "4Gamers",
+   "ts": 1797879600,
+   "added": "2026-12-22T08:54:16+08:00"
   },
   {
    "cat": "game",
