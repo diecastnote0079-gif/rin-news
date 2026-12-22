@@ -1,7 +1,27 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1797970600,
+  "text": "昨晚寫了 3 條：傍晚在 Bukit Tinggi LRT 站一帶想吃肉骨茶，嫌走路太遠鬧脾氣說「餓死算了」，但仍堅持只要肉骨茶；下午找遊戲店，問過 AEON Bukit Tinggi、Bukit Raja、Shaw Centrepoint 和 LRT3 沿線；問真正含可可脂的巧克力要多少錢，以及超市能買到哪些。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1797969672,
+  "text": "清理完成：移除 0 筆，收件匣剩 36 筆；備份 `pb_data-20261223-040100.tar.gz` 117MB，裡頭有 data.db 與 906 個 storage 檔，舊備份已汰換（現存 14 份），無 FAILED。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1797969356,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-22T14:04:27Z\n • 本機最後一輪 5.9 小時前（20261222220056）\n • 決策日誌最後一筆 #60 是 2026-12-01（22 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1797968786,
+  "text": "這次佇列裡只有 1 筆，內容是建議為「生圖偏好」那段記憶做 patch，我把它丟了：\n- 內容是「close-up 近景、衣服細節＋配飾要足、不喜歡未來科幻風」，這部分已經記在 anima-image skill 裡，補進記憶只會重複，而且會擠壓記憶容量，所以沒寫入。\n- 這 1 筆已移到 `memory.archive/`；sweep 腳本跑完，rc=0，佇列已空。\n\n現在記憶用量：USER 1295／1375（94%）、MEMORY 2108／2200（95%），沒有新增，也不需要合併。"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1797955915,
+  "ts": 1797966775,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1797895859,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4034▲ 1110💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3393▲ 703💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2928▲ 962💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797884200,
-  "text": "寫了 4 條：The Curve／IPC 附近逛遊戲玩具店、Daiso 精油想蓋掉房間做完愛和汗味、剛買了 Transformers: War for Cybertron（Xbox 360）、看中特價 RM9 的 PSVR2 PC Adapter 但缺貨。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797883268,
-  "text": "DuckX3 維護跑完，兩部分都成功：清收件匣刪了 0 筆（36 筆全在保留範圍內，沒有 status=new 可清）；備份 `pb_data-20261222-040059.tar.gz` 116.4MB，內含 data.db ✓ 和 906 個 storage 檔案，舊備份刪了 1 份，現在留 14 份。沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797882956,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-21T14:04:30Z\n • 本機最後一輪 5.9 小時前（20261221220057）\n • 決策日誌最後一筆 #60 是 2026-12-01（21 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797882382,
-  "text": "已清空記憶寫入佇列：處理了 2 筆，實際寫入 1 條，棄用 1 條。\n寫入：desktop-akpf18q 補上 RTX 3070 Ti 8GB（用 nvidia-smi 實測對過），並保留「練不了模型」。\n棄用：出圖偏好那筆（close-up 近景、動畫線畫風、不喜歡未來科幻風）與現有「網紅臉真人照片線」有衝突，我不確定那是他講的還是審查推的，先不動，你來判斷。\n記憶水位：91%（2,010／2,200），沒過 92% 不用合併；pending 資料夾已清空。"
  },
  {
   "job": "記憶審計",
