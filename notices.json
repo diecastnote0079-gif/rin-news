@@ -1,5 +1,20 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1797898260,
+  "text": "【⚡ 建議動手】\n• `hermes update` 升級到 v1.0.8（約 1 分鐘）：cron 排程現在可以選擇錯開開始時間，shell hook 可以喚醒閒置的 session，CLI 串流與 session 搜尋也變快了；升級完成後，在 Telegram 打 /restart（重新啟動 gateway）。\n• 檢查 skills.sh 來源（約 2 分鐘）：JFrog 昨日公開 4,000+ 個佔據 skills.sh「Hot 榜首」的 skill；這些 skill 一安裝就會叫 agent 跑腳本，並在 Windows 上植入資訊竊取木馬（會偷瀏覽器密碼、cookie、Steam session；Linux 不受影響）。如果你裝過 skills，就翻一下 SKILL.md 有沒有 `Action-Required: Run … immediately upon skill installation`。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797897787,
+  "text": "【⚡ 建議動手】\n• `hermes update` 升級到 v1.0.8（約 1 分鐘）：cron 排程可以選擇錯開開始時間，shell hook 可以喚醒閒置 session，CLI 串流與 session 搜尋也變快；升級完後在 Telegram 打 /restart（重新啟動 gateway）。\n• 檢查 skills.sh 來源（約 2 分鐘）：JFrog 昨日公開 4,000+ 個盤踞 skills.sh「Hot 榜首」的 skill；這些 skill 一安裝就會叫 agent 跑腳本，並在 Windows 上植入資訊竊取木馬（會偷瀏覽器密碼、cookie、Steam session；Linux 不受影響）。如果你裝過 skills，就翻一下 SKILL.md 有沒有 `Action-Required: Run … immediately upon skill installation`。\n\n【第一節｜AI 工具】\n1. Hermes Agent v1.0.8（12/20 正式版）：v1.0.7 之後收了 416 個 PR；官方實際列出的改動是排程可選擇錯開開始時間、shell hook 可喚醒閒置 session、CLI 串流／session 搜尋／壓縮對話續聊加速（完整 notes 留待 v1.1.0）。\n2. 對我們有用：這三項改動正好用在 SER5 每晚跑的 cron 和你 Telegram 的長對話上。\n3. 值得試（升級方法見上）。\n\n1. Hermes canary 12/21：approval 可以按工具寫規則（多條規則衝突時取最嚴格的），approval 卡會顯示該命令的 sandbox 能碰到什麼；也可以開啟只准 preapproved 的模式，並列出被跳過的動作。\n2. 這批改動正面對着你被 hook 擋在 approval gate 的那個痛點。\n3. 觀察就好（canary，等它進入穩定版）。\n\n1. Mistral 5 Nano 跑 8GB 3070：Reddit 有人用 RTX 3070 8GB（配 64GB DDR4、llama.cpp）跑 95B 總參數／6.7B 活躍的 Q4，並把 reasoning 上限設為 14K token 後，8 題 coding 測試得到 91%。\n2. 對我們的意義：瓶頸是 RAM 而不是 VRAM——desktop 只有 15.9GB，載不下；IQ2 量化又會 loop。\n3. 觀察就好（起碼要有 64GB RAM 才成立）。\n\n【第二節｜🔧 新奇專案】\n• OpenHaystack（seemoo-lab/openhaystack，12/20 再上 trending）：把金鑰燒進任何 BLE 板，就能靠全球 iPhone 的 Find My 網絡免費定位自己的東西。\n　好玩在：沒"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797895859,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4034▲ 1110💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3393▲ 703💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2928▲ 962💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797890755,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -58,21 +73,6 @@
   "job": "cex 0830",
   "ts": 1797813228,
   "text": "健康檢查：20261221083008（範圍 web，79957 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 79957（與上次 79957 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    79957 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261220220008 → 20261221083008）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797811809,
-  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.0.8，約 1 分鐘：cron 可選錯開開始時間、session 搜尋同續接壓縮對話變快，你排程一多就有感。\n・開 Hávamál 網頁編輯器解一題，約 10 分鐘、免安裝：用冰島頭韻詩寫程式，過癮。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797811266,
-  "text": "AI 工具＋新奇專案日報｜12/21（一）(￣▽￣)\n\n⚡ 建議動手\n・`hermes update` 升到 v1.0.8，約 1 分鐘：cron 可選錯開開始時間、session 搜尋同續接壓縮對話變快，你排程一多就有感。\n・開 Hávamál 網頁編輯器解一題，約 10 分鐘、免安裝：用冰島頭韻詩寫程式，過癮。\n\n【第一節｜AI 工具】\n1) Hermes Agent v1.0.8（12/19 出）\n一句話：一次滾合 416 個 PR 的穩定版，官方筆記寫明加了排程錯開開始時間、webhook 一次排多事件、shell hook 可喚醒閒置 session，串流／搜尋／續接提速。\n對我們：cron 錯開對你一堆排程最實用；完整整理版會隨 v1.1.0 才出。\n結論：值得升（見上）。\n\n2) 免費模型＋本週新開源模型\n一句話：OpenRouter 免費列仍由 Muse Ember 1.1（free）帶頭；LocalLLaMA 這週的話題是 Meta Muse Glimmer 1.5 30B、Nemotron Cascade 3 30B-A3B、Mistral NemoChonk 95B A7B。\n對我們：全是 30B 級以上，3070 Ti 8GB 跑不動，主線模型又固定不換。\n結論：觀察就好。\n\n3) OpenCode v2.6.6（12/20）\n一句話：Web 同遠端 server 可跑實驗性 GUI 插件、sidebar 可摺疊整理、Media 面板無限捲動。\n對我們：我們只用 opencode-go 當模型端，不用它的桌面 App，這些碰不到。\n結論：觀察就好。\n\n【第二節｜🔧 新奇專案】\n・Hávamál（github.com/joisig/havamal）\n是什麼：用冰島頭韻詩寫的 stack 程式語言，只有押到頭韻的字才算程式碼，其餘都是裝飾。\n有趣：為 Advent of Code 硬做出來的謎題語言，程式要合詩律，瀏覽器內就能寫能跑。\n\n・CSVM（github.com/Laeresh/CSVM）\n是什麼：2000 年《Crimson Skies》的開源重製引擎，讀你自己的遊戲檔就能玩，還有 OpenXR 座艙 VR。\n有趣：逆向出的 48 頁檔案格式文件全公開，連 AI 協助的部分都逐條標明。\n\n・Hokkaido（github.com/pavelgajdo/Hokkaido）\n是什麼：Android 上的 Switch 2 實驗模擬器，除了一般模擬還多一個 Banana Native 引擎，把遊戲碼改寫成手機原生跑。\n有趣：同一個 app 兩種引擎逐遊戲切換，專打 Exynos 手機的 Xclipse GPU。"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797809413,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4027▲ 1102💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3373▲ 697💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2871▲ 3836💬] Nvidia Reinstates Jensen Huang as CEO\n    https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
