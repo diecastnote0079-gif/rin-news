@@ -1,23 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1797941073,
-  "text": "健康檢查：20261222200056（範圍 web，80067 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80067（與上次 80053 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80067 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222180056 → 20261222200056）\n\n全部正常"
+  "ts": 1797948274,
+  "text": "健康檢查：20261222220056（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80067 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222200056 → 20261222220056）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797945055,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1797942955,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-22 12:04 UTC）\n\n<b>NEW 2 件</b>\n・Digimon Story: Time Stranger（PS5: R2 ENG）　RM150／回RM75\n・Tiny Troopers: Global Ops（Switch: R3 ENG）　RM110／回RM55\n\n<b>RESTOCK 其餘 1 件</b>\n・El Shaddai: Ascension of the Metatron HD Remaster（Switch: R2 ENG）　售RM50／回RM25"
  },
  {
   "job": "今日新聞",
   "ts": 1797940892,
   "text": "📰 今天值得看的\n・Anthropic 推 Claude Opus／Sonnet 5.6，免費版也換新模型\n・OpenAI 同晚丟 GPT-Ada，號稱超強但一般人用不上\n・Meta 讓 AI 助理互相加好友、代你喬時間\n・Gigabyte 把 RTX 3070 Ti 重新拿來生產\n・GTA 6 開賣一個月，只有 11% 玩家打完主線\n・PlayStation 辦實體片分享被罵翻，火速刪文\n・《NIKKE》エレグ 1/4 比例模型開放訂購\n\n🔥 今天在討論\n馬來西亞 X 上本地政治佔大部分（UMNO、Zahid、Anwar、內閣與元首），同時很多人在追泰劇和泰 BL 的新企劃；韓國團體偶像（太妍、Hyunjin）和冬至、聖誕也很熱門，Claude 5.6 也登上熱搜。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1797935755,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-22 10:04 UTC）\n\n<b>NEW 2 件</b>\n・In Stars And Time（PS5: R2 ENG）　RM120／回RM60\n・SpongeBob SquarePants: The Patrick Star Game（PS4: R2 ENG）　RM110／回RM55\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Atelier Ryza: Secret Trilogy Delux Pack（Switch: R3 ENG）　售RM460／回RM230\n\n<b>RESTOCK 其餘 1 件</b>\n・Very Very Valet（Switch: R2 ENG）　售RM70／回RM35"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797934195,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
