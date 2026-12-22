@@ -1,18 +1,23 @@
 [
  {
-  "job": "cex 2h",
-  "ts": 1797948274,
-  "text": "健康檢查：20261222220056（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80067 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222200056 → 20261222220056）\n\n全部正常"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1797945055,
+  "ts": 1797955915,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "nightly reflection",
+  "ts": 1797953581,
+  "text": "我改過 `maps` skill 的 Pitfalls 段落，新增 3 條規則，而且沒有建立新 skill：\n\n1. 「附近」或「走路能到」的標準是步行不超過 10 分鐘（約 800 公尺）；超過這個範圍的店家，要另外列出步行幾分鐘、說明要搭車，不能跟其他店家混在一起說「走路能到」。\n2. 沒拿到座標，就不能寫出距離：Nominatim 回傳 `None` 時，不准寫「約 1–1.5 km」來估算；改用 OSRM walking 實測，量不出來就寫「量不到」。\n3. 不要臨時自己手寫 urllib 呼叫 Overpass，要用 `maps_client.py`；即使 HTTP 狀態是 200，內容也可能是錯誤頁，所以要檢查回傳結果裡是否真的有節點（node/way）。\n\n圖像生成那條線（artist 混搭、衣服＋配飾、同 seed A/B 對照）今天遇到的修正，`artist-bookmarks.md` 已經收錄，所以沒有重寫。"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1797942955,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-22 12:04 UTC）\n\n<b>NEW 2 件</b>\n・Digimon Story: Time Stranger（PS5: R2 ENG）　RM150／回RM75\n・Tiny Troopers: Global Ops（Switch: R3 ENG）　RM110／回RM55\n\n<b>RESTOCK 其餘 1 件</b>\n・El Shaddai: Ascension of the Metatron HD Remaster（Switch: R2 ENG）　售RM50／回RM25"
+  "ts": 1797950155,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-22 14:04 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Evil Nun: The Broken Mask Unholy Edition w/ Artbook, Admission Letter（Switch: R2 ENG）　售RM130／回RM65\n・Tiny Troopers: Global Ops（Switch: R3 ENG）　售RM110／回RM55\n・WWE 2K16（Xbox One: R3 ENG）　售RM50／回RM16\n・Zoo Tycoon（Xbox One: R2 ENG）　售RM40／回RM13\n\n（重複回架 1 件未列：FIFA 15）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797948274,
+  "text": "健康檢查：20261222220056（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80067 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222200056 → 20261222220056）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797882382,
   "text": "已清空記憶寫入佇列：處理了 2 筆，實際寫入 1 條，棄用 1 條。\n寫入：desktop-akpf18q 補上 RTX 3070 Ti 8GB（用 nvidia-smi 實測對過），並保留「練不了模型」。\n棄用：出圖偏好那筆（close-up 近景、動畫線畫風、不喜歡未來科幻風）與現有「網紅臉真人照片線」有衝突，我不確定那是他講的還是審查推的，先不動，你來判斷。\n記憶水位：91%（2,010／2,200），沒過 92% 不用合併；pending 資料夾已清空。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797867168,
-  "text": "今天更新了 3 個 skill，共寫入 4 條規則：\n\n- **anima-image**（3 條）：他要求「畫師風格的網頁」時，直接提供風格示範圖庫，而不是 Danbooru 原畫頁；他問「怎麼做到商業級」但沒有提到要賣時，先說明製作流程，不先講授權；Z-Image 真人與動畫線構圖搭配的規則原本已經寫過，所以沒有重複。\n- **hunting-cex**（2 條，位置在 references）：他提到 voucher 有變動時，我自己查 Gmail 對帳，不問他券號，也不改舊券金額；他問「高價稀有遊戲」時，以普通發行版為主，限定版另列。"
  },
  {
   "job": "記憶審計",
