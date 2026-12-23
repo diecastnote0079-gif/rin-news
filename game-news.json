@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-24T00:00:11+08:00",
- "count": 158,
+ "updated": "2026-12-24T02:03:45+08:00",
+ "count": 161,
  "items": [
+  {
+   "cat": "game",
+   "title": "xQc 用 AI 複製未上市遊戲 反嗆開發者",
+   "note": "實況主直播 20 分鐘用 Claude 複製《Basement to the Sky》，被開發者於 Reddit 指控後回嗆「快去把遊戲做完，我版本比你好」。",
+   "source": "4Gamers",
+   "ts": 1798044846,
+   "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "AI 仿製賽車遊戲 製作者坦承沒玩過原作",
+   "note": "5 年心血的《SPGP》被用 ChatGPT 仿製，仿製者承認沒玩過原作，作者曾說想退出遊戲業。",
+   "source": "4Gamers",
+   "ts": 1798044290,
+   "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "EGS 一日限免《Fortune Seller》",
+   "note": "哥德風 Roguelike 古董店經營，限時 24 小時免費，領取後永久保留。",
+   "source": "4Gamers",
+   "ts": 1798043123,
+   "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《幽幽靈公寓》發表會延期至 2027",
+   "note": "LEVEL5 宣布跨媒體發表會由 2026 年內延至 2027，細節待公布。",
+   "source": "巴哈 GNN",
+   "ts": 1798041461,
+   "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《閃電十一人 RE》延期 新時程未定",
+   "note": "LEVEL5 稱要檢討含遊戲規格變更在內的調整，原定 2026 年內推出。",
+   "source": "巴哈 GNN",
+   "ts": 1798041250,
+   "added": "2026-12-24T02:03:45+08:00"
+  },
   {
    "cat": "game",
    "title": "《AfterZero: The Last Drive》公開「Old Grizzly」實機預告與截圖",
@@ -1249,22 +1289,6 @@
    "source": "Gematsu",
    "ts": 1797446118,
    "added": "2026-12-17T05:26:54+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Squadron 42 定 2027 年 6 月 30 日推出",
-   "note": "星際公民單人戰役隔多年終於定檔，2027 年 6 月 30 日上市。",
-   "source": "Gematsu",
-   "ts": 1797437096,
-   "added": "2026-12-17T01:20:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "DokeV 確定 2028 年推出 實機預告公開",
-   "note": "Pearl Abyss 開放世界動作冒險定 2028 年上 PS5／Xbox／PC，同步放實機片。",
-   "source": "Gematsu",
-   "ts": 1797429642,
-   "added": "2026-12-17T01:20:53+08:00"
   }
  ]
 }
