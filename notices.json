@@ -1,18 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798022155,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-23 10:04 UTC）\n\n<b>NEW 2 件</b>\n・Aliens Fireteam Elite 2（PS5: R3 CHI）　RM200／回RM100\n・Lunar Remastered Collection（Switch: R3 CHI）　RM180／回RM90\n\n<b>RESTOCK 其餘 3 件</b>\n・Dead Or Alive 6（PS4: R2 ENG）　售RM40／回RM13\n・F1 2021（PS5: R3 CHI）　售RM110／回RM55\n・MXGP Pro（PS4: R2 ENG）　售RM50／回RM25\n\n（重複回架 1 件未列：Utawarerumono: Mask Of Deception）"
+  "ts": 1798029355,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-23 12:04 UTC）\n\n<b>NEW 1 件</b>\n・Astral Chain Collector's Ed. w/Artbook, Art Board & CD（Switch 2: R2 ENG）　RM450／回RM225"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798027476,
+  "text": "健康檢查：20261223200056（範圍 web，80148 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80148（與上次 80121 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80148 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261223180055 → 20261223200056）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798027326,
+  "text": "📰 今天值得看的\n・「人中之龍 極／極 2」Steam 冬季特賣一折\n・AI 漫畫《傘葬》奪 Jump+ 新人連載第一，引發爭議\n・《蔚藍檔案》小春泳裝 1/7 模型開訂\n・《藥屋少女的呢喃》貓貓 Q 版盲盒公仔開訂\n・《斬擊豆腐》加 1v1 真人對戰模式\n・假 AI 工具攻擊增三倍，大馬每日攔 52 萬個惡意檔\n・Claude Opus 5.6、Sonnet 5.6 發布\n\n🔥 今天在討論\n聖誕與冬至話題刷滿熱搜榜，克林·伊斯威特逝世的消息衝上第二，Zelda 新消息也累積超過 33 萬則討論；泰劇與偶像粉絲在刷 PondPhuwin、Wesley、Mela 好幾個聯名企劃，umno、Zahid 相關的政治話題也仍在榜上，Opus 5.6 同樣擠進熱搜。\n\n📄 已寫入 `/home/rin/AI/news/digest.json`"
  },
  {
   "job": "gadgetbridge to ha",
   "ts": 1798021075,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798020275,
-  "text": "健康檢查：20261223180055（範圍 web，80121 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80121（與上次 80106 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80121 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261223160056 → 20261223180055）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1797953581,
   "text": "我改過 `maps` skill 的 Pitfalls 段落，新增 3 條規則，而且沒有建立新 skill：\n\n1. 「附近」或「走路能到」的標準是步行不超過 10 分鐘（約 800 公尺）；超過這個範圍的店家，要另外列出步行幾分鐘、說明要搭車，不能跟其他店家混在一起說「走路能到」。\n2. 沒拿到座標，就不能寫出距離：Nominatim 回傳 `None` 時，不准寫「約 1–1.5 km」來估算；改用 OSRM walking 實測，量不出來就寫「量不到」。\n3. 不要臨時自己手寫 urllib 呼叫 Overpass，要用 `maps_client.py`；即使 HTTP 狀態是 200，內容也可能是錯誤頁，所以要檢查回傳結果裡是否真的有節點（node/way）。\n\n圖像生成那條線（artist 混搭、衣服＋配飾、同 seed A/B 對照）今天遇到的修正，`artist-bookmarks.md` 已經收錄，所以沒有重寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1797940892,
-  "text": "📰 今天值得看的\n・Anthropic 推 Claude Opus／Sonnet 5.6，免費版也換新模型\n・OpenAI 同晚丟 GPT-Ada，號稱超強但一般人用不上\n・Meta 讓 AI 助理互相加好友、代你喬時間\n・Gigabyte 把 RTX 3070 Ti 重新拿來生產\n・GTA 6 開賣一個月，只有 11% 玩家打完主線\n・PlayStation 辦實體片分享被罵翻，火速刪文\n・《NIKKE》エレグ 1/4 比例模型開放訂購\n\n🔥 今天在討論\n馬來西亞 X 上本地政治佔大部分（UMNO、Zahid、Anwar、內閣與元首），同時很多人在追泰劇和泰 BL 的新企劃；韓國團體偶像（太妍、Hyunjin）和冬至、聖誕也很熱門，Claude 5.6 也登上熱搜。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
  },
  {
   "job": "記憶審計",
