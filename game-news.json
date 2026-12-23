@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T07:28:08+08:00",
- "count": 150,
+ "updated": "2026-12-23T09:35:57+08:00",
+ "count": 152,
  "items": [
+  {
+   "cat": "tech",
+   "title": "改機 PS5 與 PS4 直開 Windows 11",
+   "note": "PSWloader 讓 PS5 與 PS5 Pro 免虛擬機原生跑 Windows 11，GPU 運算單元全開；PS4 也靠開源韌體做到。",
+   "source": "電腦王阿達",
+   "ts": 1797986720,
+   "added": "2026-12-23T09:35:57+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Sonic Racing CrossWorlds 推 EVA 聯名 DLC",
+   "note": "EVANGELION Pack 確定 2027 年 1 月 13 日上架，索尼克賽車再補一個動漫聯名。",
+   "source": "Gematsu",
+   "ts": 1797985795,
+   "added": "2026-12-23T09:35:57+08:00"
+  },
   {
    "cat": "tech",
    "title": "華碩 ROG 明年 CES 推 5 款電競螢幕 最高 750Hz",
