@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1797993355,
+  "text": "🎮 <b>CeX 遊戲</b>（12-23 02:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1797991476,
+  "text": "健康檢查：20261223100055（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80087 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261223083105 → 20261223100055）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1797988495,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1797987662,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 52 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥36,000 → ¥37,227"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1797986085,
+  "text": "健康檢查：20261223083105（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80087 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261222220056 → 20261223083105）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1797984660,
   "text": "⚡ 建議動手\n1. 先確認 Hermes 版本；若還未到 v1.0.6，就執行 `hermes update`，大約 5 分鐘能完成；這能修好一個問題：當較大的內嵌圖片被供應商拒絕時，整個 session 會被重置。\n2. 用 Vibe-Trading 接入 Alpaca paper（模擬）帳戶：執行 `pip install vibe-trading-ai`，大約需要 20–30 分鐘；它支援從 Alpaca 讀取帳戶資訊，並用 paper（模擬）帳戶下單，因此可以把你在短線交易中使用的規則拿來回測。"
@@ -13,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1797982263,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4042▲ 1115💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3408▲ 707💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3115▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2937▲ 967💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1797977636,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -45,29 +65,9 @@
   "text": "我改過 `maps` skill 的 Pitfalls 段落，新增 3 條規則，而且沒有建立新 skill：\n\n1. 「附近」或「走路能到」的標準是步行不超過 10 分鐘（約 800 公尺）；超過這個範圍的店家，要另外列出步行幾分鐘、說明要搭車，不能跟其他店家混在一起說「走路能到」。\n2. 沒拿到座標，就不能寫出距離：Nominatim 回傳 `None` 時，不准寫「約 1–1.5 km」來估算；改用 OSRM walking 實測，量不出來就寫「量不到」。\n3. 不要臨時自己手寫 urllib 呼叫 Overpass，要用 `maps_client.py`；即使 HTTP 狀態是 200，內容也可能是錯誤頁，所以要檢查回傳結果裡是否真的有節點（node/way）。\n\n圖像生成那條線（artist 混搭、衣服＋配飾、同 seed A/B 對照）今天遇到的修正，`artist-bookmarks.md` 已經收錄，所以沒有重寫。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1797950155,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-22 14:04 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Evil Nun: The Broken Mask Unholy Edition w/ Artbook, Admission Letter（Switch: R2 ENG）　售RM130／回RM65\n・Tiny Troopers: Global Ops（Switch: R3 ENG）　售RM110／回RM55\n・WWE 2K16（Xbox One: R3 ENG）　售RM50／回RM16\n・Zoo Tycoon（Xbox One: R2 ENG）　售RM40／回RM13\n\n（重複回架 1 件未列：FIFA 15）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1797948274,
-  "text": "健康檢查：20261222220056（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80067 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261222200056 → 20261222220056）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1797940892,
   "text": "📰 今天值得看的\n・Anthropic 推 Claude Opus／Sonnet 5.6，免費版也換新模型\n・OpenAI 同晚丟 GPT-Ada，號稱超強但一般人用不上\n・Meta 讓 AI 助理互相加好友、代你喬時間\n・Gigabyte 把 RTX 3070 Ti 重新拿來生產\n・GTA 6 開賣一個月，只有 11% 玩家打完主線\n・PlayStation 辦實體片分享被罵翻，火速刪文\n・《NIKKE》エレグ 1/4 比例模型開放訂購\n\n🔥 今天在討論\n馬來西亞 X 上本地政治佔大部分（UMNO、Zahid、Anwar、內閣與元首），同時很多人在追泰劇和泰 BL 的新企劃；韓國團體偶像（太妍、Hyunjin）和冬至、聖誕也很熱門，Claude 5.6 也登上熱搜。\n\ndigest.json 已覆寫：`/home/rin/AI/news/digest.json`"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1797901262,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 54 件\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 69 件"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797899675,
-  "text": "健康檢查：20261222083056（範圍 web，80007 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80007（與上次 80007 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80007 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261221220057 → 20261222083056）\n\n全部正常"
  },
  {
   "job": "記憶審計",
