@@ -1,7 +1,27 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1798057008,
+  "text": "寫了 6 條（fact #211–216），主題：昨晚他說下半年運氣好差，把貔貅、招財貓、達摩擺好改運；凌晨挑循環風扇；中午找 KL MRT 走路到的老遊戲店；晚上看 iPhone 18 Pro Max 要不要等 20；S24 Ultra 圓形漏液。昨晚沒有「不許記下」的跡象。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798056071,
+  "text": "清理與備份兩項都成功，沒有 FAILED。\n\n- 收件匣清理：移除 0 筆，收件匣剩 36 筆（7 天內或 status=new 的都保留）。\n- 備份：`pb_data-20261224-040059.tar.gz`（117M，腳本回報 116.4MB），已確認內含 data.db（True）與 storage 檔案 906 個；舊備份 pb_data-20261210-040024.tar.gz 已刪。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1798055756,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-23T14:04:29Z\n • 本機最後一輪 5.9 小時前（20261223220055）\n • 決策日誌最後一筆 #60 是 2026-12-01（23 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1798055306,
+  "text": "待寫的建議共 2 個檔、6 條，全部沒寫進總記憶：它們都是換句話說的壓縮，八字那條在 feng-shui-home 的 references 已有，而且你 1992 年生這項早已記著。→ 實際落地 0 條，整批 2 個檔都已移到 archive，pending_sweep 跑完、佇列清空。\n\n順手壓了兩處同義：你真的用了這兩個設定。① 出圖標準與「生圖只要亞洲女／韓系臉」兩條合併成一條。② 阿夜房那條改成指向 aye-room.md 這份佈局表的指標，並順手把舊的「床頭未定」更正為「床頭朝 NE 41°」，這是 12-23 你手繪那份佈局記錄的內容；同時刪掉已寫在 runtime-ops self-update 裡的 node 全域套件重裝說明。\n\n現在記憶水位：我的筆記 94%（2,077/2,200），你的人設檔 95%（1,317/1,375）。你的檔案還剩 58 字、我的檔案還剩 123 字，下一輪要再合併才安全 (´-ω-`)"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1798042796,
+  "ts": 1798053655,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -48,26 +68,6 @@
   "job": "社群熱度",
   "ts": 1797982263,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4042▲ 1115💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3408▲ 707💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3115▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2937▲ 967💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1797970600,
-  "text": "昨晚寫了 3 條：傍晚在 Bukit Tinggi LRT 站一帶想吃肉骨茶，嫌走路太遠鬧脾氣說「餓死算了」，但仍堅持只要肉骨茶；下午找遊戲店，問過 AEON Bukit Tinggi、Bukit Raja、Shaw Centrepoint 和 LRT3 沿線；問真正含可可脂的巧克力要多少錢，以及超市能買到哪些。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1797969672,
-  "text": "清理完成：移除 0 筆，收件匣剩 36 筆；備份 `pb_data-20261223-040100.tar.gz` 117MB，裡頭有 data.db 與 906 個 storage 檔，舊備份已汰換（現存 14 份），無 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1797969356,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-22T14:04:27Z\n • 本機最後一輪 5.9 小時前（20261222220056）\n • 決策日誌最後一筆 #60 是 2026-12-01（22 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1797968786,
-  "text": "這次佇列裡只有 1 筆，內容是建議為「生圖偏好」那段記憶做 patch，我把它丟了：\n- 內容是「close-up 近景、衣服細節＋配飾要足、不喜歡未來科幻風」，這部分已經記在 anima-image skill 裡，補進記憶只會重複，而且會擠壓記憶容量，所以沒寫入。\n- 這 1 筆已移到 `memory.archive/`；sweep 腳本跑完，rc=0，佇列已空。\n\n現在記憶用量：USER 1295／1375（94%）、MEMORY 2108／2200（95%），沒有新增，也不需要合併。"
  },
  {
   "job": "記憶審計",
