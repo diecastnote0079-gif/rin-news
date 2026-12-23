@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-23T13:42:17+08:00",
- "count": 152,
+ "updated": "2026-12-23T15:46:09+08:00",
+ "count": 156,
  "items": [
+  {
+   "cat": "game",
+   "title": "白金工作室暫停開發 Project G.G.",
+   "note": "2020 年公布、原由神谷英樹監督的英雄題材新作，官方目前只說暫停，沒說取消。",
+   "source": "Gematsu",
+   "ts": 1798006193,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "間諜鴿子《Pigeon Agents》Steam 免費開打、96% 好評",
+   "note": "獨立開發的免費多人線上對戰，245 則玩家評價有 236 則好評。",
+   "source": "4Gamers",
+   "ts": 1798005654,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Minecraft 之父 Notch 推免費聖誕遊戲，程式碼交給 AI",
+   "note": "Bitshift 的 game jam 作品 santasfactory，美術、音樂、設計由人類做，程式碼大多是 vibe coding 寫成，原始碼還留著提示詞原文；他曾公開嗆 AI 支持者無能。",
+   "source": "4Gamers",
+   "ts": 1798005413,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《空洞騎士：絲之歌》宣布免費擴充 Steelslayer，2027 年推出",
+   "note": "Team Cherry 只公告是免費擴充、2027 上市，內容細節還未講。",
+   "source": "Gematsu",
+   "ts": 1798003159,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "兔田佩克拉登 2026 YouTube 遊戲主播榜世界第 3",
+   "note": "Streams Charts 年榜前 10 名有 3 位日本 VTuber 入榜，她的觀看時數打破了女實況主的收視天花板。",
+   "source": "4Gamers",
+   "ts": 1798003078,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Steam 紓壓遊戲《多巴胺屁孩終極閃光》收錄 70 種小遊戲",
+   "note": "昨天上市的休閒作，70 多種專門餵「等不及看到爽點」的短時間挑戰模式。",
+   "source": "udn 遊戲角落",
+   "ts": 1798002545,
+   "added": "2026-12-23T15:46:09+08:00"
+  },
   {
    "cat": "tech",
    "title": "免費開源 Stuttometer 幫你抓 PC 遊戲卡頓元凶",
@@ -1201,22 +1249,6 @@
    "source": "巴哈 GNN",
    "ts": 1797407010,
    "added": "2026-12-16T16:59:35+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "BOKURA 雙人解謎遊戲登上 PlayStation",
-   "note": "原本在 Steam 的雙人合作解謎獨立遊戲，現在多出 PlayStation 版本。",
-   "source": "Gematsu",
-   "ts": 1797397512,
-   "added": "2026-12-16T14:56:40+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《分裂之門》開發商道歉 宣布全面轉型買斷制",
-   "note": "1047 Games 認服務型遊戲路線失敗，《極流脈衝》明年 3 月改免費。",
-   "source": "巴哈 GNN",
-   "ts": 1797395071,
-   "added": "2026-12-16T14:56:40+08:00"
   }
  ]
 }
