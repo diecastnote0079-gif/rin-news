@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798042796,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1798040051,
+  "text": "今天寫了 2 個 skill，各 1 條規則：kl-mall-directory 寫入「你一追問『還有嗎／沒有了嗎』，我就一次把已查到的清單全部列完，不再每輪只搜一批」；image-text-recovery 寫入「先認出圖中的物件或機型，不要用你之前的記憶直接套上去」。其餘的內容，像冷氣規格、CeX 準確度和 Anima 構圖融合，今天當場已經寫進對應 skill，因此沒有重複寫。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1798036555,
   "text": "🎮 <b>CeX 遊戲</b>（12-23 14:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
@@ -8,11 +18,6 @@
   "job": "cex 2h",
   "ts": 1798034676,
   "text": "健康檢查：20261223220055（範圍 web，80158 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80158（與上次 80148 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80158 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261223200056 → 20261223220055）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798031935,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1797968786,
   "text": "這次佇列裡只有 1 筆，內容是建議為「生圖偏好」那段記憶做 patch，我把它丟了：\n- 內容是「close-up 近景、衣服細節＋配飾要足、不喜歡未來科幻風」，這部分已經記在 anima-image skill 裡，補進記憶只會重複，而且會擠壓記憶容量，所以沒寫入。\n- 這 1 筆已移到 `memory.archive/`；sweep 腳本跑完，rc=0，佇列已空。\n\n現在記憶用量：USER 1295／1375（94%）、MEMORY 2108／2200（95%），沒有新增，也不需要合併。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1797953581,
-  "text": "我改過 `maps` skill 的 Pitfalls 段落，新增 3 條規則，而且沒有建立新 skill：\n\n1. 「附近」或「走路能到」的標準是步行不超過 10 分鐘（約 800 公尺）；超過這個範圍的店家，要另外列出步行幾分鐘、說明要搭車，不能跟其他店家混在一起說「走路能到」。\n2. 沒拿到座標，就不能寫出距離：Nominatim 回傳 `None` 時，不准寫「約 1–1.5 km」來估算；改用 OSRM walking 實測，量不出來就寫「量不到」。\n3. 不要臨時自己手寫 urllib 呼叫 Overpass，要用 `maps_client.py`；即使 HTTP 狀態是 200，內容也可能是錯誤頁，所以要檢查回傳結果裡是否真的有節點（node/way）。\n\n圖像生成那條線（artist 混搭、衣服＋配飾、同 seed A/B 對照）今天遇到的修正，`artist-bookmarks.md` 已經收錄，所以沒有重寫。"
  },
  {
   "job": "記憶審計",
