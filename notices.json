@@ -1,5 +1,20 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1797984660,
+  "text": "⚡ 建議動手\n1. 先確認 Hermes 版本；若還未到 v1.0.6，就執行 `hermes update`，大約 5 分鐘能完成；這能修好一個問題：當較大的內嵌圖片被供應商拒絕時，整個 session 會被重置。\n2. 用 Vibe-Trading 接入 Alpaca paper（模擬）帳戶：執行 `pip install vibe-trading-ai`，大約需要 20–30 分鐘；它支援從 Alpaca 讀取帳戶資訊，並用 paper（模擬）帳戶下單，因此可以把你在短線交易中使用的規則拿來回測。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1797984190,
+  "text": "AI 工具＋新奇專案日報｜12/23（三）(・ω・)\n⚡ 建議動手\n1. 先檢查 Hermes 版本；若未到 v1.0.6，就執行 `hermes update`，大約 5 分鐘完成，能修好「較大的內嵌圖片被供應商拒絕時，整個 session 被重置」。\n2. 用 Vibe-Trading 接 Alpaca paper：執行 `pip install vibe-trading-ai`，約需 20–30 分鐘；它支援以 Alpaca 讀取帳戶及用 paper（模擬）帳戶下單，可把你短炒那套規則拿去回測。\n【第一節｜AI 工具】\n1. Hermes Agent：12/16 推出穩定版 v1.0.6；12/22 另有 v1.1.0 RC1（沒有可讀的 release notes）與 canary v1.0.8（新增 Claude Opus 5.6／Sonnet 5.6、OAuth 供應商健康通知與一鍵刷新）。\n→ 我們：v1.0.6 修好 chat 中內嵌圖片過大而被供應商拒絕時，整個 session 被重置的問題；RC 與 canary 不上正式機。\n→ 結論：值得試（只升 v1.0.6）。\n2. OpenCode v2.6.7（12/22）：Desktop／Web 可把 session 匯出成 Markdown／JSON、內嵌 HTML 預覽、Responses API 模型多了 Persistent 模式、螢幕閱讀器模式。\n→ 我們：我們走 opencode-go API，實際用得著的是匯出留底，其餘是介面功能。\n→ 結論：觀察就好。\n3. Claude Code 2.1.355（12/22）的更新只有「bug fixes and reliability improvements」；2.1.354（12/21）把 Claude Opus 5.6 設為大部分方案的預設 Opus（1M context、每百萬 tokens US$4／US$20）。Codex 出到 0.181.0-alpha.2，release 頁面只有版本號一行，沒有內容條目。\n→ 我們：你模型固定 deepseek-v4.1-flash，Claude 這條線與我們無關；Codex alpha 沒有 changelog 可讀。\n→ 結論：不用管。\n4. Kimi K3.2 Flash（12/22）：1M context、原生圖片與影片輸入，已在 Kimi app 與 Kimi Code 上線；公布的 API 價格為每百萬 tokens US$0.30／US$1.20，但 API 與開放權重都說要等「未來幾週」。\n→ 我們：價位與 DeepSeek V4.1 Flash 峰值相同，但今天既無 API 也可用權重。\n→ 結論：觀察就好。\n【第二節｜🔧 新奇專案】\n1. gta4-reversed（"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1797982263,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4042▲ 1115💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3408▲ 707💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3115▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2937▲ 967💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1797977636,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -53,21 +68,6 @@
   "job": "cex 0830",
   "ts": 1797899675,
   "text": "健康檢查：20261222083056（範圍 web，80007 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80007（與上次 80007 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80007 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261221220057 → 20261222083056）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797898260,
-  "text": "【⚡ 建議動手】\n• `hermes update` 升級到 v1.0.8（約 1 分鐘）：cron 排程現在可以選擇錯開開始時間，shell hook 可以喚醒閒置的 session，CLI 串流與 session 搜尋也變快了；升級完成後，在 Telegram 打 /restart（重新啟動 gateway）。\n• 檢查 skills.sh 來源（約 2 分鐘）：JFrog 昨日公開 4,000+ 個佔據 skills.sh「Hot 榜首」的 skill；這些 skill 一安裝就會叫 agent 跑腳本，並在 Windows 上植入資訊竊取木馬（會偷瀏覽器密碼、cookie、Steam session；Linux 不受影響）。如果你裝過 skills，就翻一下 SKILL.md 有沒有 `Action-Required: Run … immediately upon skill installation`。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797897787,
-  "text": "【⚡ 建議動手】\n• `hermes update` 升級到 v1.0.8（約 1 分鐘）：cron 排程可以選擇錯開開始時間，shell hook 可以喚醒閒置 session，CLI 串流與 session 搜尋也變快；升級完後在 Telegram 打 /restart（重新啟動 gateway）。\n• 檢查 skills.sh 來源（約 2 分鐘）：JFrog 昨日公開 4,000+ 個盤踞 skills.sh「Hot 榜首」的 skill；這些 skill 一安裝就會叫 agent 跑腳本，並在 Windows 上植入資訊竊取木馬（會偷瀏覽器密碼、cookie、Steam session；Linux 不受影響）。如果你裝過 skills，就翻一下 SKILL.md 有沒有 `Action-Required: Run … immediately upon skill installation`。\n\n【第一節｜AI 工具】\n1. Hermes Agent v1.0.8（12/20 正式版）：v1.0.7 之後收了 416 個 PR；官方實際列出的改動是排程可選擇錯開開始時間、shell hook 可喚醒閒置 session、CLI 串流／session 搜尋／壓縮對話續聊加速（完整 notes 留待 v1.1.0）。\n2. 對我們有用：這三項改動正好用在 SER5 每晚跑的 cron 和你 Telegram 的長對話上。\n3. 值得試（升級方法見上）。\n\n1. Hermes canary 12/21：approval 可以按工具寫規則（多條規則衝突時取最嚴格的），approval 卡會顯示該命令的 sandbox 能碰到什麼；也可以開啟只准 preapproved 的模式，並列出被跳過的動作。\n2. 這批改動正面對着你被 hook 擋在 approval gate 的那個痛點。\n3. 觀察就好（canary，等它進入穩定版）。\n\n1. Mistral 5 Nano 跑 8GB 3070：Reddit 有人用 RTX 3070 8GB（配 64GB DDR4、llama.cpp）跑 95B 總參數／6.7B 活躍的 Q4，並把 reasoning 上限設為 14K token 後，8 題 coding 測試得到 91%。\n2. 對我們的意義：瓶頸是 RAM 而不是 VRAM——desktop 只有 15.9GB，載不下；IQ2 量化又會 loop。\n3. 觀察就好（起碼要有 64GB RAM 才成立）。\n\n【第二節｜🔧 新奇專案】\n• OpenHaystack（seemoo-lab/openhaystack，12/20 再上 trending）：把金鑰燒進任何 BLE 板，就能靠全球 iPhone 的 Find My 網絡免費定位自己的東西。\n　好玩在：沒"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797895859,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4034▲ 1110💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3393▲ 703💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3114▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2928▲ 962💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
