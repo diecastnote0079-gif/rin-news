@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798072555,
+  "text": "🎮 <b>CeX 遊戲</b>（12-24 00:34 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798072474,
+  "text": "健康檢查：20261224083056（範圍 web，80158 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80158（與上次 80158 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80158 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261223220055 → 20261224083056）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798071058,
+  "text": "【⚡ 建議動手】\n1. 升級 Hermes 到 v1.1.0：執行 `hermes update`，大約 5 分鐘。升級前先看完第一節第 1 則列出的三個注意事項，特別是 dashboard 那條，不然升級完會打不開。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798070544,
+  "text": "🤖 AI 工具＋新奇日報｜12/24 (๑•̀ㅂ•́)و\n\n【⚡ 建議動手】\n1. 升級 Hermes 到 v1.1.0：執行 `hermes update`，大約 5 分鐘。升級前先看完第一節第 1 則列出的三個注意事項，特別是 dashboard 那條，不然升級完會打不開。\n\n【第一節｜AI 工具】\n1. Hermes Agent v1.1.0（12/23 20:36 UTC 發布，v1.0.1–v1.0.8 的改動一次補齊）\n會影響到你的有三件事：終端命令讀不到 Hermes、插件、MCP 的密鑰；skills.sh、ClawHub 不再作為技能來源，已被撤銷的技能不再載入；`hermes dashboard` 改用一次性連結，如果你經 Tailscale Serve 開 dashboard，要先設定 `dashboard.public_url`。\n結論：值得升級，但先處理這三件事；新預設會消耗額外 token（提示建議每次多一次模型請求、goal 上限從 20 提高到 250 回合），擔心額度的話就執行 `hermes config set display.prompt_suggestions false`。\n\n2. OpenCode v2.6.7（12/22）\n這是什麼：Persistent 模式擴到更多 Responses API 模型、session 可匯出 Markdown／JSON、Code Mode 的 shell 輸出上限提高到 1 MiB。\n對我們：這些都是 Desktop／Web 介面層的改動，而你用的是 opencode-go 那條模型路由，所以用不到。\n結論：觀察就好，不用急著升。\n\n3. Muse Glimmer 1.5 30B（Meta Superintelligence Labs，12 月開權重）\n這是什麼：30B 級模型，llama.cpp 當天就開 PR（#35153）支援它的視覺與影片輸入。\n對我們：30B 塞不進 3070 Ti 的 8GB VRAM，要跑得靠量化加 offload，速度不值得。\n結論：觀察就好，這張卡輪不到它。\n\n4. Claude Code 2.1.354（12/21）\n這是什麼：把 Opus 5.6、Sonnet 5.6 設成預設；之後 2.1.355–357 三版只寫「bug fixes and reliability improvements」。\n對我們：模型固定用 deepseek-v4.1-flash，所以 Claude 那條路線不動。\n結論：不用管。\n\n【第二節｜🔧 新奇專案】\n1. Poseidon's Kiss（github.com/noclipepe/poseidons-kiss，12/20 開的專案）— 用 2D 流體模擬算馬桶水花能噴多高，跑了 54 種盆型、888 次模擬"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798068662,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4044▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3410▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2941▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798064515,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -30,11 +55,6 @@
   "text": "今天寫了 2 個 skill，各 1 條規則：kl-mall-directory 寫入「你一追問『還有嗎／沒有了嗎』，我就一次把已查到的清單全部列完，不再每輪只搜一批」；image-text-recovery 寫入「先認出圖中的物件或機型，不要用你之前的記憶直接套上去」。其餘的內容，像冷氣規格、CeX 準確度和 Anima 構圖融合，今天當場已經寫進對應 skill，因此沒有重複寫。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798036555,
-  "text": "🎮 <b>CeX 遊戲</b>（12-23 14:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
   "job": "cex 2h",
   "ts": 1798034676,
   "text": "健康檢查：20261223220055（範圍 web，80158 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80158（與上次 80148 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80158 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261223200056 → 20261223220055）\n\n全部正常"
@@ -48,26 +68,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1797987662,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 52 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥36,000 → ¥37,227"
- },
- {
-  "job": "cex 0830",
-  "ts": 1797986085,
-  "text": "健康檢查：20261223083105（範圍 web，80087 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80087（與上次 80087 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80087 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261222220056 → 20261223083105）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1797984660,
-  "text": "⚡ 建議動手\n1. 先確認 Hermes 版本；若還未到 v1.0.6，就執行 `hermes update`，大約 5 分鐘能完成；這能修好一個問題：當較大的內嵌圖片被供應商拒絕時，整個 session 會被重置。\n2. 用 Vibe-Trading 接入 Alpaca paper（模擬）帳戶：執行 `pip install vibe-trading-ai`，大約需要 20–30 分鐘；它支援從 Alpaca 讀取帳戶資訊，並用 paper（模擬）帳戶下單，因此可以把你在短線交易中使用的規則拿來回測。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1797984190,
-  "text": "AI 工具＋新奇專案日報｜12/23（三）(・ω・)\n⚡ 建議動手\n1. 先檢查 Hermes 版本；若未到 v1.0.6，就執行 `hermes update`，大約 5 分鐘完成，能修好「較大的內嵌圖片被供應商拒絕時，整個 session 被重置」。\n2. 用 Vibe-Trading 接 Alpaca paper：執行 `pip install vibe-trading-ai`，約需 20–30 分鐘；它支援以 Alpaca 讀取帳戶及用 paper（模擬）帳戶下單，可把你短炒那套規則拿去回測。\n【第一節｜AI 工具】\n1. Hermes Agent：12/16 推出穩定版 v1.0.6；12/22 另有 v1.1.0 RC1（沒有可讀的 release notes）與 canary v1.0.8（新增 Claude Opus 5.6／Sonnet 5.6、OAuth 供應商健康通知與一鍵刷新）。\n→ 我們：v1.0.6 修好 chat 中內嵌圖片過大而被供應商拒絕時，整個 session 被重置的問題；RC 與 canary 不上正式機。\n→ 結論：值得試（只升 v1.0.6）。\n2. OpenCode v2.6.7（12/22）：Desktop／Web 可把 session 匯出成 Markdown／JSON、內嵌 HTML 預覽、Responses API 模型多了 Persistent 模式、螢幕閱讀器模式。\n→ 我們：我們走 opencode-go API，實際用得著的是匯出留底，其餘是介面功能。\n→ 結論：觀察就好。\n3. Claude Code 2.1.355（12/22）的更新只有「bug fixes and reliability improvements」；2.1.354（12/21）把 Claude Opus 5.6 設為大部分方案的預設 Opus（1M context、每百萬 tokens US$4／US$20）。Codex 出到 0.181.0-alpha.2，release 頁面只有版本號一行，沒有內容條目。\n→ 我們：你模型固定 deepseek-v4.1-flash，Claude 這條線與我們無關；Codex alpha 沒有 changelog 可讀。\n→ 結論：不用管。\n4. Kimi K3.2 Flash（12/22）：1M context、原生圖片與影片輸入，已在 Kimi app 與 Kimi Code 上線；公布的 API 價格為每百萬 tokens US$0.30／US$1.20，但 API 與開放權重都說要等「未來幾週」。\n→ 我們：價位與 DeepSeek V4.1 Flash 峰值相同，但今天既無 API 也可用權重。\n→ 結論：觀察就好。\n【第二節｜🔧 新奇專案】\n1. gta4-reversed（"
- },
- {
-  "job": "社群熱度",
-  "ts": 1797982263,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4042▲ 1115💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3408▲ 707💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3115▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2937▲ 967💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
