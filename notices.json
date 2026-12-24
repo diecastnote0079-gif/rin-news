@@ -1,18 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798086955,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 04:04 UTC）\n\n<b>NEW 2 件</b>\n・Into The Breach（Switch: R2 ENG）　RM120／回RM60\n・Nuclear Blaze（Switch: R2 ENG）　RM140／回RM70\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・EA Sports FC 27（PS4: R3 ENG）　售RM250／回RM125\n\n<b>RESTOCK 其餘 1 件</b>\n・Port Royale 4（Switch: R2 ENG）　售RM130／回RM65"
+  "ts": 1798094155,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 06:04 UTC）\n\n<b>NEW 3 件</b>\n・Fitness Boxing 3: Your Personal Trainer（Switch 2: R3 ENG）　RM200／回RM133\n・Imagine Fashion Idol（Wii: R2 ENG）　RM20／回RM5\n・SNK Arcade Classics 0（PSP: R3 CHI）　RM100／回RM50\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Legend of Zelda: Ocarina of Time（Switch 2: R2 ENG）　售RM270／回RM180\n\n<b>RESTOCK 其餘 4 件</b>\n・Armored Core V（PS3: R3 ENG）　售RM120／回RM39\n・F1 2020（PS4: R3 CHI）　售RM180／回RM90\n・Far Cry 3 Classic Edition（PS4: R3 ENG）　售RM70／回RM35\n・Rugby World Cup 2015（PS4: R2 ENG）　售RM45／回RM14"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798092275,
+  "text": "健康檢查：20261224140056（範圍 web，80178 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80178（與上次 80165 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80178 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224120055 → 20261224140056）\n\n全部正常"
  },
  {
   "job": "gadgetbridge to ha",
   "ts": 1798086235,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798085075,
-  "text": "健康檢查：20261224120055（範圍 web，80165 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80165（與上次 80158 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80165 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224100055 → 20261224120055）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
