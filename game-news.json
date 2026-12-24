@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T04:08:29+08:00",
- "count": 162,
+ "updated": "2026-12-24T10:14:30+08:00",
+ "count": 163,
  "items": [
+  {
+   "cat": "game",
+   "title": "女神異聞錄4 Revival 公開第二波服裝變更預告",
+   "note": "ATLUS 放出 Persona 4 Revival 第二套服裝變更影片，換裝細節為主。",
+   "source": "Gematsu",
+   "ts": 1798071273,
+   "added": "2026-12-24T10:14:30+08:00"
+  },
   {
    "cat": "game",
    "title": "青沼英二憶《魔吉拉的面具》 宮本茂要求用舊素材一年內做完",
@@ -20,11 +28,27 @@
   },
   {
    "cat": "game",
+   "title": "xQc 花 20 分鐘用 AI 複製別人遊戲，嗆原開發者「我版本比你好」",
+   "note": "實況主 xQc 直播用 Claude 複製 Steam 未上市作品《Basement to the Sky》，被原作者點名後反嗆，畫面流傳。",
+   "source": "4Gamers",
+   "ts": 1798044846,
+   "added": "2026-12-24T10:14:30+08:00"
+  },
+  {
+   "cat": "game",
    "title": "AI 仿製賽車遊戲 製作者坦承沒玩過原作",
    "note": "5 年心血的《SPGP》被用 ChatGPT 仿製，仿製者承認沒玩過原作，作者曾說想退出遊戲業。",
    "source": "4Gamers",
    "ts": 1798044290,
    "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "5 年心血被 AI 20 分鐘複製，複製者認了：連原版都沒玩過",
+   "note": "獨立賽車遊戲《SPGP》抄襲風波後續，做仿製品的人坦承自己沒玩過原遊戲。",
+   "source": "4Gamers",
+   "ts": 1798044290,
+   "added": "2026-12-24T10:14:30+08:00"
   },
   {
    "cat": "game",
@@ -36,11 +60,27 @@
   },
   {
    "cat": "game",
+   "title": "Epic 一日限免《Fortune Seller》復古店舖經營",
+   "note": "聖誕倒數限免，肉鴿加背包管理的古董店經營，只有 24 小時可領。",
+   "source": "4Gamers",
+   "ts": 1798043123,
+   "added": "2026-12-24T10:14:30+08:00"
+  },
+  {
+   "cat": "game",
    "title": "《幽幽靈公寓》發表會延期至 2027",
    "note": "LEVEL5 宣布跨媒體發表會由 2026 年內延至 2027，細節待公布。",
    "source": "巴哈 GNN",
    "ts": 1798041461,
    "added": "2026-12-24T02:03:45+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "《幽幽靈公寓》跨媒體發表會延到 2027 年",
+   "note": "LEVEL5 宣布原定今年辦的《HOLY HORROR MANSION》發表會延期，細節待公布。",
+   "source": "巴哈 GNN",
+   "ts": 1798041461,
+   "added": "2026-12-24T10:14:30+08:00"
   },
   {
    "cat": "game",
@@ -1265,38 +1305,6 @@
    "source": "Gematsu",
    "ts": 1797469375,
    "added": "2026-12-17T11:37:46+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Mega Man: Dual Override》2027 年 4 月 23 日發售",
-   "note": "明年 4 月 23 日推出，登 PS5、Xbox、Switch 2。",
-   "source": "Gematsu",
-   "ts": 1797459110,
-   "added": "2026-12-17T07:32:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Falcom 反盜版公告炎上 歐美粉翻 30 年舊帳",
-   "note": "發公告要下架掃描檔與非官方翻譯、沒點名任何網站，歐美玩家集體炸鍋。",
-   "source": "4Gamers",
-   "ts": 1797456676,
-   "added": "2026-12-17T07:32:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Intel Core Ultra 7 4850K、4650KF 規格曝光",
-   "note": "Nova Lake-S 兩顆中高階型號 Geekbench 資料現身。",
-   "source": "4Gamers",
-   "ts": 1797447600,
-   "added": "2026-12-17T07:32:53+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Marathon》2027 年 3 月推「免費入門版」",
-   "note": "Bungie 宣布射擊遊戲 Marathon 明年 3 月隨「Evolved」更新推免費入門版，可免費進場跟朋友玩再升級完整版。",
-   "source": "Gematsu",
-   "ts": 1797446118,
-   "added": "2026-12-17T05:26:54+08:00"
   }
  ]
 }
