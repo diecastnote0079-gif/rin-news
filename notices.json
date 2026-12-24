@@ -1,18 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798079755,
-  "text": "🎮 <b>CeX 遊戲</b>（12-24 02:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798077873,
-  "text": "健康檢查：20261224100055（範圍 web，80158 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80158（與上次 80158 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80158 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261224083056 → 20261224100055）\n\n全部正常"
+  "ts": 1798086955,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 04:04 UTC）\n\n<b>NEW 2 件</b>\n・Into The Breach（Switch: R2 ENG）　RM120／回RM60\n・Nuclear Blaze（Switch: R2 ENG）　RM140／回RM70\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・EA Sports FC 27（PS4: R3 ENG）　售RM250／回RM125\n\n<b>RESTOCK 其餘 1 件</b>\n・Port Royale 4（Switch: R2 ENG）　售RM130／回RM65"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1798075375,
+  "ts": 1798086235,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798085075,
+  "text": "健康檢查：20261224120055（範圍 web，80165 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80165（與上次 80158 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80165 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224100055 → 20261224120055）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -78,10 +78,5 @@
   "job": "每週維修",
   "ts": 1797710450,
   "text": "🔧 每週維修\n・🧹 清掉 1162 MB（cache 122 項、cron 紀錄 104 份）\n・⬆️ Hermes 落後 4 天（2031 個 commit；未升級，等你點頭）\n・📦 系統有 58 個套件可升級"
- },
- {
-  "job": "go renew monthly",
-  "ts": 1797480020,
-  "text": "阿夜，月結提醒 ⏰\n\n**OpenCode Go 今晚 01:13 重設**（距離現在還有 13 小時 13 分）\n- 沒綁信用卡，**要你自己手動續訂**\n- 月度剩 **10%**（已用 90%）\n- 週度剩 31%（12-21 08:00 重設）\n- Rolling 100%（30 分鐘後重設）\n\n（´･ω･`）今天到凌晨只剩一成額度了，大工程別現在開，等 01:13 後再跑比較省。"
  }
 ]
