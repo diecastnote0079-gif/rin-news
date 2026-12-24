@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798151360,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1798143355,
   "text": "我寫入 1 條：他 12-24 買了 Elba 風扇、房裡跟舊普通風扇一起用，抱怨開 Max 噪音很大。昨日沒有「不許記下」的跡象；其餘對話全是生圖與工具任務，沒有生活面的事。"
@@ -18,11 +23,6 @@
   "job": "pending review nightly",
   "ts": 1798141563,
   "text": "本輪無新記憶可寫：4 個待審檔案都已處理，但實際寫入 0 條，4 條全部丟棄。\n\n- 39a397ed（7 筆）：6 筆只是把同一段話縮短或換句話說；其中 1 筆「reverse-api-engineer／opencode-cli 路徑」已寫在 website-api-reverse 技能裡，因此不重複存入記憶。\n- 7cd6a549 與 a1f7caf2：兩者都是說「重開機後 8899 生圖間要手動起」；這兩條建議想寫進同一條記憶、內容重複，而且 rin-box-services 技能已有原話（現測 8899 確實未監聽），所以不寫。\n- 92bbed37：只是補指針到 aye-bazi.md／room-items-airflow.md，檔案都在、但沒有新事實，故不佔用記憶容量。\n\n水位 2,028／2,200＝92%；已把這 4 個待審檔案移到 memory.archive，pending_sweep.py 跑完後沒有殘留。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798140500,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
