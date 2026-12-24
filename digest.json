@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-23",
-  "updated": "2026-12-23T20:00:00+08:00",
+  "date": "2026-12-24",
+  "updated": "2026-12-24T20:00:00+08:00",
   "items": [
     {
-      "text": "人中之龍 極／極 2 Steam 冬季特賣一折",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317374",
+      "text": "白金工作室《Project G.G.》確定暫停開發",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317475",
       "source": "巴哈 GNN",
-      "ts": 1798023983
+      "ts": 1798107622
     },
     {
-      "text": "AI 漫畫《傘葬》奪 Jump+ 新人連載第一掀爭議",
-      "link": "https://www.4gamers.com.tw/news/detail/84165/umbrella-funeral-ai-assisted-manga-wins-jump-plus-indie-serialization-rights-controversy",
+      "text": "《要塞英雄》用 AI 代打會被 Ban，網嘲 Epic 雙標",
+      "link": "https://www.4gamers.com.tw/news/detail/84188/fortnite-warns-ai-players-could-get-banned",
       "source": "4Gamers",
-      "ts": 1798018789
+      "ts": 1798098093
     },
     {
-      "text": "《蔚藍檔案》小春泳裝 1/7 模型開訂",
-      "link": "https://hobby.dengeki.com/news/3279141/",
-      "source": "電撃Hobby",
-      "ts": 1798020000
-    },
-    {
-      "text": "《藥屋少女的呢喃》貓貓 Q 版盲盒公仔開訂",
-      "link": "https://hobby.dengeki.com/news/3279246/",
-      "source": "電撃Hobby",
-      "ts": 1798023600
-    },
-    {
-      "text": "《斬擊豆腐》加 1v1 真人對戰模式",
-      "link": "https://www.4gamers.com.tw/news/detail/84167/free-web-game-zangeki-tofu-launch-1v1-pvp-mode",
-      "source": "4Gamers",
-      "ts": 1798022574
-    },
-    {
-      "text": "假 AI 工具攻擊增三倍，大馬日攔 52 萬惡意檔",
-      "link": "https://soyacincau.com/2026/12/23/kaspersky-blocked-522000-malicious-files-daily-in-2026-as-fake-ai-tool-attacks-tripled/",
+      "text": "RHB、Maybank2u 等多間網銀今天接連故障",
+      "link": "https://soyacincau.com/2026/12/24/rhb-bank-online-portal-mobile-banking-app-are-currently-down-xrs/",
       "source": "SoyaCincau",
-      "ts": 1798022802
+      "ts": 1798107583
     },
     {
-      "text": "Claude Opus 5.6、Sonnet 5.6 發布",
-      "link": "https://cyberq.tw/2026/12/22/anthropic-releases-opus-56-and-sonnet-56/",
-      "source": "CyberQ",
-      "ts": 1797898800
+      "text": "明年 1 月起 16 歲以下用 FB、IG、TikTok 要先驗年齡",
+      "link": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/",
+      "source": "SoyaCincau",
+      "ts": 1798096079
+    },
+    {
+      "text": "Arc 瀏覽器正式關閉，舊分頁要自己匯出",
+      "link": "https://www.inside.com.tw/article/43240-arc-browser-shutdown-december-22-export-tabs-import-dia-spaces-profiles-boosts-easels",
+      "source": "INSIDE",
+      "ts": 1798081920
+    },
+    {
+      "text": "Claude Code 作者教路：95% 工作改跑 Projects",
+      "link": "https://www.inside.com.tw/article/43247-claude-code-boris-cherny-12-habits-projects-cloud-auto-mode-verify-routines",
+      "source": "INSIDE",
+      "ts": 1798096020
+    },
+    {
+      "text": "hololive 桌寵《Desktop Mate》第 2 彈 DLC 上架",
+      "link": "https://www.4gamers.com.tw/news/detail/84193/hololive-desktop-mate-dlc-2-ninomae-inanis-mori-calliope-ducollab",
+      "source": "4Gamers",
+      "ts": 1798103722
     }
   ],
-  "discussion": "聖誕節和冬至洗版，克林·伊斯威特逝世衝上第二，Zelda 新消息也燒到 33 萬則；泰劇與偶像粉絲在刷 PondPhuwin、Wesley、Mela 好幾個聯名企劃，umno／Zahid 和政治消息照舊在榜，Opus 5.6 也擠進熱搜。"
+  "discussion": "大馬熱搜一半是政局（UMNO 部長集體請辭、元首下令留任），另一半是聖誕加泰劇 BL 粉刷 PondPhuwin、ForceBook 新企劃同韓國偶像（BTS、Yujin、Jaemin）；Clint Eastwood 以 96 歲離世，好多人都在懷念。"
 }

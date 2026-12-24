@@ -1,18 +1,23 @@
 [
  {
-  "job": "cex gaming digest",
-  "ts": 1798108536,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 10:04 UTC）\n\n<b>NEW 1 件</b>\n・Sonic & All Stars Racing Transformed（PS3: R3 ENG）　RM80／回RM26\n\n<b>RESTOCK 其餘 1 件</b>\n・Company of Heroes 3（PS5: R2 ENG）　售RM110／回RM55"
- },
- {
   "job": "gadgetbridge to ha",
-  "ts": 1798107937,
+  "ts": 1798118799,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
+  "job": "cex gaming digest",
+  "ts": 1798115735,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 12:03 UTC）\n\n<b>RESTOCK 其餘 4 件</b>\n・Gravity Rush Remastered（PS4: R2 ENG）　售RM200／回RM100\n・My Hero One's Justice（PS4: R3 ENG）　售RM70／回RM35\n・Our World is Ended（PS4: R2 ENG）　售RM35／回RM11\n・Toro Let's Party（PS3: R3 CHI）　售RM130／回RM43"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1798106675,
-  "text": "健康檢查：20261224180055（範圍 web，80193 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80193（與上次 80188 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80193 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224160055 → 20261224180055）\n\n全部正常"
+  "ts": 1798113858,
+  "text": "健康檢查：20261224200036（範圍 web，80198 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80198（與上次 80193 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80198 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224180055 → 20261224200036）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798113725,
+  "text": "📰 今天值得看的\n・白金工作室《Project G.G.》確定暫停開發，新作發布無期\n・《要塞英雄》用 AI 代打會被 Ban，網友嘲 Epic 雙標\n・RHB、Maybank2u 等多間網銀今天接連故障\n・明年 1 月起 16 歲以下用 FB、IG、TikTok 要先驗年齡\n・Arc 瀏覽器正式關閉，舊分頁要自己匯出\n・Claude Code 作者以 Ronald 風格公開用法：95% 工作改跑 Projects，整天掛雲端\n・hololive 桌寵《Desktop Mate》第 2 彈 DLC 上架，Ina 可與 Calli 同框\n\n🔥 今天在討論\n大馬熱搜一半是政局（UMNO 部長集體請辭、元首下令留任），另一半是聖誕、泰劇 BL 粉刷 PondPhuwin／ForceBook 新企劃同韓國偶像（BTS、Yujin、Jaemin）；Clint Eastwood 以 96 歲離世，好多人都在懷念。\n\n（結構化版本已寫入 `/home/rin/AI/news/digest.json`。）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1798040051,
   "text": "今天寫了 2 個 skill，各 1 條規則：kl-mall-directory 寫入「你一追問『還有嗎／沒有了嗎』，我就一次把已查到的清單全部列完，不再每輪只搜一批」；image-text-recovery 寫入「先認出圖中的物件或機型，不要用你之前的記憶直接套上去」。其餘的內容，像冷氣規格、CeX 準確度和 Anima 構圖融合，今天當場已經寫進對應 skill，因此沒有重複寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798027326,
-  "text": "📰 今天值得看的\n・「人中之龍 極／極 2」Steam 冬季特賣一折\n・AI 漫畫《傘葬》奪 Jump+ 新人連載第一，引發爭議\n・《蔚藍檔案》小春泳裝 1/7 模型開訂\n・《藥屋少女的呢喃》貓貓 Q 版盲盒公仔開訂\n・《斬擊豆腐》加 1v1 真人對戰模式\n・假 AI 工具攻擊增三倍，大馬每日攔 52 萬個惡意檔\n・Claude Opus 5.6、Sonnet 5.6 發布\n\n🔥 今天在討論\n聖誕與冬至話題刷滿熱搜榜，克林·伊斯威特逝世的消息衝上第二，Zelda 新消息也累積超過 33 萬則討論；泰劇與偶像粉絲在刷 PondPhuwin、Wesley、Mela 好幾個聯名企劃，umno、Zahid 相關的政治話題也仍在榜上，Opus 5.6 同樣擠進熱搜。\n\n📄 已寫入 `/home/rin/AI/news/digest.json`"
  },
  {
   "job": "記憶審計",
