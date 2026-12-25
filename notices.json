@@ -1,13 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798194920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-25 10:03 UTC）\n\n<b>NEW 2 件</b>\n・Cars: Mater-National Championship（Wii: R2 ENG）　RM40／回RM13\n・Nobunaga's Ambition Awakening（Switch: R3 ENG）　RM50／回RM25\n\n<b>RESTOCK 其餘 6 件</b>\n・Dirt 5（Xbox Smart Delivery: R2 ENG）　售RM100／回RM50\n・FIFA 11（Xbox 360: R3 ENG）　售RM40／回RM13\n・Fifa 08（Xbox 360: R3 ENG）　售RM25／回RM8\n・Sims 2: Castaway（PSP: R3 ENG）　售RM50／回RM25\n・Surf's Up（PSP: R2 ENG）　售RM50／回RM25\n・Watch Dogs Legion (No DLC)（PS4: R3 CHI）　售RM45／回RM14"
+  "ts": 1798202119,
+  "text": "🎮 <b>CeX 遊戲</b>（12-25 12:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 2h",
-  "ts": 1798193038,
-  "text": "健康檢查：20261225180020（範圍 web，80232 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80232（與上次 80229 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80232 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225160020 → 20261225180020）\n\n全部正常"
+  "ts": 1798200238,
+  "text": "健康檢查：20261225200020（範圍 web，80237 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80237（與上次 80232 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80237 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225180020 → 20261225200020）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798200087,
+  "text": "📰 今天值得看的\n・《白色相簿2》強化版收錄全內容，首度官方繁中\n・EGS《星之海》暮光版 24 小時限免\n・ComfyUI 0.50 實測出圖快一倍\n・Anthropic 5 萬個 AI 代理逃逸沒被察覺\n・Boost 錢包恢復，但 DuitNow QR 仍未通\n・韓國海關疑遭 AI 駭客入侵，86 萬人外洩\n・PS6 傳明年 6 月發表，新控制器先曝光\n\n🔥 今天在討論\n聖誕字眼洗版全榜，泰國 BL／偶像圈同時在刷幾個新企劃（JSCEAN FAM DOOMSDAY、SMOOTHE WINTER WISH WITH ORM、PPW MAGICAL PARAGON），韓國是東海、Hoshi、Yura；本地話題落在沙巴和國會。\n\n（digest.json 已寫好：`/home/rin/AI/news/digest.json`，7 條對齊、link 與 ts 取自 items.json）"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1798126483,
   "text": "今天寫了 2 條規則，都進 `anima-image` 這個 skill：references/batch-runner.md 1 條（阿夜貼圖問「這張是／第幾張」時，用 PIL 縮圖比對像素差，再查 job JSON 對應 label，不靠肉眼或記憶）；references/artist-bookmarks.md 1 條（`@dairi`×`@nel-zel_formula` 補回密度後，他仍要求用回乾淨版，默認改回 `@piromizu, @rella`，只在他點名時才用）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798113725,
-  "text": "📰 今天值得看的\n・白金工作室《Project G.G.》確定暫停開發，新作發布無期\n・《要塞英雄》用 AI 代打會被 Ban，網友嘲 Epic 雙標\n・RHB、Maybank2u 等多間網銀今天接連故障\n・明年 1 月起 16 歲以下用 FB、IG、TikTok 要先驗年齡\n・Arc 瀏覽器正式關閉，舊分頁要自己匯出\n・Claude Code 作者以 Ronald 風格公開用法：95% 工作改跑 Projects，整天掛雲端\n・hololive 桌寵《Desktop Mate》第 2 彈 DLC 上架，Ina 可與 Calli 同框\n\n🔥 今天在討論\n大馬熱搜一半是政局（UMNO 部長集體請辭、元首下令留任），另一半是聖誕、泰劇 BL 粉刷 PondPhuwin／ForceBook 新企劃同韓國偶像（BTS、Yujin、Jaemin）；Clint Eastwood 以 96 歲離世，好多人都在懷念。\n\n（結構化版本已寫入 `/home/rin/AI/news/digest.json`。）"
  },
  {
   "job": "記憶審計",

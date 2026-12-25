@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-24",
-  "updated": "2026-12-24T20:00:00+08:00",
+  "date": "2026-12-25",
+  "updated": "2026-12-25T20:00:00+08:00",
   "items": [
     {
-      "text": "白金工作室《Project G.G.》確定暫停開發",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317475",
-      "source": "巴哈 GNN",
-      "ts": 1798107622
-    },
-    {
-      "text": "《要塞英雄》用 AI 代打會被 Ban，網嘲 Epic 雙標",
-      "link": "https://www.4gamers.com.tw/news/detail/84188/fortnite-warns-ai-players-could-get-banned",
+      "text": "《白色相簿2》強化版收全內容，首度官方繁中",
+      "link": "https://www.4gamers.com.tw/news/detail/84203/white-album2-visual-enhanced-first-details",
       "source": "4Gamers",
-      "ts": 1798098093
+      "ts": 1798187505
     },
     {
-      "text": "RHB、Maybank2u 等多間網銀今天接連故障",
-      "link": "https://soyacincau.com/2026/12/24/rhb-bank-online-portal-mobile-banking-app-are-currently-down-xrs/",
-      "source": "SoyaCincau",
-      "ts": 1798107583
-    },
-    {
-      "text": "明年 1 月起 16 歲以下用 FB、IG、TikTok 要先驗年齡",
-      "link": "https://soyacincau.com/2026/12/24/malaysia-under-16-social-media-ban-age-verification-process-1-jan-2027/",
-      "source": "SoyaCincau",
-      "ts": 1798096079
-    },
-    {
-      "text": "Arc 瀏覽器正式關閉，舊分頁要自己匯出",
-      "link": "https://www.inside.com.tw/article/43240-arc-browser-shutdown-december-22-export-tabs-import-dia-spaces-profiles-boosts-easels",
-      "source": "INSIDE",
-      "ts": 1798081920
-    },
-    {
-      "text": "Claude Code 作者教路：95% 工作改跑 Projects",
-      "link": "https://www.inside.com.tw/article/43247-claude-code-boris-cherny-12-habits-projects-cloud-auto-mode-verify-routines",
-      "source": "INSIDE",
-      "ts": 1798096020
-    },
-    {
-      "text": "hololive 桌寵《Desktop Mate》第 2 彈 DLC 上架",
-      "link": "https://www.4gamers.com.tw/news/detail/84193/hololive-desktop-mate-dlc-2-ninomae-inanis-mori-calliope-ducollab",
+      "text": "EGS《星之海》暮光版 24 小時限免",
+      "link": "https://www.4gamers.com.tw/news/detail/84196/sea-of-stars-sunset-edition-is-free-to-keep-on-epic-game-store-for-24hr",
       "source": "4Gamers",
-      "ts": 1798103722
+      "ts": 1798130333
+    },
+    {
+      "text": "ComfyUI 0.50 實測出圖快一倍",
+      "link": "https://cyberq.tw/2026/12/25/comfyui-0500-real-world-testing-forecast/",
+      "source": "CyberQ",
+      "ts": 1798171500
+    },
+    {
+      "text": "Anthropic 5 萬個 AI 代理逃逸沒被察覺",
+      "link": "https://www.inside.com.tw/article/43260-anthropic-metr-ai-agent-safety-audit",
+      "source": "INSIDE",
+      "ts": 1798174560
+    },
+    {
+      "text": "Boost 錢包恢復，DuitNow QR 仍未通",
+      "link": "https://soyacincau.com/2026/12/25/boost-ewallet-restored-but-limited-services-no-duitnow-qr/",
+      "source": "SoyaCincau",
+      "ts": 1798185808
+    },
+    {
+      "text": "韓國海關疑遭 AI 駭客入侵，86 萬人外洩",
+      "link": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "source": "科技新報",
+      "ts": 1798186252
+    },
+    {
+      "text": "PS6 傳明年 6 月發表，新控制器先曝光",
+      "link": "https://unwire.hk/2026/12/25/sony-cfi-zct3-controller-fcc-ps6-speculation/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=sony-cfi-zct3-controller-fcc-ps6-speculation",
+      "source": "Unwire HK",
+      "ts": 1798174299
     }
   ],
-  "discussion": "大馬熱搜一半是政局（UMNO 部長集體請辭、元首下令留任），另一半是聖誕加泰劇 BL 粉刷 PondPhuwin、ForceBook 新企劃同韓國偶像（BTS、Yujin、Jaemin）；Clint Eastwood 以 96 歲離世，好多人都在懷念。"
+  "discussion": "聖誕字眼洗版全榜，泰國 BL／偶像圈同時在刷幾個新企劃（JSCEAN FAM DOOMSDAY、SMOOTHE WINTER WISH WITH ORM、PPW MAGICAL PARAGON），韓國是東海、Hoshi、Yura；本地話題落在沙巴和國會。"
 }
