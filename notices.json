@@ -1,5 +1,35 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798160426,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 53 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥37,226 → ¥36,888"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798158919,
+  "text": "🎮 <b>CeX 遊戲</b>（12-25 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798158841,
+  "text": "健康檢查：20261225083020（範圍 web，80207 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80207（與上次 80202 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80207 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261224220035 → 20261225083020）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798157422,
+  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.1.1（12 月 24 日推出）：修好了手機 Hermes app 連 v1.1.0 gateway 時登入失敗的問題；一條指令、三分鐘。今天就只有這件要動。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798156863,
+  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.1.1（12 月 24 日推出）：修好了手機 Hermes app 連 v1.1.0 gateway 時登入失敗的問題；一條指令、三分鐘。今天就只有這件要動。\n\n【AI 工具】\n1) Hermes Agent v1.1.1 — 補丁版，內容是修手機登入，另外打包了 v1.1.0 之後的 45 個 PR。\n→ 對我們：官方只點名了幾項（大量 subagent 會排隊並帶花費上限、真實瀏覽器 profile 可選、影片音檔跨回合保留），逐條清單要等 v1.2.0；你用 CLI＋Telegram，升不升都行。\n→ 結論：順手升，別把它當新功能。\n\n2) OpenCode v2.6.7（另有 opencode-native 0.1.0-preview.9）— 新增 Persistent 模式（限 Responses API 模型）、桌面／Web 能把整段對話匯出 Markdown/JSON、Files 面板內嵌 HTML 預覽。\n→ 對我們：這三樣全是桌面／Web 的東西，我們走 opencode-go API 那條線，用不到。\n→ 結論：不用管。\n\n3) Claude Code v2.1.354 — Opus 5.6／Sonnet 5.6 成為預設，1M context，每百萬 token 收 $4/$20 與 $2/$10。\n→ 對我們：你不走 Claude 那條線，價格也跟我們無關。\n→ 結論：不用管。\n\n4) 沙箱兩支：anthropics/sandbox-runtime（8.3k⭐）＋ pydantic/monty — 前者在 OS 層限制任意程式的檔案與網路、不需要容器；後者是 Rust 寫的 Python 沙箱，專門拿來跑 AI 生成的程式。\n→ 對我們：rin-box 跑 cron 腳本，想再加一層強制限制的話比 docker 輕，但現在的閘門夠用。\n→ 結論：觀察就好。\n\n【🔧 新奇專案】\n・OpenIHU（x119/OpenIHU）：Volvo 舊 Sensus 車機的開源社群——車廠把聯網 app 全關了不補，他們自己重寫，已做出全螢幕 CarPlay、把手機導航投射到駕駛儀表。好玩在車主群自己拆車機自己寫，原廠說不修就自己修。\n・Ombrine：純 Go 從零寫的瀏覽器，HTML／CSS／JS／SVG／PDF／WebRTC 引擎全自己來，不用 Blink／WebKit／Gecko，聖誕夜才發 0.1.0。好玩在沒有 JIT、沒有擴充、沒有 DRM，慢；但 `-dump -reader -markdown URL` 可以直接把網頁轉 Markdown，還內建 MCP server 讓 agent 開瀏覽器。\n・TinyRink：拿手機對著桌上冰球拍，即時追蹤球跟 12 根球員桿（4,7"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798155027,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3413▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2946▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798151360,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -30,11 +60,6 @@
   "text": "今天寫了 2 條規則，都進 `anima-image` 這個 skill：references/batch-runner.md 1 條（阿夜貼圖問「這張是／第幾張」時，用 PIL 縮圖比對像素差，再查 job JSON 對應 label，不靠肉眼或記憶）；references/artist-bookmarks.md 1 條（`@dairi`×`@nel-zel_formula` 補回密度後，他仍要求用回乾淨版，默認改回 `@piromizu, @rella`，只在他點名時才用）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798122935,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-24 14:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・F1 2016（PS4: R2 ENG）　售RM100／回RM50"
- },
- {
   "job": "cex 2h",
   "ts": 1798121055,
   "text": "健康檢查：20261224220035（範圍 web，80202 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80202（與上次 80198 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80202 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224200036 → 20261224220035）\n\n全部正常"
@@ -43,31 +68,6 @@
   "job": "今日新聞",
   "ts": 1798113725,
   "text": "📰 今天值得看的\n・白金工作室《Project G.G.》確定暫停開發，新作發布無期\n・《要塞英雄》用 AI 代打會被 Ban，網友嘲 Epic 雙標\n・RHB、Maybank2u 等多間網銀今天接連故障\n・明年 1 月起 16 歲以下用 FB、IG、TikTok 要先驗年齡\n・Arc 瀏覽器正式關閉，舊分頁要自己匯出\n・Claude Code 作者以 Ronald 風格公開用法：95% 工作改跑 Projects，整天掛雲端\n・hololive 桌寵《Desktop Mate》第 2 彈 DLC 上架，Ina 可與 Calli 同框\n\n🔥 今天在討論\n大馬熱搜一半是政局（UMNO 部長集體請辭、元首下令留任），另一半是聖誕、泰劇 BL 粉刷 PondPhuwin／ForceBook 新企劃同韓國偶像（BTS、Yujin、Jaemin）；Clint Eastwood 以 96 歲離世，好多人都在懷念。\n\n（結構化版本已寫入 `/home/rin/AI/news/digest.json`。）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798074062,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥37,227 → ¥37,226"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798072474,
-  "text": "健康檢查：20261224083056（範圍 web，80158 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80158（與上次 80158 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80158 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261223220055 → 20261224083056）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798071058,
-  "text": "【⚡ 建議動手】\n1. 升級 Hermes 到 v1.1.0：執行 `hermes update`，大約 5 分鐘。升級前先看完第一節第 1 則列出的三個注意事項，特別是 dashboard 那條，不然升級完會打不開。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798070544,
-  "text": "🤖 AI 工具＋新奇日報｜12/24 (๑•̀ㅂ•́)و\n\n【⚡ 建議動手】\n1. 升級 Hermes 到 v1.1.0：執行 `hermes update`，大約 5 分鐘。升級前先看完第一節第 1 則列出的三個注意事項，特別是 dashboard 那條，不然升級完會打不開。\n\n【第一節｜AI 工具】\n1. Hermes Agent v1.1.0（12/23 20:36 UTC 發布，v1.0.1–v1.0.8 的改動一次補齊）\n會影響到你的有三件事：終端命令讀不到 Hermes、插件、MCP 的密鑰；skills.sh、ClawHub 不再作為技能來源，已被撤銷的技能不再載入；`hermes dashboard` 改用一次性連結，如果你經 Tailscale Serve 開 dashboard，要先設定 `dashboard.public_url`。\n結論：值得升級，但先處理這三件事；新預設會消耗額外 token（提示建議每次多一次模型請求、goal 上限從 20 提高到 250 回合），擔心額度的話就執行 `hermes config set display.prompt_suggestions false`。\n\n2. OpenCode v2.6.7（12/22）\n這是什麼：Persistent 模式擴到更多 Responses API 模型、session 可匯出 Markdown／JSON、Code Mode 的 shell 輸出上限提高到 1 MiB。\n對我們：這些都是 Desktop／Web 介面層的改動，而你用的是 opencode-go 那條模型路由，所以用不到。\n結論：觀察就好，不用急著升。\n\n3. Muse Glimmer 1.5 30B（Meta Superintelligence Labs，12 月開權重）\n這是什麼：30B 級模型，llama.cpp 當天就開 PR（#35153）支援它的視覺與影片輸入。\n對我們：30B 塞不進 3070 Ti 的 8GB VRAM，要跑得靠量化加 offload，速度不值得。\n結論：觀察就好，這張卡輪不到它。\n\n4. Claude Code 2.1.354（12/21）\n這是什麼：把 Opus 5.6、Sonnet 5.6 設成預設；之後 2.1.355–357 三版只寫「bug fixes and reliability improvements」。\n對我們：模型固定用 deepseek-v4.1-flash，所以 Claude 那條路線不動。\n結論：不用管。\n\n【第二節｜🔧 新奇專案】\n1. Poseidon's Kiss（github.com/noclipepe/poseidons-kiss，12/20 開的專案）— 用 2D 流體模擬算馬桶水花能噴多高，跑了 54 種盆型、888 次模擬"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798068662,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4044▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3410▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2941▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
