@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-25T14:52:13+08:00",
+ "updated": "2026-12-25T16:55:02+08:00",
  "count": 152,
  "items": [
+  {
+   "cat": "game",
+   "title": "韓國VTuber用奇諾比奧聲線唱甜點國歌",
+   "note": "StelLive 聖誕直播片段公開，四名成員用瑪利歐奇諾比奧的聲音唱歌，被笑問精神狀態還好嗎。",
+   "source": "udn 遊戲角落",
+   "ts": 1798184597,
+   "added": "2026-12-25T16:55:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "兔田佩克拉喊要讓潤羽露西婭「復活」",
+   "note": "平安夜線下凸待直播開播才發現忘了通知同期，還說今年禮物很豪華。",
+   "source": "udn 遊戲角落",
+   "ts": 1798181046,
+   "added": "2026-12-25T16:55:02+08:00"
+  },
   {
    "cat": "tech",
    "title": "PS6 傳 2027 年 6 月發表 Sony 神秘新手掣曝光",
@@ -11,12 +27,28 @@
    "added": "2026-12-25T14:52:13+08:00"
   },
   {
+   "cat": "game",
+   "title": "Steam限免《Simple Farm》將下架",
+   "note": "開發者宣布為 2027 年新作騰空間，舊作農場生存遊戲退出 Steam 商店，限時免費。",
+   "source": "4Gamers",
+   "ts": 1798172967,
+   "added": "2026-12-25T16:55:02+08:00"
+  },
+  {
    "cat": "tech",
    "title": "Xbox Series S 被改成掌機 玩 GTA 6 約 1 小時",
    "note": "Reddit 用戶把家用主機 Xbox Series S 硬改成內置電池的掌機，代價是玩 GTA 6 只夠約 1 小時。",
    "source": "Unwire HK",
    "ts": 1798172160,
    "added": "2026-12-25T14:52:13+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Steam限免《深兔子洞》預告下架",
+   "note": "像素心理恐怖小品，開發者公告將下架但沒說日期和原因，十分鐘玩完。",
+   "source": "4Gamers",
+   "ts": 1798171185,
+   "added": "2026-12-25T16:55:02+08:00"
   },
   {
    "cat": "tech",
@@ -1185,38 +1217,6 @@
    "source": "udn 遊戲角落",
    "ts": 1797582700,
    "added": "2026-12-18T17:34:11+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "免費網頁佔地遊戲《Claim Your Country》Threads 爆紅",
-   "note": "一人開發：用 IP 認證本地人才能奪回領土，玩家在 Threads 號召把台灣塗成帝國。",
-   "source": "4Gamers",
-   "ts": 1797576568,
-   "added": "2026-12-18T15:31:19+08:00"
-  },
-  {
-   "cat": "tech",
-   "title": "Intel Nova Lake 中階 Core Ultra 跑分曝光",
-   "note": "Core Ultra 7、Ultra 5 多核效能比前代提升 23～30%，發表前實測接連流出。",
-   "source": "電腦王阿達",
-   "ts": 1797576491,
-   "added": "2026-12-18T15:31:19+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《女王之刃 Re:Build》推 R18 爆衣 DLC",
-   "note": "經典爆衣動畫改編的肉鴿卡牌遊戲，DLC 還原最早期的擦邊內容。",
-   "source": "4Gamers",
-   "ts": 1797575595,
-   "added": "2026-12-18T15:31:19+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "Rabi x Laby 四代重製 2027/4/22 登 Switch 2",
-   "note": "Gematsu：系列四作全重製《The Forgotten Story》先在 2027 年 4 月 22 日推出日版。",
-   "source": "Gematsu",
-   "ts": 1797575302,
-   "added": "2026-12-18T15:31:19+08:00"
   }
  ]
 }
