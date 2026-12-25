@@ -1,24 +1,24 @@
 {
- "updated": 1798221620,
+ "updated": 1798228820,
  "quota": {
   "rolling": 100,
   "weekly": 85,
   "monthly": 89,
-  "reset_rolling": "4h 59m",
-  "reset_weekly": "2d 5h",
-  "reset_monthly": "22d 23h"
+  "reset_rolling": "3h 3m",
+  "reset_weekly": "2d 3h",
+  "reset_monthly": "22d 21h"
  },
  "host": {
-  "load": 0.4,
-  "mem_pct": 21,
+  "load": 0.17,
+  "mem_pct": 22,
   "disk_pct": 25,
   "disk_free_gb": 317,
-  "uptime_h": 25
+  "uptime_h": 27
  },
  "memory": {
   "memory": {
-   "pct": 99,
-   "chars": 2177,
+   "pct": 98,
+   "chars": 2157,
    "limit": 2200
   },
   "user": {
@@ -29,10 +29,8 @@
  },
  "cron": {
   "enabled": 38,
-  "failed": 1,
-  "failed_names": [
-   "gadgetbridge-to-ha"
-  ]
+  "failed": 0,
+  "failed_names": []
  },
  "reminders": []
 }
