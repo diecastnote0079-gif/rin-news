@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798166120,
+  "text": "🎮 <b>CeX 遊戲</b>（12-25 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798164238,
+  "text": "健康檢查：20261225100020（範圍 web，80207 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80207（與上次 80207 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80207 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261225083020 → 20261225100020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798162223,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1798160426,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 53 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥37,226 → ¥36,888"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798158919,
-  "text": "🎮 <b>CeX 遊戲</b>（12-25 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -28,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1798155027,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3413▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2946▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798151360,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1798126483,
   "text": "今天寫了 2 條規則，都進 `anima-image` 這個 skill：references/batch-runner.md 1 條（阿夜貼圖問「這張是／第幾張」時，用 PIL 縮圖比對像素差，再查 job JSON 對應 label，不靠肉眼或記憶）；references/artist-bookmarks.md 1 條（`@dairi`×`@nel-zel_formula` 補回密度後，他仍要求用回乾淨版，默認改回 `@piromizu, @rella`，只在他點名時才用）。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798121055,
-  "text": "健康檢查：20261224220035（範圍 web，80202 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80202（與上次 80198 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80202 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261224200036 → 20261224220035）\n\n全部正常"
  },
  {
   "job": "今日新聞",
