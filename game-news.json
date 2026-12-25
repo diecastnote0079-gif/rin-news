@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T22:01:00+08:00",
- "count": 147,
+ "updated": "2026-12-26T00:04:40+08:00",
+ "count": 144,
  "items": [
   {
    "cat": "game",
@@ -9,6 +9,14 @@
    "source": "巴哈 GNN",
    "ts": 1798203601,
    "added": "2026-12-25T22:01:00+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Sugar Lies for Switch 將於 2027 年 4 月 28 日發售",
+   "note": "戀愛視覺小說《Sugar Lies》Switch 版定 2027 年 4 月 28 日推出。",
+   "source": "Gematsu",
+   "ts": 1798189239,
+   "added": "2026-12-26T00:04:40+08:00"
   },
   {
    "cat": "game",
@@ -1145,38 +1153,6 @@
    "source": "Gematsu",
    "ts": 1797609809,
    "added": "2026-12-19T01:53:42+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《Romancing SaGa 3: Destinies United》公開同行夥伴與戰爭模式詳情",
-   "note": "Square Enix 釋出新內容資訊：更多同行夥伴、四魔貴族、深淵之門，另加可打大規模會戰的「戰爭模式」。",
-   "source": "Gematsu",
-   "ts": 1797605028,
-   "added": "2026-12-18T23:48:31+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《007 First Light》續作開發中",
-   "note": "IO Interactive 宣布《007 First Light》續作已在開發，時隔不到一年。",
-   "source": "Gematsu",
-   "ts": 1797603326,
-   "added": "2026-12-18T23:48:31+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "hololive 年末《瑪利歐賽車 8》大會因人亂入臨時喊卡",
-   "note": "遭到作弊玩家干擾，比完第一輪預賽就宣布取消整場比賽。",
-   "source": "4Gamers",
-   "ts": 1797602641,
-   "added": "2026-12-18T23:48:31+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《槍神 G.O.R.E. 血熱》2027 年 3 月 25 日發售",
-   "note": "SEGA 宣布 IGGYMOB 開發的槍戰動作新作登上 PS5 與 Steam，主打進化破壞美學。",
-   "source": "巴哈 GNN",
-   "ts": 1797600353,
-   "added": "2026-12-18T23:48:31+08:00"
   }
  ]
 }
