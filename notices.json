@@ -1,13 +1,18 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1798212804,
+  "text": "修改了 anima-image 的 references/suggestive-prompt-notes.md，共 1 條：當他問細節有沒有少，第一句就先貼該輪 prompt 原文（POS／NEG）。"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1798202119,
-  "text": "🎮 <b>CeX 遊戲</b>（12-25 12:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1798209320,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-25 14:03 UTC）\n\n<b>NEW 1 件</b>\n・Bionic Commando（PS3: R3 ENG）　RM35／回RM8\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Armored Core: Verdict Day（PS3: R3 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 4 件</b>\n・Kinect Sports Rivals (Kinect Required)（Xbox One: R2 ENG）　售RM40／回RM13\n・Monster Energy Supercross 5 (No DLC)（PS4: R2 ENG）　售RM70／回RM35\n・PGA Tour 2K25（PS5: R2 ENG）　售RM150／回RM75\n・Spec Ops: Line, The/ Borderlands 2/ Mafia 2（PS3: R2 ENG）　售RM45／回RM14"
  },
  {
   "job": "cex 2h",
-  "ts": 1798200238,
-  "text": "健康檢查：20261225200020（範圍 web，80237 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80237（與上次 80232 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80237 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225180020 → 20261225200020）\n\n全部正常"
+  "ts": 1798207441,
+  "text": "健康檢查：20261225220021（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80237 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225200020 → 20261225220021）\n\n全部正常"
  },
  {
   "job": "今日新聞",
@@ -58,11 +63,6 @@
   "job": "pending review nightly",
   "ts": 1798141563,
   "text": "本輪無新記憶可寫：4 個待審檔案都已處理，但實際寫入 0 條，4 條全部丟棄。\n\n- 39a397ed（7 筆）：6 筆只是把同一段話縮短或換句話說；其中 1 筆「reverse-api-engineer／opencode-cli 路徑」已寫在 website-api-reverse 技能裡，因此不重複存入記憶。\n- 7cd6a549 與 a1f7caf2：兩者都是說「重開機後 8899 生圖間要手動起」；這兩條建議想寫進同一條記憶、內容重複，而且 rin-box-services 技能已有原話（現測 8899 確實未監聽），所以不寫。\n- 92bbed37：只是補指針到 aye-bazi.md／room-items-airflow.md，檔案都在、但沒有新事實，故不佔用記憶容量。\n\n水位 2,028／2,200＝92%；已把這 4 個待審檔案移到 memory.archive，pending_sweep.py 跑完後沒有殘留。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1798126483,
-  "text": "今天寫了 2 條規則，都進 `anima-image` 這個 skill：references/batch-runner.md 1 條（阿夜貼圖問「這張是／第幾張」時，用 PIL 縮圖比對像素差，再查 job JSON 對應 label，不靠肉眼或記憶）；references/artist-bookmarks.md 1 條（`@dairi`×`@nel-zel_formula` 補回密度後，他仍要求用回乾淨版，默認改回 `@piromizu, @rella`，只在他點名時才用）。"
  },
  {
   "job": "記憶審計",
