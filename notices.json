@@ -1,5 +1,15 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1798229750,
+  "text": "今晚沒有。\n\n昨天（12-25）他發的訊息除了自動的 Carousell 判斷外，全部都是在叫我去生成圖片（換角色、換主題、換構圖、調整風格），講的都是工作，沒有一句是去哪裡、身體或心情、想吃想買、對生活的想法這類內容。沒看到「不許記下」的跡象，但也沒有值得寫進 fact_store 的生活事實。\n\n（有一點比較可惜：壓縮摘要裡提到「買了 Elba 風扇、開 max 噪音很大」，但那是更早以前的對話，已經被壓縮進摘要裡，不能確定是不是昨天的事；既然不能確定，就沒寫。）"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798228832,
+  "text": "已清掉 0 筆（收件匣剩 36 筆）。備份 `pb_data-20261226-040025.tar.gz`，116.4MB，裡面有 data.db 和 906 個 storage 檔案；沒有 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1798228519,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-25T14:03:54Z\n • 本機最後一輪 5.9 小時前（20261225220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（25 天前）→ 期間的決定沒有落點"
@@ -58,16 +68,6 @@
   "job": "社群熱度",
   "ts": 1798155027,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3413▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2946▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1798143355,
-  "text": "我寫入 1 條：他 12-24 買了 Elba 風扇、房裡跟舊普通風扇一起用，抱怨開 Max 噪音很大。昨日沒有「不許記下」的跡象；其餘對話全是生圖與工具任務，沒有生活面的事。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1798142439,
-  "text": "DuckX3 維護已跑完：收件匣清除 0 筆，現剩 36 筆；備份 `~/backups/pb_data-20261225-040025.tar.gz`（117MB）含 `pb_data/data.db` 與 906 個 storage 檔案，舊備份 `pb_data-20261211` 已刪。無 FAILED。"
  },
  {
   "job": "記憶審計",
