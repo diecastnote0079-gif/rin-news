@@ -1,5 +1,15 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798252519,
+  "text": "🎮 <b>CeX 遊戲</b>（12-26 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798250639,
+  "text": "健康檢查：20261226100021（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80249 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261226083020 → 20261226100021）\n\n全部正常"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798249100,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -8,11 +18,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1798246826,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 53 → 55 件\n   最低在售 ¥53,900 → ¥53,800"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798245319,
-  "text": "🎮 <b>CeX 遊戲</b>（12-26 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1798212804,
   "text": "修改了 anima-image 的 references/suggestive-prompt-notes.md，共 1 條：當他問細節有沒有少，第一句就先貼該輪 prompt 原文（POS／NEG）。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798207441,
-  "text": "健康檢查：20261225220021（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80237 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225200020 → 20261225220021）\n\n全部正常"
  },
  {
   "job": "今日新聞",
