@@ -1,18 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798259962,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1798252519,
-  "text": "🎮 <b>CeX 遊戲</b>（12-26 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1798259720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 04:03 UTC）\n\n<b>NEW 2 件</b>\n・Baten Kaitos I & II HD Remaster (No DLC)（Switch: R3 ENG）　RM150／回RM75\n・Goblin Slayer: Another Adventurer Nightmare Feast (No DLC)（Switch: R3 ENG）　RM220／回RM110\n\n<b>RESTOCK 其餘 2 件</b>\n・Alice: Madness Returns (No DLC)（PS3: R3 ENG）　售RM160／回RM80\n・Pro Evolution Soccer 2011（3DS: R2 ENG）　售RM60／回RM30"
  },
  {
   "job": "cex 2h",
-  "ts": 1798250639,
-  "text": "健康檢查：20261226100021（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80249 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261226083020 → 20261226100021）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798249100,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "ts": 1798257840,
+  "text": "健康檢查：20261226120020（範圍 web，80262 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80262（與上次 80249 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80262 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226100021 → 20261226120020）\n\n全部正常"
  },
  {
   "job": "SNKRDUNK 卡價",
