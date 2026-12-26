@@ -1,18 +1,23 @@
 [
  {
   "job": "gadgetbridge to ha",
-  "ts": 1798281679,
+  "ts": 1798292540,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1798281320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 10:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・NBA 2K27（PS5: R3 ENG）　售RM250／回RM125\n\n<b>RESTOCK 其餘 4 件</b>\n・Call of Duty: Modern Warfare III（PS4: R2 ENG）　售RM220／回RM110\n・Final Fantasy Resonance（Switch 2: R3 CHI）　售RM210／回RM105\n・Splatoon 2（Switch: R3 ENG）　售RM70／回RM35\n・Splatterhouse（PS3: R3 ENG）　售RM210／回RM105"
+  "ts": 1798288520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 12:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Saints Row（Xbox 360: R2 ENG）　售RM50／回RM25"
  },
  {
   "job": "cex 2h",
-  "ts": 1798279440,
-  "text": "健康檢查：20261226180021（範圍 web，80303 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80303（與上次 80282 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80303 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226160020 → 20261226180021）\n\n全部正常"
+  "ts": 1798286640,
+  "text": "健康檢查：20261226200021（範圍 web，80319 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80319（與上次 80303 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80319 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226180021 → 20261226200021）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798286507,
+  "text": "📰 今天值得看的\n・Maybank2u 網銀停擺，MAE 限額縮水（CIMB 也改限額，今天起生效）\n・ANK 4:3 險勝越南 FPL，進 AIC 決賽（GCS 唯一希望）\n・EGS 今起 24 小時限免《DEATHLOOP》\n・超電磁砲第 4 季定名 F，監獄脫逃\n・《薩爾達傳說》真人電影首支預告公開\n・倉頡發明人朱邦復辭世，享年 89 歲\n・Google 開源工具替 AI 代理補長期記憶\n\n🔥 今天在討論\n馬來西亞 X 還是聖誕跟 Boxing Day 氣氛，夾著一整排泰劇 BL 和泰星（#LoversAndGangstersEP9、FreenBecky、MrFanboy 曼谷演唱會），韓國那邊 SHINee、T-ara 老團也刷得不小；政治線在燒古巴、中國、菲律賓，加上 Sabah 和 ECRL。\n\ndigest.json 已覆寫：/home/rin/AI/news/digest.json（7 條，連結全部對回 items.json）。"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1798212804,
   "text": "修改了 anima-image 的 references/suggestive-prompt-notes.md，共 1 條：當他問細節有沒有少，第一句就先貼該輪 prompt 原文（POS／NEG）。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798200087,
-  "text": "📰 今天值得看的\n・《白色相簿2》強化版收錄全內容，首度官方繁中\n・EGS《星之海》暮光版 24 小時限免\n・ComfyUI 0.50 實測出圖快一倍\n・Anthropic 5 萬個 AI 代理逃逸沒被察覺\n・Boost 錢包恢復，但 DuitNow QR 仍未通\n・韓國海關疑遭 AI 駭客入侵，86 萬人外洩\n・PS6 傳明年 6 月發表，新控制器先曝光\n\n🔥 今天在討論\n聖誕字眼洗版全榜，泰國 BL／偶像圈同時在刷幾個新企劃（JSCEAN FAM DOOMSDAY、SMOOTHE WINTER WISH WITH ORM、PPW MAGICAL PARAGON），韓國是東海、Hoshi、Yura；本地話題落在沙巴和國會。\n\n（digest.json 已寫好：`/home/rin/AI/news/digest.json`，7 條對齊、link 與 ts 取自 items.json）"
  },
  {
   "job": "記憶審計",
