@@ -1,13 +1,38 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798249100,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798246826,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 53 → 55 件\n   最低在售 ¥53,900 → ¥53,800"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798245319,
+  "text": "🎮 <b>CeX 遊戲</b>（12-26 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798245240,
+  "text": "健康檢查：20261226083020（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80249 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261225220021 → 20261226083020）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798243824,
+  "text": "⚡ 建議動手\n1. `hermes update` 升到 v1.1.1（約 2 分鐘）：從 v1.1.0 起，每個工具都可以設定 allow、ask、deny，把「裝套件、改設定先問」從口頭约定變成必須遵守的規則；v1.1.1 還另外修好了 v1.1.0 的 gateway 會讓手機 app 登入失敗的問題。我已經對照過 release notes。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798243277,
+  "text": "⚡ 建議動手\n1. `hermes update` 升到 v1.1.1（約 2 分鐘）：v1.1.0 起每個工具都可以設 allow／ask／deny，把「裝套件、改設定先問」從口頭變成硬規則；v1.1.1 另外修好「v1.1.0 的 gateway 會讓手機 app 登入失敗」的問題。我已經對過 release notes。\n\n第一節｜AI 工具\n1. Hermes Agent v1.1.0、v1.1.1（12/23、12/24）\n是什麼：電腦操作改成一次規劃多步，壓縮改在背景做（約 0.1 秒），斷線後 6 小時內可以續跑，`hermes machines add` 能正式管 SSH 機。\n對我們：approvals.tools 對應到我們的許可邊界；skills 的安裝也收緊成只收 GitHub，不再從 skills.sh 或 ClawHub 拉。\n結論：值得試（就是上面那條 update）。\n\n2. Ideogram 4.6 Dev 放權重（12/9）\n是什麼：本地可跑的版本，官方建議 24GB，nf4 是 14GB；有 Reddit 用戶在 8GB 的 3070 筆電上用 ZPix 跑 1280×736 約 29 秒（我們沒實測）。\n對我們：生圖線固定三條，要換線得先清隊列，8GB 跑這條太邊緣。\n結論：觀察就好。\n\n3. Qwen4-35B-A3B Unbound v2.0＋Muse Glimmer 1.5 30B Unbound（12/21）\n是什麼：社群的「解限」版，作者自報拒答率 0.1%、迴圈少 4 倍。\n對我們：30B、35B 上不了 8GB 的 3070 Ti，主力文字模型仍然是雲端的 deepseek flash。\n結論：不用管。\n\n🔧 新奇專案\n1. mediacutlet/pocket-tank — 14M 參數小模型（從 26B 蒸餾成 7.56MB）跑在 $8 的 ESP32-S3 上，離線決定魚缸裡每條魚要吃、探索還是社交。\n有趣在整顆「腦」從 flash 讀、完全不連網，模型不確定時魚會看得見地遲疑；有 PC 模擬器，可以先玩再考慮買板。\n\n2. JlordS32/yesterdays-ghost — Windows 的半透明鬼影滑鼠，重播你昨天同一時刻的滑鼠軌跡，按 Ctrl+Alt+G 還能跟昨天的自己比賽點圈。\n玩味在桌寵就是「昨天的你」，只錄位置和點擊，不錄鍵盤、畫面、視窗名；上週新開的 repo、0 星，屬實驗品。\n\n3. Chingyim/Clack-Clack — 十五隻貓的鍵鼠同步桌寵，你打字牠伸爪，打機轉手柄、聽歌轉打碟，全本機、不存按鍵歷史。\n中文 repo、1.3k 星，macOS 和 Windows 都出安裝包，我們兩台機各中一台。"
+ },
+ {
   "job": "社群熱度",
   "ts": 1798241428,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2947▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798238240,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -35,11 +60,6 @@
   "text": "修改了 anima-image 的 references/suggestive-prompt-notes.md，共 1 條：當他問細節有沒有少，第一句就先貼該輪 prompt 原文（POS／NEG）。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798209320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-25 14:03 UTC）\n\n<b>NEW 1 件</b>\n・Bionic Commando（PS3: R3 ENG）　RM35／回RM8\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Armored Core: Verdict Day（PS3: R3 ENG）　售RM240／回RM120\n\n<b>RESTOCK 其餘 4 件</b>\n・Kinect Sports Rivals (Kinect Required)（Xbox One: R2 ENG）　售RM40／回RM13\n・Monster Energy Supercross 5 (No DLC)（PS4: R2 ENG）　售RM70／回RM35\n・PGA Tour 2K25（PS5: R2 ENG）　售RM150／回RM75\n・Spec Ops: Line, The/ Borderlands 2/ Mafia 2（PS3: R2 ENG）　售RM45／回RM14"
- },
- {
   "job": "cex 2h",
   "ts": 1798207441,
   "text": "健康檢查：20261225220021（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80237 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261225200020 → 20261225220021）\n\n全部正常"
@@ -48,26 +68,6 @@
   "job": "今日新聞",
   "ts": 1798200087,
   "text": "📰 今天值得看的\n・《白色相簿2》強化版收錄全內容，首度官方繁中\n・EGS《星之海》暮光版 24 小時限免\n・ComfyUI 0.50 實測出圖快一倍\n・Anthropic 5 萬個 AI 代理逃逸沒被察覺\n・Boost 錢包恢復，但 DuitNow QR 仍未通\n・韓國海關疑遭 AI 駭客入侵，86 萬人外洩\n・PS6 傳明年 6 月發表，新控制器先曝光\n\n🔥 今天在討論\n聖誕字眼洗版全榜，泰國 BL／偶像圈同時在刷幾個新企劃（JSCEAN FAM DOOMSDAY、SMOOTHE WINTER WISH WITH ORM、PPW MAGICAL PARAGON），韓國是東海、Hoshi、Yura；本地話題落在沙巴和國會。\n\n（digest.json 已寫好：`/home/rin/AI/news/digest.json`，7 條對齊、link 與 ts 取自 items.json）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798160426,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 53 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥37,226 → ¥36,888"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798158841,
-  "text": "健康檢查：20261225083020（範圍 web，80207 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80207（與上次 80202 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80207 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261224220035 → 20261225083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798157422,
-  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.1.1（12 月 24 日推出）：修好了手機 Hermes app 連 v1.1.0 gateway 時登入失敗的問題；一條指令、三分鐘。今天就只有這件要動。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798156863,
-  "text": "⚡ 建議動手\n・`hermes update` 升到 v1.1.1（12 月 24 日推出）：修好了手機 Hermes app 連 v1.1.0 gateway 時登入失敗的問題；一條指令、三分鐘。今天就只有這件要動。\n\n【AI 工具】\n1) Hermes Agent v1.1.1 — 補丁版，內容是修手機登入，另外打包了 v1.1.0 之後的 45 個 PR。\n→ 對我們：官方只點名了幾項（大量 subagent 會排隊並帶花費上限、真實瀏覽器 profile 可選、影片音檔跨回合保留），逐條清單要等 v1.2.0；你用 CLI＋Telegram，升不升都行。\n→ 結論：順手升，別把它當新功能。\n\n2) OpenCode v2.6.7（另有 opencode-native 0.1.0-preview.9）— 新增 Persistent 模式（限 Responses API 模型）、桌面／Web 能把整段對話匯出 Markdown/JSON、Files 面板內嵌 HTML 預覽。\n→ 對我們：這三樣全是桌面／Web 的東西，我們走 opencode-go API 那條線，用不到。\n→ 結論：不用管。\n\n3) Claude Code v2.1.354 — Opus 5.6／Sonnet 5.6 成為預設，1M context，每百萬 token 收 $4/$20 與 $2/$10。\n→ 對我們：你不走 Claude 那條線，價格也跟我們無關。\n→ 結論：不用管。\n\n4) 沙箱兩支：anthropics/sandbox-runtime（8.3k⭐）＋ pydantic/monty — 前者在 OS 層限制任意程式的檔案與網路、不需要容器；後者是 Rust 寫的 Python 沙箱，專門拿來跑 AI 生成的程式。\n→ 對我們：rin-box 跑 cron 腳本，想再加一層強制限制的話比 docker 輕，但現在的閘門夠用。\n→ 結論：觀察就好。\n\n【🔧 新奇專案】\n・OpenIHU（x119/OpenIHU）：Volvo 舊 Sensus 車機的開源社群——車廠把聯網 app 全關了不補，他們自己重寫，已做出全螢幕 CarPlay、把手機導航投射到駕駛儀表。好玩在車主群自己拆車機自己寫，原廠說不修就自己修。\n・Ombrine：純 Go 從零寫的瀏覽器，HTML／CSS／JS／SVG／PDF／WebRTC 引擎全自己來，不用 Blink／WebKit／Gecko，聖誕夜才發 0.1.0。好玩在沒有 JIT、沒有擴充、沒有 DRM，慢；但 `-dump -reader -markdown URL` 可以直接把網頁轉 Markdown，還內建 MCP server 讓 agent 開瀏覽器。\n・TinyRink：拿手機對著桌上冰球拍，即時追蹤球跟 12 根球員桿（4,7"
  },
  {
   "job": "記憶審計",
