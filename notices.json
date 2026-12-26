@@ -1,5 +1,15 @@
 [
  {
+  "job": "社群熱度",
+  "ts": 1798241428,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2947▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798238240,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1798229750,
   "text": "今晚沒有。\n\n昨天（12-25）他發的訊息除了自動的 Carousell 判斷外，全部都是在叫我去生成圖片（換角色、換主題、換構圖、調整風格），講的都是工作，沒有一句是去哪裡、身體或心情、想吃想買、對生活的想法這類內容。沒看到「不許記下」的跡象，但也沒有值得寫進 fact_store 的生活事實。\n\n（有一點比較可惜：壓縮摘要裡提到「買了 Elba 風扇、開 max 噪音很大」，但那是更早以前的對話，已經被壓縮進摘要裡，不能確定是不是昨天的事；既然不能確定，就沒寫。）"
@@ -18,11 +28,6 @@
   "job": "pending review nightly",
   "ts": 1798228018,
   "text": "4 筆建議全讀完，實落 0 條。\n丟 4 條：一條係「生圖間冇自啟、重開機要手動起」，已完整寫在 rin-box-services skill（我順手核過：8899 真的沒在聽，9444 回 502）；三條係色圖偏好，互相打架——14:21 那條說接受陰部／裙底特寫，但 14:44 你講的是「不露三點但要非常色情」，15:09 再講「純情女子＋色情姿勢、不要啊嘿顏」，全部已逐點記在 anima-image 的 suggestive-prompt-notes，沒重複寫。\n所以那三條色圖偏好沒進你的個人檔，怕把一輪口味寫成永久標準；要固定成「清純臉不露三點唔要阿嘿顏」跟我講一聲就補。\n水位：記憶 2157/2200（98%）、個人 1313/1375（95%），今次冇寫入所以數字冇變。\n另外生圖間現在真的關著（8899 無回應、9444 502），要開我再去起，不自己動手。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798227381,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -63,11 +68,6 @@
   "job": "AI 工具日報",
   "ts": 1798156863,
   "text": "⚡ 建議動手\n・`hermes update` 升到 v1.1.1（12 月 24 日推出）：修好了手機 Hermes app 連 v1.1.0 gateway 時登入失敗的問題；一條指令、三分鐘。今天就只有這件要動。\n\n【AI 工具】\n1) Hermes Agent v1.1.1 — 補丁版，內容是修手機登入，另外打包了 v1.1.0 之後的 45 個 PR。\n→ 對我們：官方只點名了幾項（大量 subagent 會排隊並帶花費上限、真實瀏覽器 profile 可選、影片音檔跨回合保留），逐條清單要等 v1.2.0；你用 CLI＋Telegram，升不升都行。\n→ 結論：順手升，別把它當新功能。\n\n2) OpenCode v2.6.7（另有 opencode-native 0.1.0-preview.9）— 新增 Persistent 模式（限 Responses API 模型）、桌面／Web 能把整段對話匯出 Markdown/JSON、Files 面板內嵌 HTML 預覽。\n→ 對我們：這三樣全是桌面／Web 的東西，我們走 opencode-go API 那條線，用不到。\n→ 結論：不用管。\n\n3) Claude Code v2.1.354 — Opus 5.6／Sonnet 5.6 成為預設，1M context，每百萬 token 收 $4/$20 與 $2/$10。\n→ 對我們：你不走 Claude 那條線，價格也跟我們無關。\n→ 結論：不用管。\n\n4) 沙箱兩支：anthropics/sandbox-runtime（8.3k⭐）＋ pydantic/monty — 前者在 OS 層限制任意程式的檔案與網路、不需要容器；後者是 Rust 寫的 Python 沙箱，專門拿來跑 AI 生成的程式。\n→ 對我們：rin-box 跑 cron 腳本，想再加一層強制限制的話比 docker 輕，但現在的閘門夠用。\n→ 結論：觀察就好。\n\n【🔧 新奇專案】\n・OpenIHU（x119/OpenIHU）：Volvo 舊 Sensus 車機的開源社群——車廠把聯網 app 全關了不補，他們自己重寫，已做出全螢幕 CarPlay、把手機導航投射到駕駛儀表。好玩在車主群自己拆車機自己寫，原廠說不修就自己修。\n・Ombrine：純 Go 從零寫的瀏覽器，HTML／CSS／JS／SVG／PDF／WebRTC 引擎全自己來，不用 Blink／WebKit／Gecko，聖誕夜才發 0.1.0。好玩在沒有 JIT、沒有擴充、沒有 DRM，慢；但 `-dump -reader -markdown URL` 可以直接把網頁轉 Markdown，還內建 MCP server 讓 agent 開瀏覽器。\n・TinyRink：拿手機對著桌上冰球拍，即時追蹤球跟 12 根球員桿（4,7"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798155027,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3413▲ 708💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2946▲ 969💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
