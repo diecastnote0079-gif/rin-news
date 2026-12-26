@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798292540,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "nightly reflection",
+  "ts": 1798299107,
+  "text": "今天只有一項可改進的地方：算「尚有多少個月」時，我心算跨年差錯，把 2027 年 9 月誤當成 2028 年，被阿夜問「何來20個月」退貨。\n\n已把這條寫進 `engineering-principles`：計算距今天還有幾個月或幾天的間隔，要用 Python 做日期相減，不要心算。（1 條）"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1798288520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 12:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Saints Row（Xbox 360: R2 ENG）　售RM50／回RM25"
+  "ts": 1798295720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 14:03 UTC）\n\n<b>RESTOCK 其餘 8 件</b>\n・300: March To Glory（PSP: R2 ENG）　售RM50／回RM25\n・Battles Prince of Persia（DS: R2 ENG）　售RM50／回RM25\n・Goldeneye 007 Reloaded（PS3: R2 ENG）　售RM110／回RM36\n・Halo 3 (15)（Xbox 360: R3 ENG）　售RM75／回RM37\n・Midnight Club 3: Dub Edition（PSP: R2 ENG）　售RM110／回RM55\n・Silent Hill Downpour（PS3: R3 ENG）　售RM200／回RM100\n・WRC 3 FIA World Rally Championship（PS3: R2 ENG）　售RM30／回RM7\n・Zero Time Dilemma（PS4: R2 ENG）　售RM120／回RM60"
  },
  {
   "job": "cex 2h",
-  "ts": 1798286640,
-  "text": "健康檢查：20261226200021（範圍 web，80319 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80319（與上次 80303 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80319 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226180021 → 20261226200021）\n\n全部正常"
+  "ts": 1798293841,
+  "text": "健康檢查：20261226220021（範圍 web，80326 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80326（與上次 80319 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80326 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226200021 → 20261226220021）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798292540,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1798228018,
   "text": "4 筆建議全讀完，實落 0 條。\n丟 4 條：一條係「生圖間冇自啟、重開機要手動起」，已完整寫在 rin-box-services skill（我順手核過：8899 真的沒在聽，9444 回 502）；三條係色圖偏好，互相打架——14:21 那條說接受陰部／裙底特寫，但 14:44 你講的是「不露三點但要非常色情」，15:09 再講「純情女子＋色情姿勢、不要啊嘿顏」，全部已逐點記在 anima-image 的 suggestive-prompt-notes，沒重複寫。\n所以那三條色圖偏好沒進你的個人檔，怕把一輪口味寫成永久標準；要固定成「清純臉不露三點唔要阿嘿顏」跟我講一聲就補。\n水位：記憶 2157/2200（98%）、個人 1313/1375（95%），今次冇寫入所以數字冇變。\n另外生圖間現在真的關著（8899 無回應、9444 502），要開我再去起，不自己動手。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1798212804,
-  "text": "修改了 anima-image 的 references/suggestive-prompt-notes.md，共 1 條：當他問細節有沒有少，第一句就先貼該輪 prompt 原文（POS／NEG）。"
  },
  {
   "job": "記憶審計",
