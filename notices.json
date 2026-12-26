@@ -1,5 +1,20 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1798316156,
+  "text": "今晚沒有可記的內容（昨天他問過 iPhone 20 Pro Max 的傳聞，這也跟 12-23 已有的同一條重複；「何來20個月」只是替我算錯日期，不是生活），所以一條也沒有寫進去。"
+ },
+ {
+  "job": "每週維修",
+  "ts": 1798315270,
+  "text": "🔧 每週維修\n・🧹 清掉 1134 MB（cache 135 項、cron 紀錄 110 份）\n・⬆️ Hermes 落後 39 天（2890 個 commit；未升級，等你點頭）\n・📦 系統有 46 個套件可升級"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798315234,
+  "text": "清完了，兩項都成功：inbox 這次刪掉 0 筆，收件匣剩 36 筆；備份檔 pb_data-20261227-040025.tar.gz，116.4MB，裡面有 data.db 跟 906 個 storage 檔案，舊備份已按 14 份上限清掉一個。沒有 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1798314919,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-26T14:03:53Z\n • 本機最後一輪 5.9 小時前（20261226220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（26 天前）→ 期間的決定沒有落點"
@@ -55,23 +70,8 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2947▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "生活記錄",
-  "ts": 1798229750,
-  "text": "今晚沒有。\n\n昨天（12-25）他發的訊息除了自動的 Carousell 判斷外，全部都是在叫我去生成圖片（換角色、換主題、換構圖、調整風格），講的都是工作，沒有一句是去哪裡、身體或心情、想吃想買、對生活的想法這類內容。沒看到「不許記下」的跡象，但也沒有值得寫進 fact_store 的生活事實。\n\n（有一點比較可惜：壓縮摘要裡提到「買了 Elba 風扇、開 max 噪音很大」，但那是更早以前的對話，已經被壓縮進摘要裡，不能確定是不是昨天的事；既然不能確定，就沒寫。）"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1798228832,
-  "text": "已清掉 0 筆（收件匣剩 36 筆）。備份 `pb_data-20261226-040025.tar.gz`，116.4MB，裡面有 data.db 和 906 個 storage 檔案；沒有 FAILED。"
- },
- {
   "job": "記憶審計",
   "ts": 1797814920,
   "text": "記憶審計出爐（只讀、沒動任何檔）⚙️\n\n**記憶水位**\n- MEMORY.md 92.7%（2039/2200）、USER.md 91.8%（1262/1375）⇒ 兩份都近上限，下次要加東西前得先合併，否則一寫就滿。\n\n**MEMORY.md 問題**\n1. 第 15 行「遊戲日常…BD2 排程 Rin-BD2-Daily 07:30」——查無此任務：本機 cron 39 個都不是（只有 BD2 來說是 desktop 的 Windows 排程，現存只有 RinLG／RinRO／RinVG）。建議：問他要不要重掛，否則改成「~/AI/game-daily（YES-BD2，現無排程）」。\n2. 第 3 行「~/AI/tradein :8792」——目前 8792 沒在聽（server.py 預設 8792，屬按需啟動）。建議補「要用再起」，不然會被當常駐服務查不到。\n3. 第 1 行「Bitwarden 管密碼／API key」與 USER.md 第 7 行「帳號：Bitwarden 管密碼」重疊（一邊是操作路徑、一邊是他偏好）。建議保留兩邊但 USER 那句減成「Bitwarden 管密碼、2FA 不開；Shopee 走 FB」。\n\n**USER.md 問題**\n4. 第 31 行出圖標準尾句「人妖圖性徵畫小肉棒」與第 35 行「性癖：喜歡人妖，不喜歡男娘」可併成一條。\n\n**乾淨的部分**\n- 兩份記憶裡沒有 Letta、沒有 D:\\AI、沒有舊 cron id、沒有「Windows 是主機」這類殘留；主機／Tailscale Serve 四條／HA 8123／參考簿 8788 全部對得上實際狀態 ✓\n\n**reference/ops**\n5. host-map.md 已是遷移後權威，但仍有 6 份舊文件指 D:\\AI／Letta：local-hygiene.md、post-reset-install.md、memory-provider.md、subagent-team-design.md、lhdn-tax-history.md、coordinates.md（最後一份還把 Windows 排程 Rin CeX Daily 寫成現行）。建議：在 ops/MEMORY.md 索引幫這批標「歷史（2026-11-05 前）」，不必逐份改。\n6. 附帶：D:\\AI 在 desktop 上還在，所以那些路徑不是死路徑；但 desktop 有 3 個仍啟用的舊排程（RinLG／RinRO／RinVG 跑 D:\\AI\\listgame.ps1、ro.ps1、verify_games.ps1），host-map 的「已停用」清單沒列到它們。\n\n要動的話你點頭我再改，現在沒動任何檔 🚫✏️"
- },
- {
-  "job": "每週維修",
-  "ts": 1797710450,
-  "text": "🔧 每週維修\n・🧹 清掉 1162 MB（cache 122 項、cron 紀錄 104 份）\n・⬆️ Hermes 落後 4 天（2031 個 commit；未升級，等你點頭）\n・📦 系統有 58 個套件可升級"
  }
 ]
