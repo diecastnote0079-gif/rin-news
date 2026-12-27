@@ -1,5 +1,25 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1798330224,
+  "text": "⚡ 建議動手\n・更新 Hermes 到 v1.1.1：你可以在自己的機器上執行 `hermes update`，大約需要 5 分鐘。這個版本修好了手機 App 連接 v1.1.0 gateway 時的登入問題，還為 subagent 大批並行增加了花費上限，並新增了 Linux AppImage 的更新回滾保護。如果你的版本仍是 v1.1.0 或更早，就值得更新。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798329695,
+  "text": "⚡ 建議動手\n・更新 Hermes 到 v1.1.1：在你的機器上跑 `hermes update`，約 5 分鐘。這版修好了手機 App 連接 v1.1.0 gateway 時的登入問題，也給 subagent 大批並行加了花費上限，並多了 Linux AppImage 更新回滾保護。如果你的版本還在 v1.1.0 或更早，就值得更新。\n\n第一節｜AI 工具\n\n1. Hermes Agent v1.1.1（12/24 發布，45 個 PR）\n這是 v1.1.0 之後的修正版，主要修復手機 App 連接 v1.1.0 gateway 時的登入問題；另外 subagent 大批並行變成滾動式排隊，外加花費上限，瀏覽器可以指定真實 profile，影音檔跨回合保留，Desktop 多了 prompt-cache miss 的說明畫面。\n對我們：subagent 大批並行加花費上限這一條，正好對應我們 delegate 一次派出很多個子任務時的花費控制，其他多是桌面版的事。\n結論：值得更新（`hermes update`）。\n\n2. Neutrino-2（Fermion Research）\n把 26.4B 的推理模型壓成 4.8GB 單檔，8GB 顯卡就跑得動；外國用戶實測 3080 約 70 tok/s、4070 約 75 tok/s。\n對我們：3070 Ti 8GB 剛好裝得下，難得有一個真的能在這張卡上跑的推理模型；但早期測試者遇到推理無限迴圈，授權也只給 30 天免費評估。\n結論：觀察就好，等迴圈問題修好。\n\n3. Horizon（今天 GitHub trending 第一，19.5k★）\n自架 AI 新聞雷達：抓 RSS、Reddit、HN、GitHub releases、Telegram 頻道，照自訂 profile 評分，出中英雙語日報，可推送到 Pages、email、webhook，另附 MCP。\n對我們：功能跟我們新聞台和這份日報重疊，搬過來是重複做工。\n結論：不用管，唯一值得看的是「同一來源可掛不同評分規則」那個設計。\n\n第二節｜🔧 新奇專案\n\n1. ratty（orhun/ratty）：用 Rust 寫的 GPU 終端，按 Ctrl+Alt+Enter 把整面終端翻成 3D，還有透視與 Mobius 模式，游標是一隻會轉的 3D 老鼠。\n有趣：終端裡真的能放 3D 物件，內建魔方、Mobius 象棋 demo，還有 MCP server 讓 agent 直接控制終端視角。\n\n2. google/GNM：Google 開源的參數化 3D 人體模型生態，12/21 放出全身版預覽，還有從單張照片或影片推回 3D 頭部的套件。\n有趣：Apache 2.0 可商用，一張照片就生成可擺姿勢的 3D 人體，跟生圖時控制比例、姿勢是同一個方向。\n\n3. "
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798327824,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2949▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798325121,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1798316156,
   "text": "今晚沒有可記的內容（昨天他問過 iPhone 20 Pro Max 的傳聞，這也跟 12-23 已有的同一條重複；「何來20個月」只是替我算錯日期，不是生活），所以一條也沒有寫進去。"
@@ -18,11 +38,6 @@
   "job": "doc reconcile",
   "ts": 1798314919,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-26T14:03:53Z\n • 本機最後一輪 5.9 小時前（20261226220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（26 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798314261,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -53,21 +68,6 @@
   "job": "cex 0830",
   "ts": 1798245240,
   "text": "健康檢查：20261226083020（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80249 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261225220021 → 20261226083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798243824,
-  "text": "⚡ 建議動手\n1. `hermes update` 升到 v1.1.1（約 2 分鐘）：從 v1.1.0 起，每個工具都可以設定 allow、ask、deny，把「裝套件、改設定先問」從口頭约定變成必須遵守的規則；v1.1.1 還另外修好了 v1.1.0 的 gateway 會讓手機 app 登入失敗的問題。我已經對照過 release notes。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798243277,
-  "text": "⚡ 建議動手\n1. `hermes update` 升到 v1.1.1（約 2 分鐘）：v1.1.0 起每個工具都可以設 allow／ask／deny，把「裝套件、改設定先問」從口頭變成硬規則；v1.1.1 另外修好「v1.1.0 的 gateway 會讓手機 app 登入失敗」的問題。我已經對過 release notes。\n\n第一節｜AI 工具\n1. Hermes Agent v1.1.0、v1.1.1（12/23、12/24）\n是什麼：電腦操作改成一次規劃多步，壓縮改在背景做（約 0.1 秒），斷線後 6 小時內可以續跑，`hermes machines add` 能正式管 SSH 機。\n對我們：approvals.tools 對應到我們的許可邊界；skills 的安裝也收緊成只收 GitHub，不再從 skills.sh 或 ClawHub 拉。\n結論：值得試（就是上面那條 update）。\n\n2. Ideogram 4.6 Dev 放權重（12/9）\n是什麼：本地可跑的版本，官方建議 24GB，nf4 是 14GB；有 Reddit 用戶在 8GB 的 3070 筆電上用 ZPix 跑 1280×736 約 29 秒（我們沒實測）。\n對我們：生圖線固定三條，要換線得先清隊列，8GB 跑這條太邊緣。\n結論：觀察就好。\n\n3. Qwen4-35B-A3B Unbound v2.0＋Muse Glimmer 1.5 30B Unbound（12/21）\n是什麼：社群的「解限」版，作者自報拒答率 0.1%、迴圈少 4 倍。\n對我們：30B、35B 上不了 8GB 的 3070 Ti，主力文字模型仍然是雲端的 deepseek flash。\n結論：不用管。\n\n🔧 新奇專案\n1. mediacutlet/pocket-tank — 14M 參數小模型（從 26B 蒸餾成 7.56MB）跑在 $8 的 ESP32-S3 上，離線決定魚缸裡每條魚要吃、探索還是社交。\n有趣在整顆「腦」從 flash 讀、完全不連網，模型不確定時魚會看得見地遲疑；有 PC 模擬器，可以先玩再考慮買板。\n\n2. JlordS32/yesterdays-ghost — Windows 的半透明鬼影滑鼠，重播你昨天同一時刻的滑鼠軌跡，按 Ctrl+Alt+G 還能跟昨天的自己比賽點圈。\n玩味在桌寵就是「昨天的你」，只錄位置和點擊，不錄鍵盤、畫面、視窗名；上週新開的 repo、0 星，屬實驗品。\n\n3. Chingyim/Clack-Clack — 十五隻貓的鍵鼠同步桌寵，你打字牠伸爪，打機轉手柄、聽歌轉打碟，全本機、不存按鍵歷史。\n中文 repo、1.3k 星，macOS 和 Windows 都出安裝包，我們兩台機各中一台。"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798241428,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4046▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2947▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "記憶審計",
