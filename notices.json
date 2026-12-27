@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex 2h",
+  "ts": 1798337039,
+  "text": "健康檢查：20261227100020（範圍 web，80326 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80326（與上次 80326 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80326 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261227083020 → 20261227100020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798335980,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798333227,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 55 → 54 件\n   最低在售 ¥53,800 → ¥53,850"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798331719,
+  "text": "🎮 <b>CeX 遊戲</b>（12-27 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798331640,
+  "text": "健康檢查：20261227083020（範圍 web，80326 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80326（與上次 80326 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80326 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261226220021 → 20261227083020）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1798330224,
   "text": "⚡ 建議動手\n・更新 Hermes 到 v1.1.1：你可以在自己的機器上執行 `hermes update`，大約需要 5 分鐘。這個版本修好了手機 App 連接 v1.1.0 gateway 時的登入問題，還為 subagent 大批並行增加了花費上限，並新增了 Linux AppImage 的更新回滾保護。如果你的版本仍是 v1.1.0 或更早，就值得更新。"
@@ -13,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1798327824,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2949▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798325121,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -45,29 +65,9 @@
   "text": "今天只有一項可改進的地方：算「尚有多少個月」時，我心算跨年差錯，把 2027 年 9 月誤當成 2028 年，被阿夜問「何來20個月」退貨。\n\n已把這條寫進 `engineering-principles`：計算距今天還有幾個月或幾天的間隔，要用 Python 做日期相減，不要心算。（1 條）"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798295720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-26 14:03 UTC）\n\n<b>RESTOCK 其餘 8 件</b>\n・300: March To Glory（PSP: R2 ENG）　售RM50／回RM25\n・Battles Prince of Persia（DS: R2 ENG）　售RM50／回RM25\n・Goldeneye 007 Reloaded（PS3: R2 ENG）　售RM110／回RM36\n・Halo 3 (15)（Xbox 360: R3 ENG）　售RM75／回RM37\n・Midnight Club 3: Dub Edition（PSP: R2 ENG）　售RM110／回RM55\n・Silent Hill Downpour（PS3: R3 ENG）　售RM200／回RM100\n・WRC 3 FIA World Rally Championship（PS3: R2 ENG）　售RM30／回RM7\n・Zero Time Dilemma（PS4: R2 ENG）　售RM120／回RM60"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798293841,
-  "text": "健康檢查：20261226220021（範圍 web，80326 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80326（與上次 80319 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80326 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261226200021 → 20261226220021）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1798286507,
   "text": "📰 今天值得看的\n・Maybank2u 網銀停擺，MAE 限額縮水（CIMB 也改限額，今天起生效）\n・ANK 4:3 險勝越南 FPL，進 AIC 決賽（GCS 唯一希望）\n・EGS 今起 24 小時限免《DEATHLOOP》\n・超電磁砲第 4 季定名 F，監獄脫逃\n・《薩爾達傳說》真人電影首支預告公開\n・倉頡發明人朱邦復辭世，享年 89 歲\n・Google 開源工具替 AI 代理補長期記憶\n\n🔥 今天在討論\n馬來西亞 X 還是聖誕跟 Boxing Day 氣氛，夾著一整排泰劇 BL 和泰星（#LoversAndGangstersEP9、FreenBecky、MrFanboy 曼谷演唱會），韓國那邊 SHINee、T-ara 老團也刷得不小；政治線在燒古巴、中國、菲律賓，加上 Sabah 和 ECRL。\n\ndigest.json 已覆寫：/home/rin/AI/news/digest.json（7 條，連結全部對回 items.json）。"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798246826,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 53 → 55 件\n   最低在售 ¥53,900 → ¥53,800"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798245240,
-  "text": "健康檢查：20261226083020（範圍 web，80249 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80249（與上次 80249 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80249 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261225220021 → 20261226083020）\n\n全部正常"
  },
  {
   "job": "記憶審計",
