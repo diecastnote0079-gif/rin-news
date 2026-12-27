@@ -1,49 +1,49 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-26T20:00:00+08:00",
- "items": [
-  {
-   "text": "Maybank2u 網銀停擺，MAE 限額縮水",
-   "link": "https://www.lowyat.net/2026/412239/maybank2u-offline-until-further-notice/",
-   "source": "Lowyat",
-   "ts": 1798254988
-  },
-  {
-   "text": "ANK 4:3 險勝越南 FPL 進 AIC 決賽",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317490",
-   "source": "巴哈 GNN",
-   "ts": 1798279756
-  },
-  {
-   "text": "EGS 今起 24 小時限免《DEATHLOOP》",
-   "link": "https://www.4gamers.com.tw/news/detail/84205/deathloop-is-free-to-keep-on-epic-games-store-for-24hr",
-   "source": "4Gamers",
-   "ts": 1798217883
-  },
-  {
-   "text": "超電磁砲第 4 季定名 F，監獄脫逃",
-   "link": "https://www.4gamers.com.tw/news/detail/84207/certain-scientific-railgun-f-season-4-anime-trailer-prison-break",
-   "source": "4Gamers",
-   "ts": 1798217846
-  },
-  {
-   "text": "《薩爾達傳說》真人電影首支預告公開",
-   "link": "https://ccc.technews.tw/2026/12/26/zelda-live-action-movie-first-trailer/",
-   "source": "科技新報",
-   "ts": 1798264803
-  },
-  {
-   "text": "倉頡發明人朱邦復辭世，享年 89 歲",
-   "link": "https://www.inside.com.tw/article/43266-chu-bong-foo-cangjie-input-method-inventor-dies-december-25-studio-announcement",
-   "source": "INSIDE",
-   "ts": 1798278180
-  },
-  {
-   "text": "Google 開源工具替 AI 代理補長期記憶",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUhraThaTm5EMVp4akpXNUxOOUxkN29zekd0MEJLLW54ZktYSnB0cVA3RVZXNlNhRzRVcGZRdFp4aFMxa2dpUEl4WWwyNURHRnFoX1JIb3A3MVE3d3J1dE5zR3VVUmRoQXIyWjVScDZfbnphTEpUZjJ3MXk1alJ3NFNMT18xVnRJcEo1c3JrZ2QxdkNuWEw5Q0ZLcGs4ellZeXp0UUhDZ2hnWlk5SlF4T0Y5M0hTX2NxRkE?oc=5",
-   "source": "INSIDE",
-   "ts": 1798262507
-  }
- ],
- "discussion": "今天馬來西亞 X 還是聖誕與 Boxing Day 的氣氛，夾著一整排泰劇 BL 跟泰星（#LoversAndGangstersEP9、FreenBecky、MrFanboy 曼谷演唱會），韓國那邊 SHINee、T-ara 老團也刷得不小；政治方面是古巴、中國、菲律賓和 Sabah、ECRL 在燒。"
+  "date": "2026-12-27",
+  "updated": "2026-12-27T20:00:00+08:00",
+  "items": [
+    {
+      "text": "NIKKE PC 啟動器連非官方網域，官方急斷連",
+      "link": "https://www.4gamers.com.tw/news/detail/84220/nikke-pc-launcher-unauthorized-domain-security-investigation",
+      "source": "4Gamers",
+      "ts": 1798361098
+    },
+    {
+      "text": "傳說對決 AIC 決賽，GCS 隊伍 ANK 爭冠",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317495",
+      "source": "巴哈 GNN",
+      "ts": 1798359192
+    },
+    {
+      "text": "EGS 限免《UNBEATABLE》24 小時可領",
+      "link": "https://www.4gamers.com.tw/news/detail/84215/unbeatable-is-free-to-keep-on-egs-for-24hr",
+      "source": "4Gamers",
+      "ts": 1798303283
+    },
+    {
+      "text": "機獸盾獅 ver.2.0 重製版開放預約",
+      "link": "https://hjweb.jp/article/2928741/",
+      "source": "Hobby Japan",
+      "ts": 1798358400
+    },
+    {
+      "text": "Rapid KL 跨年夜鐵路延長到凌晨 2 點",
+      "link": "https://www.lowyat.net/2026/412253/rapid-kl-train-service-new-year-2027/",
+      "source": "Lowyat",
+      "ts": 1798347437
+    },
+    {
+      "text": "264 億參數 AI 模型壓到 4.8GB",
+      "link": "https://technews.tw/2026/12/27/llm-zip/",
+      "source": "科技新報",
+      "ts": 1798347645
+    },
+    {
+      "text": "北韓黑客靠 AI 假會議偷 4 億美元",
+      "link": "https://unwire.hk/2026/12/27/north-korea-facestealer-ai-crypto-theft/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=north-korea-facestealer-ai-crypto-theft",
+      "source": "Unwire HK",
+      "ts": 1798349389
+    }
+  ],
+  "discussion": "聖誕熱度還掛在榜首，泰劇 BL 多部新集被粉絲猛刷，連 #KNOCK_ON 吉隆坡場也在榜上；政治版面由 Zahid 和古巴佔住，Harry Potter 也來湊熱鬧。"
 }

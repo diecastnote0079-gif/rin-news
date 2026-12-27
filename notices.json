@@ -1,18 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1798365840,
-  "text": "健康檢查：20261227180021（範圍 web，80392 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80392（與上次 80382 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80392 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261227160020 → 20261227180021）\n\n全部正常"
+  "ts": 1798373040,
+  "text": "健康檢查：20261227200021（範圍 web，80398 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80398（與上次 80392 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80398 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261227180021 → 20261227200021）\n\n全部正常"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798360520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-27 08:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Crysis 3 Remastered（Switch: R2 ENG）　售RM130／回RM65\n・Outbound（Switch 2: R2 ENG）　售RM200／回RM100"
+  "job": "今日新聞",
+  "ts": 1798372892,
+  "text": "📰 今天值得看的\n・《勝利女神：妮姬》PC 啟動器連到非官方網域，官方緊急斷連\n・《傳說對決》AIC 決賽今晚開打，GCS 隊 ANK 爭冠\n・Epic Games Store 限時免費送《UNBEATABLE》，24 小時內可領\n・機獸「盾獅」ver.2.0 重製版開放預約\n・Rapid KL 跨年夜多條鐵路延長到凌晨 2 點\n・264 億參數 AI 模型壓到 4.8GB，MacBook Air 能跑\n・北韓黑客用 AI 假視訊會議，18 個月偷走 4 億美元\n\n🔥 今天在討論\n聖誕話題還掛在馬來西亞 X 熱搜榜首；泰劇 BL 多部新集被粉絲刷爆，連 #KNOCK_ON 的吉隆坡場也在榜上。政治版面由 Zahid 和古巴佔住，Harry Potter 也上榜。\n\ndigest.json 已寫好：/home/rin/AI/news/digest.json（7 條，與上面文字一致）。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1798357700,
+  "ts": 1798368560,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798367720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-27 10:03 UTC）\n\n<b>RESTOCK 其餘 5 件</b>\n・Call of Duty: Modern Warfare (2019)（PS4: R3 ENG）　售RM120／回RM60\n・Call of Duty: Modern Warfare 2 (2022)（PS4: R3 ENG）　售RM170／回RM85\n・Prince of Persia: Trilogy HD（PS3: R3 ENG）　售RM190／回RM95\n・Slaycation: Paradise（Switch: R2 ENG）　售RM90／回RM45\n・Way of the Hunter - Wild Expeditions (No DLC)（PS5: R2 ENG）　售RM100／回RM50"
  },
  {
   "job": "SNKRDUNK 卡價",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1798299107,
   "text": "今天只有一項可改進的地方：算「尚有多少個月」時，我心算跨年差錯，把 2027 年 9 月誤當成 2028 年，被阿夜問「何來20個月」退貨。\n\n已把這條寫進 `engineering-principles`：計算距今天還有幾個月或幾天的間隔，要用 Python 做日期相減，不要心算。（1 條）"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798286507,
-  "text": "📰 今天值得看的\n・Maybank2u 網銀停擺，MAE 限額縮水（CIMB 也改限額，今天起生效）\n・ANK 4:3 險勝越南 FPL，進 AIC 決賽（GCS 唯一希望）\n・EGS 今起 24 小時限免《DEATHLOOP》\n・超電磁砲第 4 季定名 F，監獄脫逃\n・《薩爾達傳說》真人電影首支預告公開\n・倉頡發明人朱邦復辭世，享年 89 歲\n・Google 開源工具替 AI 代理補長期記憶\n\n🔥 今天在討論\n馬來西亞 X 還是聖誕跟 Boxing Day 氣氛，夾著一整排泰劇 BL 和泰星（#LoversAndGangstersEP9、FreenBecky、MrFanboy 曼谷演唱會），韓國那邊 SHINee、T-ara 老團也刷得不小；政治線在燒古巴、中國、菲律賓，加上 Sabah 和 ECRL。\n\ndigest.json 已覆寫：/home/rin/AI/news/digest.json（7 條，連結全部對回 items.json）。"
  },
  {
   "job": "記憶審計",
