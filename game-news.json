@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T05:48:37+08:00",
- "count": 151,
+ "updated": "2026-12-29T07:51:00+08:00",
+ "count": 153,
  "items": [
+  {
+   "cat": "tech",
+   "title": "微軟推 Windows XP 經典桌布致敬版、強調沒用生成式 AI",
+   "note": "為 Windows 11 重做 XP 的 Bliss 桌布，主打全程不用生成式 AI。",
+   "source": "科技新報",
+   "ts": 1798499426,
+   "added": "2026-12-29T07:51:00+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "工畫堂《甜蜜謊言》Switch 2027 年 4 月發售、支援繁中",
+   "note": "戀愛冒險新作日本 2027/4/28 上 Switch，支援繁體中文，實體版 4000 日圓。",
+   "source": "JUKSY 街星",
+   "ts": 1798498335,
+   "added": "2026-12-29T07:51:00+08:00"
+  },
   {
    "cat": "tech",
    "title": "Intel Core Ultra 4000 BFC 售價外流",
