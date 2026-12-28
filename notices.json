@@ -1,18 +1,28 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798455440,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1798454121,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 10:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Asura's Wrath（PS3: R3 ENG）　售RM280／回RM140\n\n<b>RESTOCK 其餘 27 件</b>\n・007 James Bond: Bloodstone（PS3: R2 ENG）　售RM100／回RM33\n・Atelier Rorona: The Alchemist of Arland（PS3: R3 ENG）　售RM60／回RM19\n・Beijing 2008（PS3: R3 ENG）　售RM50／回RM16\n・Command & Conquer - Red Alert 3（PS3: R3 ENG）　售RM120／回RM39\n・Conflict: Denied Ops（PS3: R2 ENG）　售RM35／回RM8\n・Far Cry 2（PS3: R3 ENG）　售RM30／回RM7\n・Final Fantasy VII Remake Intergrade（Switch 2: R2 ENG）　售RM180／回RM90\n・Fist Of The North Star: Ken's Rage (18)（PS3: R2 ENG）　售RM110／回RM36\n・Gears of War: Judgment（Xbox 360: R2 ENG）　售RM70／回RM35\n・Godfather 2（PS3: R3 ENG）　售RM80／回RM26\n・Grease Dance（PS3: R2 ENG）　售RM30／回RM7\n・Hotline Miami Collection（Switch: R2 ENG）　售RM60／回RM30\n・MLB 14: The Show（PS3: R3 ENG）　售RM30／回RM7\n・Marvel Ultimate Alliance 2（PS3: R2 ENG）　售RM160／回RM53\n・Max Payne 3 (18) 2 Disc（Xbox 360: R2 ENG）　售RM70／回RM35\n・Mayhem（PS3: R2 ENG）　售RM90／回RM29\n・Monopoly Streets（PS3: R2 ENG）　售RM70／回RM23\n・NBA Live 08（PS3: R3 ENG）　售RM25／回RM6\n・Naruto Shippuden: Ultimate Ninja Storm Generations（Xbox 360: R3 ENG）　售RM50／回RM25\n・Rainbow Six Vegas（PS3: R3 ENG）　售RM45／回RM14\n・Rayman Legends（PS3: R2 ENG）　售RM60／回RM19\n・Rock"
+  "ts": 1798461320,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 12:03 UTC）\n\n<b>NEW 1 件</b>\n・Dynasty Warriors: Origins（Switch: R2 ENG）　RM200／回RM100\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Fire Emblem Fates Sp Ed. (Birthright+Conquest+Revelation) w/Artbook, Pouch（3DS: R2 ENG）　售RM1,500／回RM750"
  },
  {
   "job": "cex 2h",
-  "ts": 1798452238,
-  "text": "健康檢查：20261228180021（範圍 web，80453 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80453（與上次 80443 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80453 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228160020 → 20261228180021）\n\n全部正常"
+  "ts": 1798459438,
+  "text": "健康檢查：20261228200021（範圍 web，80456 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80456（與上次 80453 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80456 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228180021 → 20261228200021）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798459267,
+  "text": "📰 今天值得看的\n・AI 找到漏洞，57 秒就破完《超級瑪利歐兄弟》\n・Claude Desktop 被指藏木馬式模組掃描電腦，官方急關\n・Switch 2 出現非官方 Steam 客戶端\n・Steam Deck 漲價後，今年銷量再跌 76%\n・《獵人》幻影旅團扭蛋第二彈，團長克洛等四人\n・索尼新隱私政策：PS 玩家資料可用來訓練 AI\n\n🔥 今天在討論\n泰國 BL 劇和泰星霸榜：多部泰劇新集，加上 PondPhuwin、Perth 的見面會企劃，全在刷版；政治上，Trump 對古巴、委內瑞拉出手，本地焦點在內閣和 Zahid，體育圈全是英超轉會傳聞。\n\n已覆寫 `/home/rin/AI/news/digest.json`（6 條，與上面逐條對應）。"
+ },
+ {
+  "job": "換床單提醒",
+  "ts": 1798459226,
+  "text": "阿夜，今日要換床單了，上次是 11月29日換的，剛好一個月。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798455440,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "MRT 月卡續期提醒",
@@ -68,11 +78,6 @@
   "job": "nightly reflection",
   "ts": 1798385630,
   "text": "anima-image 改了 3 條（其中 §十三 1 條，新模型測試 2 條），windows-remote-admin 改了 1 條。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798372892,
-  "text": "📰 今天值得看的\n・《勝利女神：妮姬》PC 啟動器連到非官方網域，官方緊急斷連\n・《傳說對決》AIC 決賽今晚開打，GCS 隊 ANK 爭冠\n・Epic Games Store 限時免費送《UNBEATABLE》，24 小時內可領\n・機獸「盾獅」ver.2.0 重製版開放預約\n・Rapid KL 跨年夜多條鐵路延長到凌晨 2 點\n・264 億參數 AI 模型壓到 4.8GB，MacBook Air 能跑\n・北韓黑客用 AI 假視訊會議，18 個月偷走 4 億美元\n\n🔥 今天在討論\n聖誕話題還掛在馬來西亞 X 熱搜榜首；泰劇 BL 多部新集被粉絲刷爆，連 #KNOCK_ON 的吉隆坡場也在榜上。政治版面由 Zahid 和古巴佔住，Harry Potter 也上榜。\n\ndigest.json 已寫好：/home/rin/AI/news/digest.json（7 條，與上面文字一致）。"
  },
  {
   "job": "每週維修",

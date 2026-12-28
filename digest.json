@@ -1,49 +1,43 @@
 {
-  "date": "2026-12-27",
-  "updated": "2026-12-27T20:00:00+08:00",
+  "date": "2026-12-28",
+  "updated": "2026-12-28T20:00:00+08:00",
   "items": [
     {
-      "text": "NIKKE PC 啟動器連非官方網域，官方急斷連",
-      "link": "https://www.4gamers.com.tw/news/detail/84220/nikke-pc-launcher-unauthorized-domain-security-investigation",
+      "text": "AI 找到漏洞，57 秒就破完《超級瑪利歐兄弟》",
+      "link": "https://www.4gamers.com.tw/news/detail/84252/super-mario-bros-ai-claude-ace-exploit-57-second-tas-speedrun-ending-rta-record",
       "source": "4Gamers",
-      "ts": 1798361098
+      "ts": 1798453442
     },
     {
-      "text": "傳說對決 AIC 決賽，GCS 隊伍 ANK 爭冠",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317495",
-      "source": "巴哈 GNN",
-      "ts": 1798359192
-    },
-    {
-      "text": "EGS 限免《UNBEATABLE》24 小時可領",
-      "link": "https://www.4gamers.com.tw/news/detail/84215/unbeatable-is-free-to-keep-on-egs-for-24hr",
-      "source": "4Gamers",
-      "ts": 1798303283
-    },
-    {
-      "text": "機獸盾獅 ver.2.0 重製版開放預約",
-      "link": "https://hjweb.jp/article/2928741/",
-      "source": "Hobby Japan",
-      "ts": 1798358400
-    },
-    {
-      "text": "Rapid KL 跨年夜鐵路延長到凌晨 2 點",
-      "link": "https://www.lowyat.net/2026/412253/rapid-kl-train-service-new-year-2027/",
-      "source": "Lowyat",
-      "ts": 1798347437
-    },
-    {
-      "text": "264 億參數 AI 模型壓到 4.8GB",
-      "link": "https://technews.tw/2026/12/27/llm-zip/",
-      "source": "科技新報",
-      "ts": 1798347645
-    },
-    {
-      "text": "北韓黑客靠 AI 假會議偷 4 億美元",
-      "link": "https://unwire.hk/2026/12/27/north-korea-facestealer-ai-crypto-theft/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=north-korea-facestealer-ai-crypto-theft",
+      "text": "Claude Desktop 被揭藏木馬式模組掃描電腦，官方急關",
+      "link": "https://unwire.hk/2026/12/28/claude-desktop-umber-finch-device-check-test/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=claude-desktop-umber-finch-device-check-test",
       "source": "Unwire HK",
-      "ts": 1798349389
+      "ts": 1798449000
+    },
+    {
+      "text": "Switch 2 被人做出非官方 Steam 客戶端",
+      "link": "https://www.lowyat.net/2026/412308/nintendo-switch-2-gets-unofficial-steam-client/",
+      "source": "Lowyat",
+      "ts": 1798455185
+    },
+    {
+      "text": "Steam Deck 漲價後，今年銷量再跌 76%",
+      "link": "https://www.lowyat.net/2026/412288/steam-deck-sales-dropped-a-further-76-this-year-after-price-increase/",
+      "source": "Lowyat",
+      "ts": 1798439757
+    },
+    {
+      "text": "《獵人》幻影旅團第二彈扭蛋，團長克洛等四人",
+      "link": "https://hjweb.jp/article/2929068/",
+      "source": "Hobby Japan",
+      "ts": 1798455600
+    },
+    {
+      "text": "索尼新隱私政策：PS 玩家資料可用來訓練 AI",
+      "link": "https://www.expreview.com/119644.html",
+      "source": "超能網",
+      "ts": 1798425239
     }
   ],
-  "discussion": "聖誕熱度還掛在榜首，泰劇 BL 多部新集被粉絲猛刷，連 #KNOCK_ON 吉隆坡場也在榜上；政治版面由 Zahid 和古巴佔住，Harry Potter 也來湊熱鬧。"
+  "discussion": "泰國 BL 劇和泰星霸榜，多部泰劇新集加上 PondPhuwin、Perth 的見面會企劃刷滿版；政治是 Trump 對古巴、委內瑞拉出手，本地圍著內閣和 Zahid 轉，體育一堆英超轉會傳聞，Harry Potter 影集和都敬秀也有人聊。"
 }
