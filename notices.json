@@ -1,13 +1,18 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798461320,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 12:03 UTC）\n\n<b>NEW 1 件</b>\n・Dynasty Warriors: Origins（Switch: R2 ENG）　RM200／回RM100\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Fire Emblem Fates Sp Ed. (Birthright+Conquest+Revelation) w/Artbook, Pouch（3DS: R2 ENG）　售RM1,500／回RM750"
+  "ts": 1798468520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 14:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Airport Simulator Day & Night（PS4: R2 ENG）　售RM105／回RM52"
  },
  {
   "job": "cex 2h",
-  "ts": 1798459438,
-  "text": "健康檢查：20261228200021（範圍 web，80456 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80456（與上次 80453 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80456 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228180021 → 20261228200021）\n\n全部正常"
+  "ts": 1798466639,
+  "text": "健康檢查：20261228220021（範圍 web，80460 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80460（與上次 80456 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80460 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228200021 → 20261228220021）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798466300,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "今日新聞",
@@ -18,11 +23,6 @@
   "job": "換床單提醒",
   "ts": 1798459226,
   "text": "阿夜，今日要換床單了，上次是 11月29日換的，剛好一個月。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798455440,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "MRT 月卡續期提醒",
