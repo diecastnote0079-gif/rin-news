@@ -1,5 +1,25 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1798416625,
+  "text": "【⚡ 建議動手】\n1. Hermes 升到 v1.1.1，並關掉建議提示：一行 `hermes update`，2 分鐘；v1.1.0 起「Suggested next prompts」預設開啟（每次建議多送一次模型請求），升完在 config.yaml 加 `display.prompt_suggestions: false`，免得白白消耗 flash 額度。\n2. 用 Kandinsky ImageSR 2.0 放大舊圖：ComfyUI 要 0.50.0 以上版本，下載 INT8 權重 3.7GB 加 FLUX VAE 320MB（約 10 分鐘）；一步做 ×2/×4，8GB 卡從 1024→2048 約 30 秒、佔約 6GB 顯存，出圖可以再高一階。（先清隊列再換線）"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798416091,
+  "text": "AI 工具＋新奇專案日報｜2026-12-28（ㄧ）\n【⚡ 建議動手】\n1. Hermes 升到 v1.1.1，並關掉建議提示：一行 `hermes update`，2 分鐘；v1.1.0 起「Suggested next prompts」預設開啟（每次建議多送一次模型請求），升完在 config.yaml 加 `display.prompt_suggestions: false`，免得白白消耗 flash 額度。\n2. 用 Kandinsky ImageSR 2.0 放大舊圖：ComfyUI 要 0.50.0 以上版本，下載 INT8 權重 3.7GB 加 FLUX VAE 320MB（約 10 分鐘）；一步做 ×2/×4，8GB 卡從 1024→2048 約 30 秒、佔約 6GB 顯存，出圖可以再高一階。（先清隊列再換線）\n【第一節｜AI 工具】\n① Hermes Agent v1.1.1（12/24）\n是什麼：修 Hermes 手機 App 連上 v1.1.0 閘道時的登入問題，並把 v1.1.0 之後 45 個 PR 收進穩定版；v1.1.0 本身把 /goal 由 20 回合加到 250、忙碌時收到的訊息合併成一個回覆、斷網 6 小時內可續跑、長對話不用先等 10 秒摘要。\n對我們：他只走 Telegram，訊息閘道這幾項正中；副作用就是升級說明列出的建議提示會多扣 token。\n結論：值得升，升完先關掉 display.prompt_suggestions。\n② Ling-3.3-flash（螞蟻 inclusionAI，MIT）\n是什麼：開源原生多模態 MoE，560B 總參／25B 啟用、1M context，模型卡自稱 AA 智能指數 41（前代 30）。\n對我們：權重是 TB 級記憶體的事，8GB 卡本地無望，只能等第三方託管端；當成「便宜 flash 級 agent 模型」留意有沒有人放免費 API。\n結論：觀察就好。\n③ opencode v2.6.7（12/22）\n是什麼：Persistent 模式開放到更多 Responses API 模型、對話可匯出 Markdown／JSON、Files 內嵌 HTML 即時預覽、Code Mode 的 shell 輸出上限升到 1 MiB。\n對我們：出圖、監控、Telegram 都用不到 opencode CLI 本身，他只是拿 opencode-go 的模型。\n結論：不用管。\n④ Ideogram 4.6 Dev 開權重（12/9，ComfyUI 已原生支援）\n是什麼：9.3B 生成＋編輯一體，12 步免 CFG，附 Magic Prompt 與 Snapback 局部保留節點。\n對我們：官方 FP8 權重 21GB、NF4 14GB，3070 Ti 8GB 讀不到，除非租 24GB 卡"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798414235,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3417▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2950▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798412000,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "duckx3 maintenance",
   "ts": 1798401635,
   "text": "清理與備份都成功，沒有 FAILED。\n\n- 收件匣：移除了 0 筆，收件匣目前總計 36 筆。\n- 備份：`pb_data-20261228-040024.tar.gz`，116.4MB（122,042,755 bytes），已確認內含 `data.db`，storage 檔案 906 個。\n- `~/backups` 裡保留 14 份 pb_data 備份（12/15～12/28），舊的 12/14 已自動刪除。"
@@ -8,11 +28,6 @@
   "job": "doc reconcile",
   "ts": 1798401320,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-27T14:03:53Z\n • 本機最後一輪 5.9 小時前（20261227220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（27 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798401142,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "pending review nightly",
@@ -48,21 +63,6 @@
   "job": "cex 0830",
   "ts": 1798331640,
   "text": "健康檢查：20261227083020（範圍 web，80326 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80326（與上次 80326 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80326 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261226220021 → 20261227083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798330224,
-  "text": "⚡ 建議動手\n・更新 Hermes 到 v1.1.1：你可以在自己的機器上執行 `hermes update`，大約需要 5 分鐘。這個版本修好了手機 App 連接 v1.1.0 gateway 時的登入問題，還為 subagent 大批並行增加了花費上限，並新增了 Linux AppImage 的更新回滾保護。如果你的版本仍是 v1.1.0 或更早，就值得更新。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798329695,
-  "text": "⚡ 建議動手\n・更新 Hermes 到 v1.1.1：在你的機器上跑 `hermes update`，約 5 分鐘。這版修好了手機 App 連接 v1.1.0 gateway 時的登入問題，也給 subagent 大批並行加了花費上限，並多了 Linux AppImage 更新回滾保護。如果你的版本還在 v1.1.0 或更早，就值得更新。\n\n第一節｜AI 工具\n\n1. Hermes Agent v1.1.1（12/24 發布，45 個 PR）\n這是 v1.1.0 之後的修正版，主要修復手機 App 連接 v1.1.0 gateway 時的登入問題；另外 subagent 大批並行變成滾動式排隊，外加花費上限，瀏覽器可以指定真實 profile，影音檔跨回合保留，Desktop 多了 prompt-cache miss 的說明畫面。\n對我們：subagent 大批並行加花費上限這一條，正好對應我們 delegate 一次派出很多個子任務時的花費控制，其他多是桌面版的事。\n結論：值得更新（`hermes update`）。\n\n2. Neutrino-2（Fermion Research）\n把 26.4B 的推理模型壓成 4.8GB 單檔，8GB 顯卡就跑得動；外國用戶實測 3080 約 70 tok/s、4070 約 75 tok/s。\n對我們：3070 Ti 8GB 剛好裝得下，難得有一個真的能在這張卡上跑的推理模型；但早期測試者遇到推理無限迴圈，授權也只給 30 天免費評估。\n結論：觀察就好，等迴圈問題修好。\n\n3. Horizon（今天 GitHub trending 第一，19.5k★）\n自架 AI 新聞雷達：抓 RSS、Reddit、HN、GitHub releases、Telegram 頻道，照自訂 profile 評分，出中英雙語日報，可推送到 Pages、email、webhook，另附 MCP。\n對我們：功能跟我們新聞台和這份日報重疊，搬過來是重複做工。\n結論：不用管，唯一值得看的是「同一來源可掛不同評分規則」那個設計。\n\n第二節｜🔧 新奇專案\n\n1. ratty（orhun/ratty）：用 Rust 寫的 GPU 終端，按 Ctrl+Alt+Enter 把整面終端翻成 3D，還有透視與 Mobius 模式，游標是一隻會轉的 3D 老鼠。\n有趣：終端裡真的能放 3D 物件，內建魔方、Mobius 象棋 demo，還有 MCP server 讓 agent 直接控制終端視角。\n\n2. google/GNM：Google 開源的參數化 3D 人體模型生態，12/21 放出全身版預覽，還有從單張照片或影片推回 3D 頭部的套件。\n有趣：Apache 2.0 可商用，一張照片就生成可擺姿勢的 3D 人體，跟生圖時控制比例、姿勢是同一個方向。\n\n3. "
- },
- {
-  "job": "社群熱度",
-  "ts": 1798327824,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3414▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2949▲ 970💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
