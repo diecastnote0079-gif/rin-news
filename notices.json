@@ -1,13 +1,23 @@
 [
  {
-  "job": "cex 2h",
-  "ts": 1798423439,
-  "text": "健康檢查：20261228100020（範圍 web，80412 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80412（與上次 80412 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80412 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261228083020 → 20261228100020）\n\n全部正常"
+  "job": "gadgetbridge to ha",
+  "ts": 1798433719,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798422860,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "job": "cex gaming digest",
+  "ts": 1798432520,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 04:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Nintendo Switch Sports Resort（Switch 2: R2 ENG）　售RM220／回RM146"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798430640,
+  "text": "健康檢查：20261228120020（範圍 web，80415 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80415（與上次 80412 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80415 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228100020 → 20261228120020）\n\n全部正常"
+ },
+ {
+  "job": "MRT 月卡續期提醒",
+  "ts": 1798430427,
+  "text": "阿夜，今天 28 號了，MRT 月卡好續期啦，別讓它斷掉 (๑•̀ㅂ•́)و"
  },
  {
   "job": "記憶審計",
@@ -18,11 +28,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1798419627,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 52 件\n   最低在售 ¥53,850 → ¥53,899\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 70 件\n   最低在售 ¥36,888 → ¥36,800"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798418119,
-  "text": "🎮 <b>CeX 遊戲</b>（12-28 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
