@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-28T21:38:06+08:00",
- "count": 150,
+ "updated": "2026-12-28T23:40:34+08:00",
+ "count": 153,
  "items": [
+  {
+   "cat": "game",
+   "title": "hololive 增設海外會員引反彈 COVER 致歉",
+   "note": "官方粉絲俱樂部加開海外會員，被質疑權益縮水、門票規則不公，COVER 晚間聲明各地法令不同，致歉並稱會參考粉絲意見改善方案。",
+   "source": "4Gamers",
+   "ts": 1798470339,
+   "added": "2026-12-28T23:40:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "The Awakener: Battle Tendency 登陸 PS5",
+   "note": "砍殺動作 RPG，現已透過 PlayStation Store 在 PS5 上架。",
+   "source": "Gematsu",
+   "ts": 1798468072,
+   "added": "2026-12-28T23:40:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Sony 隱私政策新增 AI 條款 准用玩家資料",
+   "note": "新版 9 月 29 日已生效、近日才寄信通知玩家；可用個人資訊開發訓練 AI／機器學習工具，條款內提供退出選項。",
+   "source": "4Gamers",
+   "ts": 1798464584,
+   "added": "2026-12-28T23:40:34+08:00"
+  },
   {
    "cat": "tech",
    "title": "玩家改造《電車GO!》 PS1 畫面變當代畫質",
