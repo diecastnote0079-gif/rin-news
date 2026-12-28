@@ -1,18 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798455440,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1798446920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 08:03 UTC）\n\n<b>NEW 1 件</b>\n・MLB 12: The Show（PS3: R3 ENG）　RM30／回RM7\n\n<b>RESTOCK 其餘 3 件</b>\n・Cabela's Dangerous Hunts 2013（PS3: R2 ENG）　售RM165／回RM54\n・Captain America: Super Soldier（PS3: R3 ENG）　售RM210／回RM105\n・NCIS（PS3: R3 ENG）　售RM40／回RM10"
+  "ts": 1798454121,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 10:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Asura's Wrath（PS3: R3 ENG）　售RM280／回RM140\n\n<b>RESTOCK 其餘 27 件</b>\n・007 James Bond: Bloodstone（PS3: R2 ENG）　售RM100／回RM33\n・Atelier Rorona: The Alchemist of Arland（PS3: R3 ENG）　售RM60／回RM19\n・Beijing 2008（PS3: R3 ENG）　售RM50／回RM16\n・Command & Conquer - Red Alert 3（PS3: R3 ENG）　售RM120／回RM39\n・Conflict: Denied Ops（PS3: R2 ENG）　售RM35／回RM8\n・Far Cry 2（PS3: R3 ENG）　售RM30／回RM7\n・Final Fantasy VII Remake Intergrade（Switch 2: R2 ENG）　售RM180／回RM90\n・Fist Of The North Star: Ken's Rage (18)（PS3: R2 ENG）　售RM110／回RM36\n・Gears of War: Judgment（Xbox 360: R2 ENG）　售RM70／回RM35\n・Godfather 2（PS3: R3 ENG）　售RM80／回RM26\n・Grease Dance（PS3: R2 ENG）　售RM30／回RM7\n・Hotline Miami Collection（Switch: R2 ENG）　售RM60／回RM30\n・MLB 14: The Show（PS3: R3 ENG）　售RM30／回RM7\n・Marvel Ultimate Alliance 2（PS3: R2 ENG）　售RM160／回RM53\n・Max Payne 3 (18) 2 Disc（Xbox 360: R2 ENG）　售RM70／回RM35\n・Mayhem（PS3: R2 ENG）　售RM90／回RM29\n・Monopoly Streets（PS3: R2 ENG）　售RM70／回RM23\n・NBA Live 08（PS3: R3 ENG）　售RM25／回RM6\n・Naruto Shippuden: Ultimate Ninja Storm Generations（Xbox 360: R3 ENG）　售RM50／回RM25\n・Rainbow Six Vegas（PS3: R3 ENG）　售RM45／回RM14\n・Rayman Legends（PS3: R2 ENG）　售RM60／回RM19\n・Rock"
  },
  {
   "job": "cex 2h",
-  "ts": 1798445039,
-  "text": "健康檢查：20261228160020（範圍 web，80443 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80443（與上次 80423 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80443 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228140020 → 20261228160020）\n\n全部正常"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798444581,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+  "ts": 1798452238,
+  "text": "健康檢查：20261228180021（範圍 web，80453 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80453（與上次 80443 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80453 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228160020 → 20261228180021）\n\n全部正常"
  },
  {
   "job": "MRT 月卡續期提醒",
