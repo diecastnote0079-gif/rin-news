@@ -1,8 +1,23 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1798488951,
+  "text": "寫了 2 條：12-28 阿夜在 MyTown CeX 門店目賭店員藏起他網購的遊戲、說沒貨的經歷，以及他投訴總部、當晚收到訂單取消和 RM70 refund voucher 的後續。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798488035,
+  "text": "今次維護兩部分都成功，沒有 FAILED：\n\n- 清收件匣：移除 0 筆，收件匣剩 36 筆\n- 備份：`pb_data-20261229-040024.tar.gz`，112MB（122,042,990 bytes），內含 `pb_data/data.db` 及 `pb_data/storage/` 下的 906 個檔案；舊備份已照規則刪除，`~/backups` 現有 14 份"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1798477160,
+  "ts": 1798488021,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1798487719,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-28T14:03:52Z\n • 本機最後一輪 5.9 小時前（20261228220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（28 天前）→ 期間的決定沒有落點"
  },
  {
   "job": "nightly reflection",
@@ -63,21 +78,6 @@
   "job": "社群熱度",
   "ts": 1798414235,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3417▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2950▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1798401635,
-  "text": "清理與備份都成功，沒有 FAILED。\n\n- 收件匣：移除了 0 筆，收件匣目前總計 36 筆。\n- 備份：`pb_data-20261228-040024.tar.gz`，116.4MB（122,042,755 bytes），已確認內含 `data.db`，storage 檔案 906 個。\n- `~/backups` 裡保留 14 份 pb_data 備份（12/15～12/28），舊的 12/14 已自動刪除。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1798401320,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-27T14:03:53Z\n • 本機最後一輪 5.9 小時前（20261227220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（27 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1798400770,
-  "text": "- 本次落地 1 條：把 `影片上限 Wan2.2 5B` 改成「影片線已死」，因為我在桌面機確認 D:\\AI\\ComfyUI\\models 已無任何 wan 檔（新模型 Anima-Gem-2.9B、Noct-Q、Z-Anime 都在，SDXL 只剩 WAI v14），舊記憶因而變成錯的。\n- 捨棄 5 條：高品質配方（aesthetic v1.1＋兩畫師＋hires）skill §13 已有，而且他後來自己改成 booru 短寫法，照建議寫回記憶反而會留下過時內容；131GB 清理是單次事件；新模型清單只是指向 skill references；兩條性癖相關建議是重複或只有 old_text，沒有新內容。\n- 6 個檔案已 mv 到 memory.archive，pending_sweep.py 跑過無殘留。\n- 目前記憶水位 91%（2,014/2,200），未逾 92%，沒做合併。"
  },
  {
   "job": "每週維修",
