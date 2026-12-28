@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798433719,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1798432520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 04:03 UTC）\n\n<b>RESTOCK 高價 1 件</b>（回購 ≥RM120 或售價 ≥RM250）\n・Nintendo Switch Sports Resort（Switch 2: R2 ENG）　售RM220／回RM146"
+  "ts": 1798439720,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 06:03 UTC）\n\n<b>NEW 1 件</b>\n・Rhythm Fitness Home FiT（Switch: R3 CHI）　RM80／回RM40\n\n<b>RESTOCK 其餘 1 件</b>\n・Let's Build A Zoo（Switch: R2 ENG）　售RM170／回RM85"
  },
  {
   "job": "cex 2h",
-  "ts": 1798430640,
-  "text": "健康檢查：20261228120020（範圍 web，80415 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80415（與上次 80412 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80415 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228100020 → 20261228120020）\n\n全部正常"
+  "ts": 1798437838,
+  "text": "健康檢查：20261228140020（範圍 web，80423 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80423（與上次 80415 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80423 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228120020 → 20261228140020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798433719,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "MRT 月卡續期提醒",
