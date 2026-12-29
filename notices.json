@@ -1,5 +1,35 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798504519,
+  "text": "🎮 <b>CeX 遊戲</b>（12-29 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798504438,
+  "text": "健康檢查：20261229083020（範圍 web，80461 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80461（與上次 80460 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80461 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261228220021 → 20261229083020）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798503024,
+  "text": "⚡ 建議動手\n・在 desktop 用 Stem Fission 分一首歌（約 15 分鐘；8GB 顯卡跑 small 版）→ 把人聲、鼓、貝斯和伴奏拆開，可以用你的無損曲庫做伴奏。\n・如果 desktop 上裝過 Claude Desktop，就跑一下 umber_finch_check.py（只讀檔、不連網，30 秒）→ 確認隱藏裝置掃描有沒有跑過。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798502505,
+  "text": "【AI 工具＋新奇專案日報｜12/29】\n⚡ 建議動手\n・在 desktop 用 Stem Fission 分一首歌（約 15 分鐘；8GB 顯卡跑 small 版）→ 把人聲、鼓、貝斯和伴奏拆開，可以用你的無損曲庫做伴奏。\n・如果 desktop 上裝過 Claude Desktop，就跑一下 umber_finch_check.py（只讀檔、不連網，30 秒）→ 確認隱藏裝置掃描有沒有跑過。\n\n第一節｜AI 工具\n① Hermes Agent v1.1.2（12/28 正式版）\n它是一個把 343 個 PR 彙整起來的補丁合輯版，CLI 方面要用 `hermes update` 更新。\n我們屬於舊安裝＋CLI 路線，這次新推出的「做完任務後問要不要排程」試辦卡不會出現在我們這邊。\n結論：觀察就好，等 v1.2.0 的整理版再決定。\n② Stem Fission（Meta，MIT）\n它能把一首歌拆成人聲、鼓、貝斯和其他軌；官方說聽起來和原曲分軌一樣好，small 版為 444M。\n3070 Ti 8GB 跑得動 small 版（需要 4GB 顯存，權重 1.8GB），不必為它換卡。\n結論：值得試。\n③ GigaEdge LLM（Sber 開源）\n129M 參數、量化後 73MB，在 CPU 上 0.3–0.4 秒就能控制智慧家居，SDK 附有 HA＋MCP 範例。\n但它整套都是俄語，包括喚醒詞、語音辨識和指令，我們的 HA 用不上。\n結論：觀察就好。\n\n第二節｜🔧 新奇專案\n・claymation：一套 three.js 的黏土定格動畫工具，另附 agent skill；畫一個東西，它就變成黏土動起來，每秒 12 格拍成影片。\n　玩法：瀏覽器 playground 免安裝就能玩；只要改一行，其餘都不動，適合做店 logo／片尾的黏土動畫。\n・agent-sprite-forge：一張主角圖 → 每個動作一條 image-to-video → 自動去背、對齊，輸出 Godot／Aseprite 的精靈序列圖。\n　玩法：v1.0 還能直接產生可玩的 HTML 遊戲；7k stars、有繁體 README，用 agent skill 把一個角色變成整套遊戲美術。\n・roguelm：不重訓、不用梯度，把負責拒答的 MLP 神經元轉 90°（Givens 旋轉），Qwen4 35B 在 156 題裡真正回答的數量從 5 變成 144。\n　有趣的是它「只轉方向、不翻符號」，避免模型反過來說教；但完整跑要 4×L40S，我們 8GB 只能看不能玩。"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798500626,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4050▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3418▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2951▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798498880,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1798488951,
   "text": "寫了 2 條：12-28 阿夜在 MyTown CeX 門店目賭店員藏起他網購的遊戲、說沒貨的經歷，以及他投訴總部、當晚收到訂單取消和 RM70 refund voucher 的後續。"
@@ -10,11 +40,6 @@
   "text": "今次維護兩部分都成功，沒有 FAILED：\n\n- 清收件匣：移除 0 筆，收件匣剩 36 筆\n- 備份：`pb_data-20261229-040024.tar.gz`，112MB（122,042,990 bytes），內含 `pb_data/data.db` 及 `pb_data/storage/` 下的 906 個檔案；舊備份已照規則刪除，`~/backups` 現有 14 份"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798488021,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "doc reconcile",
   "ts": 1798487719,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-28T14:03:52Z\n • 本機最後一輪 5.9 小時前（20261228220021）\n • 決策日誌最後一筆 #60 是 2026-12-01（28 天前）→ 期間的決定沒有落點"
@@ -23,11 +48,6 @@
   "job": "nightly reflection",
   "ts": 1798471921,
   "text": "anima-image 補 1 條：查 danbooru 高分作品取全村榜，不只看某位畫師；hunting-cex 補 2 條：投訴信日期與事實不自推、定稿後只改他指定的那句。今日 3 條。"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798468520,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-28 14:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Airport Simulator Day & Night（PS4: R2 ENG）　售RM105／回RM52"
  },
  {
   "job": "cex 2h",
@@ -58,26 +78,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1798419627,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 52 件\n   最低在售 ¥53,850 → ¥53,899\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 70 件\n   最低在售 ¥36,888 → ¥36,800"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798418040,
-  "text": "健康檢查：20261228083020（範圍 web，80412 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80412（與上次 80413 差 -0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80412 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261227220021 → 20261228083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798416625,
-  "text": "【⚡ 建議動手】\n1. Hermes 升到 v1.1.1，並關掉建議提示：一行 `hermes update`，2 分鐘；v1.1.0 起「Suggested next prompts」預設開啟（每次建議多送一次模型請求），升完在 config.yaml 加 `display.prompt_suggestions: false`，免得白白消耗 flash 額度。\n2. 用 Kandinsky ImageSR 2.0 放大舊圖：ComfyUI 要 0.50.0 以上版本，下載 INT8 權重 3.7GB 加 FLUX VAE 320MB（約 10 分鐘）；一步做 ×2/×4，8GB 卡從 1024→2048 約 30 秒、佔約 6GB 顯存，出圖可以再高一階。（先清隊列再換線）"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798416091,
-  "text": "AI 工具＋新奇專案日報｜2026-12-28（ㄧ）\n【⚡ 建議動手】\n1. Hermes 升到 v1.1.1，並關掉建議提示：一行 `hermes update`，2 分鐘；v1.1.0 起「Suggested next prompts」預設開啟（每次建議多送一次模型請求），升完在 config.yaml 加 `display.prompt_suggestions: false`，免得白白消耗 flash 額度。\n2. 用 Kandinsky ImageSR 2.0 放大舊圖：ComfyUI 要 0.50.0 以上版本，下載 INT8 權重 3.7GB 加 FLUX VAE 320MB（約 10 分鐘）；一步做 ×2/×4，8GB 卡從 1024→2048 約 30 秒、佔約 6GB 顯存，出圖可以再高一階。（先清隊列再換線）\n【第一節｜AI 工具】\n① Hermes Agent v1.1.1（12/24）\n是什麼：修 Hermes 手機 App 連上 v1.1.0 閘道時的登入問題，並把 v1.1.0 之後 45 個 PR 收進穩定版；v1.1.0 本身把 /goal 由 20 回合加到 250、忙碌時收到的訊息合併成一個回覆、斷網 6 小時內可續跑、長對話不用先等 10 秒摘要。\n對我們：他只走 Telegram，訊息閘道這幾項正中；副作用就是升級說明列出的建議提示會多扣 token。\n結論：值得升，升完先關掉 display.prompt_suggestions。\n② Ling-3.3-flash（螞蟻 inclusionAI，MIT）\n是什麼：開源原生多模態 MoE，560B 總參／25B 啟用、1M context，模型卡自稱 AA 智能指數 41（前代 30）。\n對我們：權重是 TB 級記憶體的事，8GB 卡本地無望，只能等第三方託管端；當成「便宜 flash 級 agent 模型」留意有沒有人放免費 API。\n結論：觀察就好。\n③ opencode v2.6.7（12/22）\n是什麼：Persistent 模式開放到更多 Responses API 模型、對話可匯出 Markdown／JSON、Files 內嵌 HTML 即時預覽、Code Mode 的 shell 輸出上限升到 1 MiB。\n對我們：出圖、監控、Telegram 都用不到 opencode CLI 本身，他只是拿 opencode-go 的模型。\n結論：不用管。\n④ Ideogram 4.6 Dev 開權重（12/9，ComfyUI 已原生支援）\n是什麼：9.3B 生成＋編輯一體，12 步免 CFG，附 Magic Prompt 與 Snapback 局部保留節點。\n對我們：官方 FP8 權重 21GB、NF4 14GB，3070 Ti 8GB 讀不到，除非租 24GB 卡"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798414235,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4047▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3417▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2950▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "每週維修",
