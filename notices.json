@@ -1,23 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798547720,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-29 12:03 UTC）\n\n<b>NEW 3 件</b>\n・Hollow Knight: Silksong (No DLC)（Switch 2: R2 ENG）　RM210／回RM105\n・Monster Bomber（DS: R2 ENG）　RM20／回RM5\n・Whac-a-Mole（3DS: R2 ENG）　RM35／回RM11\n\n<b>RESTOCK 其餘 5 件</b>\n・Assassin's Creed Shadows (No DLC)（PS5: R3 CHI）　售RM140／回RM70\n・Brain Boost: Beta Wave（DS: R2 ENG）　售RM50／回RM25\n・MechAssault: Phantom War（DS: R2 ENG）　售RM50／回RM25\n・Scurge Hive（DS: R2 ENG）　售RM150／回RM75\n・Tak: The Great JuJu Challenge（DS: R2 ENG）　售RM50／回RM25"
+  "ts": 1798554920,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-29 14:03 UTC）\n\n<b>NEW 1 件</b>\n・World Championship Spelling（DS: R2 ENG）　RM20／回RM5\n\n<b>RESTOCK 其餘 5 件</b>\n・Monster Bomber（DS: R2 ENG）　售RM20／回RM5\n・NBA 2K15（Xbox One: R3 ENG）　售RM20／回RM5\n・Tales of Vesperia Definitive Edition（Switch: R2 ENG）　售RM60／回RM30\n・WWE 2K15（Xbox One: R3 ENG）　售RM40／回RM13\n・Whac-a-Mole（DS: R2 ENG）　售RM35／回RM11"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798553180,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
-  "ts": 1798545842,
-  "text": "健康檢查：20261229200020（範圍 web，80525 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80525（與上次 80513 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80525 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261229180020 → 20261229200020）\n\n全部正常"
+  "ts": 1798553042,
+  "text": "健康檢查：20261229220020（範圍 web，80537 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80537（與上次 80525 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80537 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261229200020 → 20261229220020）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1798545677,
   "text": "📰 今天值得看的\n・《異形：孤立》Epic 限免，今晚 12 點前領\n・檳城測試伺服器被駭，10 萬筆 MyKad 資料外洩\n・《妮姬》聯名 Beard Papa's 推角色泡芙\n・韓國研究：玩遊戲活化前額葉，滑短影音反而下降\n・Anthropic 遭三方夾擊，社群喊退訂 Claude\n・摩爾線程 MTT S180 塞 96GB VRAM，效能存疑\n\n🔥 今天在討論\n泰國 BL 劇和偶像見面會（ICONSIAM 演唱會、GALA 新企劃）佔了大半熱搜；政治面美國在聊 Trump、古巴、委內瑞拉、伊朗和 Epstein 檔案，本地則是 Anwar 內閣人事。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，連結全部取自 items.json）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798542320,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
