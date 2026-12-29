@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798585748,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "生活記錄",
   "ts": 1798575347,
   "text": "寫了 1 條：他問換 12GB 或 16GB 顯卡對跑本地 video 和 MiniMax H3 有沒有幫助，並想知道最低預算是多少。昨天其他對話主要講 CeX 投訴以及 Nendoroid、模型標價，這些都屬於生意上的事，沒記；也沒有「不許記下」的跡象。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798574888,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "duckx3 maintenance",
