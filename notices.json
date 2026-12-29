@@ -1,8 +1,23 @@
 [
  {
   "job": "cex gaming digest",
-  "ts": 1798504519,
-  "text": "🎮 <b>CeX 遊戲</b>（12-29 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+  "ts": 1798511720,
+  "text": "🎮 <b>CeX 遊戲</b>（12-29 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798509838,
+  "text": "健康檢查：20261229100020（範圍 web，80461 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80461（與上次 80461 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80461 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261229083020 → 20261229100020）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798509742,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798506027,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 51 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥36,800 → ¥36,666"
  },
  {
   "job": "cex 0830",
@@ -25,11 +40,6 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4050▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3418▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2951▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798498880,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "生活記錄",
   "ts": 1798488951,
   "text": "寫了 2 條：12-28 阿夜在 MyTown CeX 門店目賭店員藏起他網購的遊戲、說沒貨的經歷，以及他投訴總部、當晚收到訂單取消和 RM70 refund voucher 的後續。"
@@ -50,11 +60,6 @@
   "text": "anima-image 補 1 條：查 danbooru 高分作品取全村榜，不只看某位畫師；hunting-cex 補 2 條：投訴信日期與事實不自推、定稿後只改他指定的那句。今日 3 條。"
  },
  {
-  "job": "cex 2h",
-  "ts": 1798466639,
-  "text": "健康檢查：20261228220021（範圍 web，80460 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80460（與上次 80456 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80460 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261228200021 → 20261228220021）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1798459267,
   "text": "📰 今天值得看的\n・AI 找到漏洞，57 秒就破完《超級瑪利歐兄弟》\n・Claude Desktop 被指藏木馬式模組掃描電腦，官方急關\n・Switch 2 出現非官方 Steam 客戶端\n・Steam Deck 漲價後，今年銷量再跌 76%\n・《獵人》幻影旅團扭蛋第二彈，團長克洛等四人\n・索尼新隱私政策：PS 玩家資料可用來訓練 AI\n\n🔥 今天在討論\n泰國 BL 劇和泰星霸榜：多部泰劇新集，加上 PondPhuwin、Perth 的見面會企劃，全在刷版；政治上，Trump 對古巴、委內瑞拉出手，本地焦點在內閣和 Zahid，體育圈全是英超轉會傳聞。\n\n已覆寫 `/home/rin/AI/news/digest.json`（6 條，與上面逐條對應）。"
@@ -73,11 +78,6 @@
   "job": "記憶審計",
   "ts": 1798419707,
   "text": "記憶審計（只報告，未改任何檔案）｜12-28 09:00\n\n**水位**\n- MEMORY.md 2014/2200 字＝**91.5%**；USER.md 1289/1375 字＝**93.7%**（兩份都近滿，USER 最緊）\n\n**MEMORY.md**\n- L15「遊戲日常」寫 BD2 排程 `Rin-BD2-Daily` 07:30 可跑 → 實查桌面 schtasks 全表**無此任務**（也無 nikke/nkas 項），game-daily README 待辦仍寫「未確認跑得完」→ 改寫成「未驗，需重建排程」或刪。\n- L3「~/AI＋小店」，但其中寫「關站中等他說再開」→ 實查 duckx33.com 與 /stock.html 均 200、pocketbase 服務 active、頁面無停業字樣 → 請他確認後改寫（或刪括號）。\n- 無 Letta／D:\\AI／Windows gateway／舊 cron id 殘句（grep 0 命中）；兩份之間無重複、無互相矛盾條目 → 乾淨。\n\n**USER.md**\n- 無重複、矛盾、過期；唯一問題是 93.7% 水位 → 建議壓縮 L15（CeX／TCG）那條長條目。\n\n**reference/ops（active 檔案）**\n- active-tasks.md「HERMES_HOME 搬家 C→D」列為 pending（10-25 定）→ 已作廢（現跑 rin-box），刪或移 archive。\n- active-tasks.md「old profile 保底」寫 `profiles/rin` 148MB、11-01 後問 → `~/.hermes/profiles` 目錄**不存在**，刪。\n- active-tasks.md「Subagent」寫 nous/upstage/solar-mini4:free → config 現為 `delegation: opencode-go/deepseek-v4.1-flash`，改寫。\n- toolchain.md L12/L15：`cd /d/AI/cex-desk`、`~/AI/cex-db\\cex.sqlite`（反斜線）、「Windows 工作排程 Rin CeX Daily Snapshot」→ 桌面實查無此任務（現由 rin-box cron cex-0830/cex-2h 跑），三處改寫。\n- plan-gate.md、plan-gate-假彈窗-根因與修法.md、regression-tests.md、guardrail-hardening-notes.md 仍大量 D:\\AI／C:\\Users\\GIll → Letta 時期文件，加一頂「歷史，路徑已失效」或歸檔；host-map.md 已寫對照，不算過期。\n- ops/MEMOR"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798419627,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 54 → 52 件\n   最低在售 ¥53,850 → ¥53,899\n📈 3rd Anniversary Set — CHINA\n   在售 69 → 70 件\n   最低在售 ¥36,888 → ¥36,800"
  },
  {
   "job": "每週維修",
