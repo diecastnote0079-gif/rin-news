@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798607468,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1798605308,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-30 04:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Conan（PS3: R2 ENG）　售RM70／回RM23"
+  "ts": 1798612508,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-30 06:03 UTC）\n\n<b>RESTOCK 其餘 3 件</b>\n・Diablo IV (No DLC)（Xbox Smart Delivery: R2 ENG）　售RM170／回RM113\n・FIFA 08（PS3: R3 ENG）　售RM25／回RM6\n・Medium, The（PS5: R2 ENG）　售RM90／回RM45"
  },
  {
   "job": "cex 2h",
-  "ts": 1798603425,
-  "text": "健康檢查：20261230120009（範圍 web，80543 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80543（與上次 80538 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80543 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261230100009 → 20261230120009）\n\n全部正常"
+  "ts": 1798610625,
+  "text": "健康檢查：20261230140009（範圍 web，80550 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80550（與上次 80543 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80550 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261230120009 → 20261230140009）\n\n全部正常"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798607468,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "SNKRDUNK 卡價",
