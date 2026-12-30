@@ -1,13 +1,18 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798650909,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "nightly reflection",
+  "ts": 1798644762,
+  "text": "今天改了 2 個 skill，共 2 條：`website-api-reverse` 加 1 條（探查 JSON 結構要一次遞歸掃完，不要逐層試），`intimate-content`（references/topic-b01.md）加 1 條（他說「畫圖」就是指要生圖，回話要直說送了圖、在跑）。figure-prices／anima-image 今天被指出的問題已在當時記下，不重複。"
+ },
+ {
   "job": "cex gaming digest",
   "ts": 1798641308,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-30 14:03 UTC）\n\n<b>RESTOCK 其餘 10 件</b>\n・FIFA 15（Xbox 360: R3 ENG）　售RM30／回RM9\n・Fifa 14（Xbox 360: R3 ENG）　售RM30／回RM9\n・Fight Night Round 4（Xbox 360: R2 ENG）　售RM50／回RM25\n・It Takes Two（Switch 2: R2 ENG）　售RM210／回RM105\n・Mortal Kombat Vs DC Universe（Xbox 360: R2 ENG）　售RM50／回RM25\n・NBA 2K14（Xbox 360: R3 ENG）　售RM30／回RM9\n・Timeshift (18)（Xbox 360: R2 ENG）　售RM55／回RM27\n・Transformers: Fall Of Cybertron（Xbox 360: R2 ENG）　售RM140／回RM70\n・Virtual Tennis 4（Xbox 360: R2 ENG）　售RM40／回RM13\n・WWE '12（Xbox 360: R3 ENG）　售RM30／回RM9"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798640048,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1798573535,
   "text": "這批 background_review 送來的兩筆記憶整理建議，我都判斷為重複，因此沒有寫入任何一條。\n\n- 用戶檔案那筆想把動漫線參數（aesthetic v1.1、@misaki_kurehito、@comic_aun、hires ×1.5、Turbo 判低品質）加入，但 anima-image skill 已有更完整的紀錄，放進人物檔案只會佔位。\n- 記憶那筆想補「add_reminder.py 建的 cron 已失效、要用 cronjob_manage 並過 gate」，這在 hermes-runtime-ops 與 life-record 兩個 skill 都寫著；記憶本身已有「被 hook 擋先問不繞」。\n- 落 0 條、丟 2 條；兩筆已移到 pending/memory.archive，pending_sweep 跑完無殘留。\n- 記憶水位 86%（1,906／2,200），沒有變動，不需要合併。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1798558458,
-  "text": "改了 3 個 skill：comfyui 1 條，引用實測數字時要說明出處，不能寫成「今天測的」；figure-prices 1 條，Mercari 和 Mandarake 不要先用 curl 或瀏覽器繞路，直接打 API；life-record 1 條，建立排程 cron 的現行命令是 `hermes cron create`。"
  },
  {
   "job": "換床單提醒",
