@@ -1,5 +1,15 @@
 [
  {
+  "job": "doc reconcile",
+  "ts": 1798660508,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-30T14:03:39Z\n • 本機最後一輪 5.9 小時前（20261230220009）\n • 決策日誌最後一筆 #60 是 2026-12-01（30 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1798660007,
+  "text": "背景審查的 4 筆建議我已收尾，清空佇列。\n\n- 已寫入 1 條（user 出圖標準）：臉型由「網紅臉小V臉」改成「年輕可愛 20 出頭圓頰大眼甜笑」，並記下「騷臉（半闔眼、伸舌）顯老不要」；有 12-30 的對話可證。\n- 同一條補上「只要肉棒不要小穴」，你那句原話已對上。\n- 丟掉 3 筆：先前兩個同義改寫已合併進去；`add_reminder.py` 建 cron 那步壞＝工具細節，不進記憶。\n- 4 個檔已移到 memory.archive，pending_sweep 跑完無殘留；水位 user 91%（1,264/1,375）、memory 85%。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798650909,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -58,16 +68,6 @@
   "job": "duckx3 maintenance",
   "ts": 1798574422,
   "text": "兩部分都成功，無 FAILED。\n\n- 收件匣：刪 0 筆（無符合條件的 7 天以上舊記錄），現剩 36 筆。\n- 備份：`pb_data-20261230-040012.tar.gz`（117M／116.4MB），內含 data.db ✓、storage 圖片 906 個 ✓；已清掉最舊一份，`~/backups` 維持 14 份。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1798574108,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-29T14:03:54Z\n • 本機最後一輪 5.9 小時前（20261229220020）\n • 決策日誌最後一筆 #60 是 2026-12-01（29 天前）→ 期間的決定沒有落點"
- },
- {
-  "job": "pending review nightly",
-  "ts": 1798573535,
-  "text": "這批 background_review 送來的兩筆記憶整理建議，我都判斷為重複，因此沒有寫入任何一條。\n\n- 用戶檔案那筆想把動漫線參數（aesthetic v1.1、@misaki_kurehito、@comic_aun、hires ×1.5、Turbo 判低品質）加入，但 anima-image skill 已有更完整的紀錄，放進人物檔案只會佔位。\n- 記憶那筆想補「add_reminder.py 建的 cron 已失效、要用 cronjob_manage 並過 gate」，這在 hermes-runtime-ops 與 life-record 兩個 skill 都寫著；記憶本身已有「被 hook 擋先問不繞」。\n- 落 0 條、丟 2 條；兩筆已移到 pending/memory.archive，pending_sweep 跑完無殘留。\n- 記憶水位 86%（1,906／2,200），沒有變動，不需要合併。"
  },
  {
   "job": "換床單提醒",
