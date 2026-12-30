@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-31T00:40:48+08:00",
- "count": 146,
+ "updated": "2026-12-31T02:43:02+08:00",
+ "count": 147,
  "items": [
+  {
+   "cat": "game",
+   "title": "Steam《犯罪現場清潔工：序章》將下架　正式版與《小偷模擬器》同捆39折",
+   "note": "免費序章下架，官方改成推正式版同捆包特賣，想收的趁現在。",
+   "source": "4Gamers",
+   "ts": 1798650079,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "PlayStation Plus 2027年1月免費遊戲陣容公布",
+   "note": "Sony 公布 1 月 Essential 月費免費遊戲名單。",
+   "source": "Gematsu",
+   "ts": 1798648930,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "GOG限免：手繪風冒險《安娜的冒險》72小時免費領取",
+   "note": "冬特期間免費領，到台灣時間 1/2 晚上 10 點，領了就永久存。",
+   "source": "4Gamers",
+   "ts": 1798646973,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "AirPods Pro 3 系統錯字　讓 iPhone 被吃 120GB 空間",
+   "note": "耳機觸發寫入異常，iPhone「系統資料」四週內膨脹上百 GB，恢復原廠也清不掉。",
+   "source": "4Gamers",
+   "ts": 1798646908,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "AMD Medusa Point 傳 44 執行緒　CES 2027 亮相",
+   "note": "機械革命預告海報露餡，Ryzen AI 500 系列筆電處理器將於 CES 登場。",
+   "source": "4Gamers",
+   "ts": 1798646400,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "PlayStation 玩家資料可訓練 AI　生效3個月才通知",
+   "note": "Sony 更新私隱政策寫明可用玩家數據訓練 AI，通知太遲且沒有退出選項。",
+   "source": "Unwire HK",
+   "ts": 1798645383,
+   "added": "2026-12-31T02:43:02+08:00"
+  },
   {
    "cat": "tech",
    "title": "Intel Core Ultra 9 4990X BFC 跑分首曝",
@@ -1100,27 +1148,11 @@
   },
   {
    "cat": "game",
-   "title": "xQc 用 AI 複製未上市遊戲 反嗆開發者",
-   "note": "實況主直播 20 分鐘用 Claude 複製《Basement to the Sky》，被開發者於 Reddit 指控後回嗆「快去把遊戲做完，我版本比你好」。",
-   "source": "4Gamers",
-   "ts": 1798044846,
-   "added": "2026-12-24T02:03:45+08:00"
-  },
-  {
-   "cat": "game",
    "title": "xQc 花 20 分鐘用 AI 複製別人遊戲，嗆原開發者「我版本比你好」",
    "note": "實況主 xQc 直播用 Claude 複製 Steam 未上市作品《Basement to the Sky》，被原作者點名後反嗆，畫面流傳。",
    "source": "4Gamers",
    "ts": 1798044846,
    "added": "2026-12-24T10:14:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "AI 仿製賽車遊戲 製作者坦承沒玩過原作",
-   "note": "5 年心血的《SPGP》被用 ChatGPT 仿製，仿製者承認沒玩過原作，作者曾說想退出遊戲業。",
-   "source": "4Gamers",
-   "ts": 1798044290,
-   "added": "2026-12-24T02:03:45+08:00"
   },
   {
    "cat": "game",
@@ -1132,14 +1164,6 @@
   },
   {
    "cat": "game",
-   "title": "EGS 一日限免《Fortune Seller》",
-   "note": "哥德風 Roguelike 古董店經營，限時 24 小時免費，領取後永久保留。",
-   "source": "4Gamers",
-   "ts": 1798043123,
-   "added": "2026-12-24T02:03:45+08:00"
-  },
-  {
-   "cat": "game",
    "title": "Epic 一日限免《Fortune Seller》復古店舖經營",
    "note": "聖誕倒數限免，肉鴿加背包管理的古董店經營，只有 24 小時可領。",
    "source": "4Gamers",
@@ -1148,27 +1172,11 @@
   },
   {
    "cat": "game",
-   "title": "《幽幽靈公寓》發表會延期至 2027",
-   "note": "LEVEL5 宣布跨媒體發表會由 2026 年內延至 2027，細節待公布。",
-   "source": "巴哈 GNN",
-   "ts": 1798041461,
-   "added": "2026-12-24T02:03:45+08:00"
-  },
-  {
-   "cat": "game",
    "title": "《幽幽靈公寓》跨媒體發表會延到 2027 年",
    "note": "LEVEL5 宣布原定今年辦的《HOLY HORROR MANSION》發表會延期，細節待公布。",
    "source": "巴哈 GNN",
    "ts": 1798041461,
    "added": "2026-12-24T10:14:30+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《閃電十一人 RE》延期 新時程未定",
-   "note": "LEVEL5 稱要檢討含遊戲規格變更在內的調整，原定 2026 年內推出。",
-   "source": "巴哈 GNN",
-   "ts": 1798041250,
-   "added": "2026-12-24T02:03:45+08:00"
   }
  ]
 }
