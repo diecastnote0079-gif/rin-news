@@ -1,5 +1,15 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798661769,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798660820,
+  "text": "清乾淨收件匣：移除 0 筆，剩 36 筆。\n備份 pb_data-20261231-040012.tar.gz（116.4MB），data.db ✓、storage 檔案 906 個 ✓；另刪了一份 14 天前的舊備份。無 FAILED。"
+ },
+ {
   "job": "doc reconcile",
   "ts": 1798660508,
   "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-30T14:03:39Z\n • 本機最後一輪 5.9 小時前（20261230220009）\n • 決策日誌最後一筆 #60 是 2026-12-01（30 天前）→ 期間的決定沒有落點"
@@ -8,11 +18,6 @@
   "job": "pending review nightly",
   "ts": 1798660007,
   "text": "背景審查的 4 筆建議我已收尾，清空佇列。\n\n- 已寫入 1 條（user 出圖標準）：臉型由「網紅臉小V臉」改成「年輕可愛 20 出頭圓頰大眼甜笑」，並記下「騷臉（半闔眼、伸舌）顯老不要」；有 12-30 的對話可證。\n- 同一條補上「只要肉棒不要小穴」，你那句原話已對上。\n- 丟掉 3 筆：先前兩個同義改寫已合併進去；`add_reminder.py` 建 cron 那步壞＝工具細節，不進記憶。\n- 4 個檔已移到 memory.archive，pending_sweep 跑完無殘留；水位 user 91%（1,264/1,375）、memory 85%。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798650909,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "nightly reflection",
@@ -58,16 +63,6 @@
   "job": "社群熱度",
   "ts": 1798587012,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4051▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3421▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3065▲ 807💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1798575347,
-  "text": "寫了 1 條：他問換 12GB 或 16GB 顯卡對跑本地 video 和 MiniMax H3 有沒有幫助，並想知道最低預算是多少。昨天其他對話主要講 CeX 投訴以及 Nendoroid、模型標價，這些都屬於生意上的事，沒記；也沒有「不許記下」的跡象。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1798574422,
-  "text": "兩部分都成功，無 FAILED。\n\n- 收件匣：刪 0 筆（無符合條件的 7 天以上舊記錄），現剩 36 筆。\n- 備份：`pb_data-20261230-040012.tar.gz`（117M／116.4MB），內含 data.db ✓、storage 圖片 906 個 ✓；已清掉最舊一份，`~/backups` 維持 14 份。"
  },
  {
   "job": "換床單提醒",
