@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T22:38:26+08:00",
- "count": 145,
+ "updated": "2026-12-31T00:40:48+08:00",
+ "count": 146,
  "items": [
+  {
+   "cat": "tech",
+   "title": "Intel Core Ultra 9 4990X BFC 跑分首曝",
+   "note": "Nova Lake-S 頂階款多核分數是 AMD 現任旗艦 Ryzen 9 9950X3D2 的 2.6 倍，雙晶片加大快取。",
+   "source": "4Gamers",
+   "ts": 1798639200,
+   "added": "2026-12-31T00:40:48+08:00"
+  },
   {
    "cat": "game",
    "title": "《雨天決行》免費開玩　雨傘當刀放學真劍勝負",
@@ -17,6 +25,14 @@
    "source": "電腦王阿達",
    "ts": 1798636571,
    "added": "2026-12-30T22:38:26+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "美國演員控《GTA 6》未經授權用其肖像",
+   "note": "百老匯演員 George Anthony Richardson 於 12/30 告 Rockstar 與 Take-Two，訴訟文件曝光。",
+   "source": "巴哈 GNN",
+   "ts": 1798629815,
+   "added": "2026-12-31T00:40:48+08:00"
   },
   {
    "cat": "game",
@@ -1153,14 +1169,6 @@
    "source": "巴哈 GNN",
    "ts": 1798041250,
    "added": "2026-12-24T02:03:45+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "《AfterZero: The Last Drive》公開「Old Grizzly」實機預告與截圖",
-   "note": "故事導向單人駕駛生存冒險，最新實機畫面釋出",
-   "source": "Gematsu",
-   "ts": 1798030836,
-   "added": "2026-12-24T00:00:11+08:00"
   }
  ]
 }
