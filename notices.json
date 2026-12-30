@@ -1,13 +1,23 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798598108,
+  "text": "🎮 <b>CeX 遊戲</b>（12-30 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798596609,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798596225,
+  "text": "健康檢查：20261230100009（範圍 web，80538 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80538（與上次 80538 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80538 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261230083009 → 20261230100009）\n\n全部正常"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1798592415,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 68 件\n   最低在售 ¥36,666 → ¥36,888"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798590908,
-  "text": "🎮 <b>CeX 遊戲</b>（12-30 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -28,11 +38,6 @@
   "job": "社群熱度",
   "ts": 1798587012,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4051▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3421▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3065▲ 807💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798585748,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -58,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1798558458,
   "text": "改了 3 個 skill：comfyui 1 條，引用實測數字時要說明出處，不能寫成「今天測的」；figure-prices 1 條，Mercari 和 Mandarake 不要先用 curl 或瀏覽器繞路，直接打 API；life-record 1 條，建立排程 cron 的現行命令是 `hermes cron create`。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798553042,
-  "text": "健康檢查：20261229220020（範圍 web，80537 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80537（與上次 80525 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80537 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261229200020 → 20261229220020）\n\n全部正常"
  },
  {
   "job": "今日新聞",
