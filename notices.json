@@ -1,5 +1,35 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798592415,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 68 件\n   最低在售 ¥36,666 → ¥36,888"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798590908,
+  "text": "🎮 <b>CeX 遊戲</b>（12-30 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798590829,
+  "text": "健康檢查：20261230083009（範圍 web，80538 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80538（與上次 80537 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80538 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261229220020 → 20261230083009）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798589412,
+  "text": "⚡ 建議動手\n・為 ComfyUI 加上放大流程：Kandinsky ImageSR 2.0（INT8 模型約 4GB，ComfyUI 0.50.0 起官方模板支援，下載加設定約 20–30 分鐘）；8GB 顯卡實測 1024→4096 約 74 秒，MIT 授權，放大生圖細節不用換卡。代價是臉部會重新繪製，別拿來認人。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798588904,
+  "text": "⚡ 建議動手\n・為 ComfyUI 加上放大流程：Kandinsky ImageSR 2.0（INT8 模型約 4GB，ComfyUI 0.50.0 起官方模板支援，下載加設定約 20–30 分鐘）；8GB 顯卡實測 1024→4096 約 74 秒，MIT 授權，放大生圖細節不用換卡。代價是臉部會重新繪製，別拿來認人。\n\n【AI 工具】\nHermes Agent v1.1.2（12/27）——穩定修補版，官方稱含 343 個 PR，完整說明留到 v1.2.0；已列的新功能多在桌面端（檔案版本歷史與還原、記憶變更審批對話框、免設定跨機群聊）。\n對我們：Telegram＋Linux 小主機這條路線沒有實質變化，12/29 的 canary 幾乎全是外掛目錄增減。\n結論：觀察就好，不急著升。\nopencode v2.7.0（12/29）——移除獨立的 webfetch 工具，改由 Code Mode 內的 fetch() 取代，並新增 opencode_api 權限；幾個 experimental 開關轉為預設開啟。\n對我們：只把它當模型供應商（provider）用就沒影響；有拿 CLI 跑 agent 才要改設定（舊的 experimental 條目會被忽略）。\n結論：有在用才升，沒用就觀察。\nAgent-Reach（GitHub 約 12.9 萬星）——一個 CLI 當 agent 的眼睛，直接讀小紅書、B站、YouTube、Reddit、X、GitHub，標榜零 API 費。\n對我們：Carousell／CeX 要登入要盯單，自家 script 較穩；但社群內容找素材、看討論可省一筆 API。\n結論：觀察就好。\nClaude Desktop 的隱藏裝置檢查——12/15–28 的版本內含加密模組 Umber Finch，登入後可被解鎖收集電腦資料；官方稱是查帳號農場的測試、已關閉，20.3155.2 移除。\n對我們：只影響 Claude Desktop 應用，Telegram 或其他 CLI 路線無關；想確認桌機有沒有中，有一支唯讀 Python 腳本可跑。\n結論：不用管（桌機真的裝過 Claude Desktop 才查）。\n\n🔧 新奇專案\nagent-sprite-forge——給 coding agent 的 skills，說一句就生 2D 遊戲角色、招式、地圖，甚至整個可在瀏覽器玩的遊戲。\n有趣：免 API key，光靠 agent 訂閱就能生出有打擊感的一套戰鬥場景，作者自己拿它做了一個可玩的試玩關卡。\nDecepticon——開源自主紅隊 agent，Docker Compose 起，自己跑偵察、打漏洞、提權、橫移到 C2 的完整攻擊鏈。\n有趣：明言不走「掃描器＋報告」那條路，打自家 lab 很過癮；別對真實網段開。\ndsh-Go——把手機變成 "
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798587012,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4051▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3421▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3065▲ 807💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798585748,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -30,11 +60,6 @@
   "text": "改了 3 個 skill：comfyui 1 條，引用實測數字時要說明出處，不能寫成「今天測的」；figure-prices 1 條，Mercari 和 Mandarake 不要先用 curl 或瀏覽器繞路，直接打 API；life-record 1 條，建立排程 cron 的現行命令是 `hermes cron create`。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798554920,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-29 14:03 UTC）\n\n<b>NEW 1 件</b>\n・World Championship Spelling（DS: R2 ENG）　RM20／回RM5\n\n<b>RESTOCK 其餘 5 件</b>\n・Monster Bomber（DS: R2 ENG）　售RM20／回RM5\n・NBA 2K15（Xbox One: R3 ENG）　售RM20／回RM5\n・Tales of Vesperia Definitive Edition（Switch: R2 ENG）　售RM60／回RM30\n・WWE 2K15（Xbox One: R3 ENG）　售RM40／回RM13\n・Whac-a-Mole（DS: R2 ENG）　售RM35／回RM11"
- },
- {
   "job": "cex 2h",
   "ts": 1798553042,
   "text": "健康檢查：20261229220020（範圍 web，80537 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80537（與上次 80525 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80537 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261229200020 → 20261229220020）\n\n全部正常"
@@ -43,31 +68,6 @@
   "job": "今日新聞",
   "ts": 1798545677,
   "text": "📰 今天值得看的\n・《異形：孤立》Epic 限免，今晚 12 點前領\n・檳城測試伺服器被駭，10 萬筆 MyKad 資料外洩\n・《妮姬》聯名 Beard Papa's 推角色泡芙\n・韓國研究：玩遊戲活化前額葉，滑短影音反而下降\n・Anthropic 遭三方夾擊，社群喊退訂 Claude\n・摩爾線程 MTT S180 塞 96GB VRAM，效能存疑\n\n🔥 今天在討論\n泰國 BL 劇和偶像見面會（ICONSIAM 演唱會、GALA 新企劃）佔了大半熱搜；政治面美國在聊 Trump、古巴、委內瑞拉、伊朗和 Epstein 檔案，本地則是 Anwar 內閣人事。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，連結全部取自 items.json）。"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798506027,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 51 件\n📈 3rd Anniversary Set — CHINA\n   最低在售 ¥36,800 → ¥36,666"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798504438,
-  "text": "健康檢查：20261229083020（範圍 web，80461 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80461（與上次 80460 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80461 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261228220021 → 20261229083020）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798503024,
-  "text": "⚡ 建議動手\n・在 desktop 用 Stem Fission 分一首歌（約 15 分鐘；8GB 顯卡跑 small 版）→ 把人聲、鼓、貝斯和伴奏拆開，可以用你的無損曲庫做伴奏。\n・如果 desktop 上裝過 Claude Desktop，就跑一下 umber_finch_check.py（只讀檔、不連網，30 秒）→ 確認隱藏裝置掃描有沒有跑過。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798502505,
-  "text": "【AI 工具＋新奇專案日報｜12/29】\n⚡ 建議動手\n・在 desktop 用 Stem Fission 分一首歌（約 15 分鐘；8GB 顯卡跑 small 版）→ 把人聲、鼓、貝斯和伴奏拆開，可以用你的無損曲庫做伴奏。\n・如果 desktop 上裝過 Claude Desktop，就跑一下 umber_finch_check.py（只讀檔、不連網，30 秒）→ 確認隱藏裝置掃描有沒有跑過。\n\n第一節｜AI 工具\n① Hermes Agent v1.1.2（12/28 正式版）\n它是一個把 343 個 PR 彙整起來的補丁合輯版，CLI 方面要用 `hermes update` 更新。\n我們屬於舊安裝＋CLI 路線，這次新推出的「做完任務後問要不要排程」試辦卡不會出現在我們這邊。\n結論：觀察就好，等 v1.2.0 的整理版再決定。\n② Stem Fission（Meta，MIT）\n它能把一首歌拆成人聲、鼓、貝斯和其他軌；官方說聽起來和原曲分軌一樣好，small 版為 444M。\n3070 Ti 8GB 跑得動 small 版（需要 4GB 顯存，權重 1.8GB），不必為它換卡。\n結論：值得試。\n③ GigaEdge LLM（Sber 開源）\n129M 參數、量化後 73MB，在 CPU 上 0.3–0.4 秒就能控制智慧家居，SDK 附有 HA＋MCP 範例。\n但它整套都是俄語，包括喚醒詞、語音辨識和指令，我們的 HA 用不上。\n結論：觀察就好。\n\n第二節｜🔧 新奇專案\n・claymation：一套 three.js 的黏土定格動畫工具，另附 agent skill；畫一個東西，它就變成黏土動起來，每秒 12 格拍成影片。\n　玩法：瀏覽器 playground 免安裝就能玩；只要改一行，其餘都不動，適合做店 logo／片尾的黏土動畫。\n・agent-sprite-forge：一張主角圖 → 每個動作一條 image-to-video → 自動去背、對齊，輸出 Godot／Aseprite 的精靈序列圖。\n　玩法：v1.0 還能直接產生可玩的 HTML 遊戲；7k stars、有繁體 README，用 agent skill 把一個角色變成整套遊戲美術。\n・roguelm：不重訓、不用梯度，把負責拒答的 MLP 神經元轉 90°（Givens 旋轉），Qwen4 35B 在 156 題裡真正回答的數量從 5 變成 144。\n　有趣的是它「只轉方向、不翻符號」，避免模型反過來說教；但完整跑要 4×L40S，我們 8GB 只能看不能玩。"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798500626,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4050▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3418▲ 709💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 2951▲ 971💬] Anthropic is becoming one of the greatest threats to scientific freedom\n    https://twitter.com/mark_k/status/2134189805395120497\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "換床單提醒",
