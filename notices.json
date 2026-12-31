@@ -1,18 +1,23 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798716068,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex gaming digest",
-  "ts": 1798713308,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 10:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・WWE 2K16（Xbox One: R2 ENG）　售RM50／回RM16"
+  "ts": 1798720508,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 12:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Killzone HD（PS3: R3 ENG）　售RM160／回RM53\n・My Hero One's Justice（Switch: R3 ENG）　售RM90／回RM45"
  },
  {
   "job": "cex 2h",
-  "ts": 1798711428,
-  "text": "健康檢查：20261231180009（範圍 web，80632 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80632（與上次 80620 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80632 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261231160009 → 20261231180009）\n\n全部正常"
+  "ts": 1798718628,
+  "text": "健康檢查：20261231200009（範圍 web，80633 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80633（與上次 80632 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80633 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261231180009 → 20261231200009）\n\n全部正常"
+ },
+ {
+  "job": "今日新聞",
+  "ts": 1798718474,
+  "text": "📰 今天值得看的\n・任天堂年度下載榜：Pokémon Pokopia 在台灣、日本兩地都是 NS2 第一\n・樂高瑪利歐 2027 改版，瑪利歐首度變成標準人仔\n・電ホビ年度 TCG 榜：寶可夢 MEGA、ONE PIECE 額外補充包最熱\n・1.7 萬個 GitHub 專案改了授權條款，禁止 Anthropic 拿程式碼訓練\n・Science 實測：病人一質疑，13 款 AI 有 83% 改口給危險建議\n・MATTA 警告：大馬旅行社遭到網路攻擊，損失恐達數百萬令吉\n\n🔥 今天在討論\n跨年倒數洗版，泰國 BL 的倒數場（JASPER、GeminiFourth、ZeeNuNew）和韓團 EXO 一排成員名連 #exodisband 一起上榜；外面最吵的是古巴跟美國的事（古巴 200 萬、川普 160 萬），英超幾個名字也佔了一排。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，link 都取自 items.json）。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798716068,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex ram 32gb watch",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1798644762,
   "text": "今天改了 2 個 skill，共 2 條：`website-api-reverse` 加 1 條（探查 JSON 結構要一次遞歸掃完，不要逐層試），`intimate-content`（references/topic-b01.md）加 1 條（他說「畫圖」就是指要生圖，回話要直說送了圖、在跑）。figure-prices／anima-image 今天被指出的問題已在當時記下，不重複。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798632046,
-  "text": "📰 今天值得看的\n・GTA6 的演員控告 Rockstar：遊戲未經授權使用了他的肖像\n・《鋼彈激戰任務2》明年春季結束線上服務，並補推免費離線版\n・Switch 2026 下載榜出爐，《Pokopia》在台灣與日本都拿下第一\n・Google 承認在聖誕節期間遭駭，Gemini 4 的模型程式碼被偷走\n・馬航從元旦起禁止乘客攜帶容量超過 100Wh 的行動電源登機\n・《棕色塵埃2》官方設定集共 456 頁，在動漫節首賣\n\n🔥 今天在討論\n馬來西亞熱搜主要是泰國 BL 粉絲在刷好幾個 ICONSIAM 見面會與新劇預告，韓國則是 EXO 成員輪流上榜；政治方面聲量最大的是 Cuba 和 Trump。\n\ndigest 已寫入 `/home/rin/AI/news/digest.json`（6 條，來源連結已對回 items.json）。"
  },
  {
   "job": "換床單提醒",
