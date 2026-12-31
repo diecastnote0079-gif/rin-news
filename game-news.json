@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T01:08:43+08:00",
- "count": 136,
+ "updated": "2027-01-01T03:10:36+08:00",
+ "count": 138,
  "items": [
+  {
+   "cat": "game",
+   "title": "Games industry New Year 2027 cards and messages",
+   "note": "各家遊戲廠商的新年賀卡與致詞合集。",
+   "source": "Gematsu",
+   "ts": 1798740161,
+   "added": "2027-01-01T03:10:36+08:00"
+  },
+  {
+   "cat": "tech",
+   "title": "使用率不高！Google 將取消 Pixel 手機 AI「拍照指導」",
+   "note": "Google 因使用率低砍掉 Pixel 的 AI 拍照指導功能，台灣官網還在介紹。",
+   "source": "INSIDE",
+   "ts": 1798734480,
+   "added": "2027-01-01T03:10:36+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "EGS限免：新年第一天開搶《PAYDAY 3》限時一週免費領",
+   "note": "Epic 新年檔期送劫薪日 3，1/8 前領了就永久留著。",
+   "source": "4Gamers",
+   "ts": 1798734240,
+   "added": "2027-01-01T03:10:36+08:00"
+  },
   {
    "cat": "game",
    "title": "Steam限免《深漂訊號》15天後轉付費 附DLC",
@@ -1073,14 +1097,6 @@
    "source": "電腦王阿達",
    "ts": 1798167361,
    "added": "2026-12-25T12:49:19+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "EGS 一日限免《星之海：暮光版》",
-   "note": "Epic 聖誕每日神秘限免，Sabotage Studio 復古像素 RPG，只送 24 小時，領了永久留。",
-   "source": "4Gamers",
-   "ts": 1798130333,
-   "added": "2026-12-25T02:36:36+08:00"
   },
   {
    "cat": "game",
