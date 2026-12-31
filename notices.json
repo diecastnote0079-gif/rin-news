@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798737788,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1798731108,
   "text": "今天改了 2 個 skill，每個各加 1 條：intimate-content（中途點名一個部位是疊加動作，不是換場）、blocked-page-recovery（Facebook reel 分享連結用 facebookexternalhit UA 抓出 og:image 縮圖，不用開瀏覽器）。3D 那兩條在對話中已寫進 anima-image/references/3d-cg-style.md，這次不再重複寫。"
@@ -8,11 +13,6 @@
   "job": "cex gaming digest",
   "ts": 1798727708,
   "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 14:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Hades II (2)（Switch 2: R2 ENG）　售RM200／回RM100\n・Naruto Shippuden: Ultimate Ninja Storm 3（PS3: R2 ENG）　售RM40／回RM10"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798726929,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
