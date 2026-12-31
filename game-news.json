@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T21:04:21+08:00",
+ "updated": "2026-12-31T23:06:34+08:00",
  "count": 138,
  "items": [
+  {
+   "cat": "game",
+   "title": "Melty Blood: Twi-Lumina 弓塚さつき 戰鬥預告＋片頭動畫",
+   "note": "格鬥新作放出弓塚さつき戰鬥影片與片頭動畫，發行 Aniplex、法式麵包社開發。",
+   "source": "Gematsu",
+   "ts": 1798726484,
+   "added": "2026-12-31T23:06:34+08:00"
+  },
+  {
+   "cat": "game",
+   "title": "Fate/EXTRA Record 片頭影片公開",
+   "note": "TYPE-MOON 重製版釋出片頭動畫，Meteorise 開發、Aniplex 發行。",
+   "source": "Gematsu",
+   "ts": 1798725570,
+   "added": "2026-12-31T23:06:34+08:00"
+  },
   {
    "cat": "game",
    "title": "互動繪本《阿卡西》Steam 上架",
@@ -1089,22 +1105,6 @@
    "source": "Unwire HK",
    "ts": 1798118342,
    "added": "2026-12-25T00:33:31+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "MOSS 公布《Raiden I•II•DX Collection》合輯",
-   "note": "收錄九個版本雷電系列，暫定名合集。",
-   "source": "Gematsu",
-   "ts": 1798117819,
-   "added": "2026-12-24T22:30:19+08:00"
-  },
-  {
-   "cat": "game",
-   "title": "白金工作室確認《Project G.G.》已暫停開發",
-   "note": "社長稻葉敦志在官方座談會證實，神谷英樹當年領軍的原創大作停擺。",
-   "source": "巴哈 GNN",
-   "ts": 1798107622,
-   "added": "2026-12-24T22:30:19+08:00"
   }
  ]
 }
