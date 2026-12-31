@@ -1,13 +1,28 @@
 [
  {
+  "job": "cex gaming digest",
+  "ts": 1798684508,
+  "text": "🎮 <b>CeX 遊戲</b>（12-31 02:03 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798683488,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798682625,
+  "text": "健康檢查：20261231100009（範圍 web，80580 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80580（與上次 80580 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80580 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20261231083009 → 20261231100009）\n\n全部正常"
+ },
+ {
+  "job": "cex ram 32gb watch",
+  "ts": 1798682409,
+  "text": "CeX 32GB DDR4 價（12-31）— 較上次無變\n・32GB PC21300 DDR4 2666MHz 288 Pin Memory RM600｜無貨\n・32GB PC24000 DDR4 3000MHz 288 Pin Memory RM700｜無貨\n・32GB PC25600 DDR4 3200MHz 288 Pin Memory RM700｜19 件（8 店）\n・32GB PC28800 DDR4 3600MHz 288 Pin Memory RM800｜2 件（1 店）\n參考：2×16GB 3200 = RM740（單條 32GB 較便宜）"
+ },
+ {
   "job": "SNKRDUNK 卡價",
   "ts": 1798678815,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 51 → 52 件\n   最低在售 ¥53,899 → ¥53,896"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798677308,
-  "text": "🎮 <b>CeX 遊戲</b>（12-31 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -30,11 +45,6 @@
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3086▲ 813💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798672628,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "duckx3 maintenance",
   "ts": 1798660820,
   "text": "清乾淨收件匣：移除 0 筆，剩 36 筆。\n備份 pb_data-20261231-040012.tar.gz（116.4MB），data.db ✓、storage 檔案 906 個 ✓；另刪了一份 14 天前的舊備份。無 FAILED。"
@@ -53,11 +63,6 @@
   "job": "nightly reflection",
   "ts": 1798644762,
   "text": "今天改了 2 個 skill，共 2 條：`website-api-reverse` 加 1 條（探查 JSON 結構要一次遞歸掃完，不要逐層試），`intimate-content`（references/topic-b01.md）加 1 條（他說「畫圖」就是指要生圖，回話要直說送了圖、在跑）。figure-prices／anima-image 今天被指出的問題已在當時記下，不重複。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798639427,
-  "text": "健康檢查：20261230220009（範圍 web，80580 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80580（與上次 80567 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80580 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261230200009 → 20261230220009）\n\n全部正常"
  },
  {
   "job": "今日新聞",
