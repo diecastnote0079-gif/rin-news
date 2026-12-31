@@ -1,7 +1,12 @@
 [
  {
+  "job": "社群熱度",
+  "ts": 1798673412,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3086▲ 813💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1798661769,
+  "ts": 1798672628,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
@@ -58,11 +63,6 @@
   "job": "AI 工具日報",
   "ts": 1798588904,
   "text": "⚡ 建議動手\n・為 ComfyUI 加上放大流程：Kandinsky ImageSR 2.0（INT8 模型約 4GB，ComfyUI 0.50.0 起官方模板支援，下載加設定約 20–30 分鐘）；8GB 顯卡實測 1024→4096 約 74 秒，MIT 授權，放大生圖細節不用換卡。代價是臉部會重新繪製，別拿來認人。\n\n【AI 工具】\nHermes Agent v1.1.2（12/27）——穩定修補版，官方稱含 343 個 PR，完整說明留到 v1.2.0；已列的新功能多在桌面端（檔案版本歷史與還原、記憶變更審批對話框、免設定跨機群聊）。\n對我們：Telegram＋Linux 小主機這條路線沒有實質變化，12/29 的 canary 幾乎全是外掛目錄增減。\n結論：觀察就好，不急著升。\nopencode v2.7.0（12/29）——移除獨立的 webfetch 工具，改由 Code Mode 內的 fetch() 取代，並新增 opencode_api 權限；幾個 experimental 開關轉為預設開啟。\n對我們：只把它當模型供應商（provider）用就沒影響；有拿 CLI 跑 agent 才要改設定（舊的 experimental 條目會被忽略）。\n結論：有在用才升，沒用就觀察。\nAgent-Reach（GitHub 約 12.9 萬星）——一個 CLI 當 agent 的眼睛，直接讀小紅書、B站、YouTube、Reddit、X、GitHub，標榜零 API 費。\n對我們：Carousell／CeX 要登入要盯單，自家 script 較穩；但社群內容找素材、看討論可省一筆 API。\n結論：觀察就好。\nClaude Desktop 的隱藏裝置檢查——12/15–28 的版本內含加密模組 Umber Finch，登入後可被解鎖收集電腦資料；官方稱是查帳號農場的測試、已關閉，20.3155.2 移除。\n對我們：只影響 Claude Desktop 應用，Telegram 或其他 CLI 路線無關；想確認桌機有沒有中，有一支唯讀 Python 腳本可跑。\n結論：不用管（桌機真的裝過 Claude Desktop 才查）。\n\n🔧 新奇專案\nagent-sprite-forge——給 coding agent 的 skills，說一句就生 2D 遊戲角色、招式、地圖，甚至整個可在瀏覽器玩的遊戲。\n有趣：免 API key，光靠 agent 訂閱就能生出有打擊感的一套戰鬥場景，作者自己拿它做了一個可玩的試玩關卡。\nDecepticon——開源自主紅隊 agent，Docker Compose 起，自己跑偵察、打漏洞、提權、橫移到 C2 的完整攻擊鏈。\n有趣：明言不走「掃描器＋報告」那條路，打自家 lab 很過癮；別對真實網段開。\ndsh-Go——把手機變成 "
- },
- {
-  "job": "社群熱度",
-  "ts": 1798587012,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4051▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3421▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3065▲ 807💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "換床單提醒",
