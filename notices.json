@@ -1,23 +1,28 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1798731108,
+  "text": "今天改了 2 個 skill，每個各加 1 條：intimate-content（中途點名一個部位是疊加動作，不是換場）、blocked-page-recovery（Facebook reel 分享連結用 facebookexternalhit UA 抓出 og:image 縮圖，不用開瀏覽器）。3D 那兩條在對話中已寫進 anima-image/references/3d-cg-style.md，這次不再重複寫。"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1798720508,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 12:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Killzone HD（PS3: R3 ENG）　售RM160／回RM53\n・My Hero One's Justice（Switch: R3 ENG）　售RM90／回RM45"
+  "ts": 1798727708,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 14:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Hades II (2)（Switch 2: R2 ENG）　售RM200／回RM100\n・Naruto Shippuden: Ultimate Ninja Storm 3（PS3: R2 ENG）　售RM40／回RM10"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798726929,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
-  "ts": 1798718628,
-  "text": "健康檢查：20261231200009（範圍 web，80633 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80633（與上次 80632 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80633 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261231180009 → 20261231200009）\n\n全部正常"
+  "ts": 1798725828,
+  "text": "健康檢查：20261231220009（範圍 web，80638 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80638（與上次 80633 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80638 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261231200009 → 20261231220009）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1798718474,
   "text": "📰 今天值得看的\n・任天堂年度下載榜：Pokémon Pokopia 在台灣、日本兩地都是 NS2 第一\n・樂高瑪利歐 2027 改版，瑪利歐首度變成標準人仔\n・電ホビ年度 TCG 榜：寶可夢 MEGA、ONE PIECE 額外補充包最熱\n・1.7 萬個 GitHub 專案改了授權條款，禁止 Anthropic 拿程式碼訓練\n・Science 實測：病人一質疑，13 款 AI 有 83% 改口給危險建議\n・MATTA 警告：大馬旅行社遭到網路攻擊，損失恐達數百萬令吉\n\n🔥 今天在討論\n跨年倒數洗版，泰國 BL 的倒數場（JASPER、GeminiFourth、ZeeNuNew）和韓團 EXO 一排成員名連 #exodisband 一起上榜；外面最吵的是古巴跟美國的事（古巴 200 萬、川普 160 萬），英超幾個名字也佔了一排。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，link 都取自 items.json）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798716068,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex ram 32gb watch",
@@ -63,11 +68,6 @@
   "job": "pending review nightly",
   "ts": 1798660007,
   "text": "背景審查的 4 筆建議我已收尾，清空佇列。\n\n- 已寫入 1 條（user 出圖標準）：臉型由「網紅臉小V臉」改成「年輕可愛 20 出頭圓頰大眼甜笑」，並記下「騷臉（半闔眼、伸舌）顯老不要」；有 12-30 的對話可證。\n- 同一條補上「只要肉棒不要小穴」，你那句原話已對上。\n- 丟掉 3 筆：先前兩個同義改寫已合併進去；`add_reminder.py` 建 cron 那步壞＝工具細節，不進記憶。\n- 4 個檔已移到 memory.archive，pending_sweep 跑完無殘留；水位 user 91%（1,264/1,375）、memory 85%。"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1798644762,
-  "text": "今天改了 2 個 skill，共 2 條：`website-api-reverse` 加 1 條（探查 JSON 結構要一次遞歸掃完，不要逐層試），`intimate-content`（references/topic-b01.md）加 1 條（他說「畫圖」就是指要生圖，回話要直說送了圖、在跑）。figure-prices／anima-image 今天被指出的問題已在當時記下，不重複。"
  },
  {
   "job": "換床單提醒",
