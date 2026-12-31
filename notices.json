@@ -1,5 +1,30 @@
 [
  {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798678815,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 51 → 52 件\n   最低在售 ¥53,899 → ¥53,896"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798677308,
+  "text": "🎮 <b>CeX 遊戲</b>（12-31 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798677225,
+  "text": "健康檢查：20261231083009（範圍 web，80580 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80580（與上次 80580 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80580 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261230220009 → 20261231083009）\n\n全部正常"
+ },
+ {
+  "job": "ai research push",
+  "ts": 1798675814,
+  "text": "⚡ 建議動手\n・在 desktop 裝 Unsloth Creative Studio（Linux AppImage，12/30 發佈）｜約 15 分鐘下載＋出第一張圖｜免費、本機生圖／影片／配音，還自帶 OpenAI 相容 API 可以餵 Hermes，不用再排 ComfyUI 的隊列。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798675302,
+  "text": "⚡ 建議動手\n・在 desktop 裝 Unsloth Creative Studio（Linux AppImage，12/30 發佈）｜約 15 分鐘下載＋出第一張圖｜免費、本機生圖／影片／配音，還自帶 OpenAI 相容 API 可以餵 Hermes，不用再排 ComfyUI 的隊列。\n\n第一節｜AI 工具\n① Unsloth Creative Studio v0.1.944-beta（12/30）：圖片、影片、音訊收進同一介面，含 MiniMax-H3、FLUX-3、Qwen-Image-2.1、LTX-2.5、Kokoro，有 Linux AppImage／.deb，裝好可離線跑。\n→ 對我們：官方規格 8GB 顯存可跑；MiniMax-H3 的 Fast FP8 要 ~40GB 空閒 RAM（這條轉述自模型文件，我未親查），生圖那條沒這門檻。\n→ 結論：值得試。\n② Hermes Agent canary v1.1.2（12/30）：我讀到的是桌面 App 開新對話可選／開專案、GPT 模型讀多個相似檔加快、Matrix 加密後端；修復含審批在設定讀取失敗時照常回應、背景 shell 不再帶出啟動那輪的設定行、舊截圖 24 小時清掉。\n→ 對我們：rin-box 走 Telegram，桌面與 Matrix 兩塊用不到，我讀到的條目沒碰 Telegram／cron 路線。\n→ 結論：觀察就好，canary 不跟。\n③ Agent-Reach（trending 13 萬星）：一句話裝進 agent，就能免費讀 YouTube／B站字幕、小紅書、雪球、V2EX、GitHub issue，只讀不發，登入態留本機。\n→ 對我們：遊戲新聞找素材（B站字幕、討論區）比現在逐頁抓順手，但官方預告那條線已跑通，不急。\n→ 結論：觀察就好，要用時一鍵裝。\n④ 其他看過但無關的：Claude Code v2.1.358 只改 Windows Git Bash 自動模式的判斷，opencode 出了 Rust 原生客戶端預覽版（0.1.0-preview.11），本地新模型 MiniCPM-o 5.5、LLaDA3.0、Hy4.1-flash 全是 30B 起。\n→ 對我們：我們用 flash、無 Windows，3070 Ti 8GB 也吃不下這些本地模型。\n→ 結論：不用管。\n\n第二節｜🔧 新奇專案\n・agent-sprite-forge（0x0funky）：給 coding agent 的技能包，一句話做出像素角色、招式表、地圖，甚至整隻能在瀏覽器玩的遊戲。\n　好玩在它交的是整套動作表（示範片裡 46 個 idle 一起呼吸），不用 API key、一個 Claude／Codex 訂閱就做完，已有可玩雙王試玩版。\n・Decepticon（BitterSecurity"
+ },
+ {
   "job": "社群熱度",
   "ts": 1798673412,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3086▲ 813💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
@@ -30,11 +55,6 @@
   "text": "今天改了 2 個 skill，共 2 條：`website-api-reverse` 加 1 條（探查 JSON 結構要一次遞歸掃完，不要逐層試），`intimate-content`（references/topic-b01.md）加 1 條（他說「畫圖」就是指要生圖，回話要直說送了圖、在跑）。figure-prices／anima-image 今天被指出的問題已在當時記下，不重複。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798641308,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-30 14:03 UTC）\n\n<b>RESTOCK 其餘 10 件</b>\n・FIFA 15（Xbox 360: R3 ENG）　售RM30／回RM9\n・Fifa 14（Xbox 360: R3 ENG）　售RM30／回RM9\n・Fight Night Round 4（Xbox 360: R2 ENG）　售RM50／回RM25\n・It Takes Two（Switch 2: R2 ENG）　售RM210／回RM105\n・Mortal Kombat Vs DC Universe（Xbox 360: R2 ENG）　售RM50／回RM25\n・NBA 2K14（Xbox 360: R3 ENG）　售RM30／回RM9\n・Timeshift (18)（Xbox 360: R2 ENG）　售RM55／回RM27\n・Transformers: Fall Of Cybertron（Xbox 360: R2 ENG）　售RM140／回RM70\n・Virtual Tennis 4（Xbox 360: R2 ENG）　售RM40／回RM13\n・WWE '12（Xbox 360: R3 ENG）　售RM30／回RM9"
- },
- {
   "job": "cex 2h",
   "ts": 1798639427,
   "text": "健康檢查：20261230220009（範圍 web，80580 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80580（與上次 80567 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80580 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261230200009 → 20261230220009）\n\n全部正常"
@@ -43,26 +63,6 @@
   "job": "今日新聞",
   "ts": 1798632046,
   "text": "📰 今天值得看的\n・GTA6 的演員控告 Rockstar：遊戲未經授權使用了他的肖像\n・《鋼彈激戰任務2》明年春季結束線上服務，並補推免費離線版\n・Switch 2026 下載榜出爐，《Pokopia》在台灣與日本都拿下第一\n・Google 承認在聖誕節期間遭駭，Gemini 4 的模型程式碼被偷走\n・馬航從元旦起禁止乘客攜帶容量超過 100Wh 的行動電源登機\n・《棕色塵埃2》官方設定集共 456 頁，在動漫節首賣\n\n🔥 今天在討論\n馬來西亞熱搜主要是泰國 BL 粉絲在刷好幾個 ICONSIAM 見面會與新劇預告，韓國則是 EXO 成員輪流上榜；政治方面聲量最大的是 Cuba 和 Trump。\n\ndigest 已寫入 `/home/rin/AI/news/digest.json`（6 條，來源連結已對回 items.json）。"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798592415,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — CHINA\n   在售 70 → 68 件\n   最低在售 ¥36,666 → ¥36,888"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798590829,
-  "text": "健康檢查：20261230083009（範圍 web，80538 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80538（與上次 80537 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80538 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261229220020 → 20261230083009）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798589412,
-  "text": "⚡ 建議動手\n・為 ComfyUI 加上放大流程：Kandinsky ImageSR 2.0（INT8 模型約 4GB，ComfyUI 0.50.0 起官方模板支援，下載加設定約 20–30 分鐘）；8GB 顯卡實測 1024→4096 約 74 秒，MIT 授權，放大生圖細節不用換卡。代價是臉部會重新繪製，別拿來認人。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798588904,
-  "text": "⚡ 建議動手\n・為 ComfyUI 加上放大流程：Kandinsky ImageSR 2.0（INT8 模型約 4GB，ComfyUI 0.50.0 起官方模板支援，下載加設定約 20–30 分鐘）；8GB 顯卡實測 1024→4096 約 74 秒，MIT 授權，放大生圖細節不用換卡。代價是臉部會重新繪製，別拿來認人。\n\n【AI 工具】\nHermes Agent v1.1.2（12/27）——穩定修補版，官方稱含 343 個 PR，完整說明留到 v1.2.0；已列的新功能多在桌面端（檔案版本歷史與還原、記憶變更審批對話框、免設定跨機群聊）。\n對我們：Telegram＋Linux 小主機這條路線沒有實質變化，12/29 的 canary 幾乎全是外掛目錄增減。\n結論：觀察就好，不急著升。\nopencode v2.7.0（12/29）——移除獨立的 webfetch 工具，改由 Code Mode 內的 fetch() 取代，並新增 opencode_api 權限；幾個 experimental 開關轉為預設開啟。\n對我們：只把它當模型供應商（provider）用就沒影響；有拿 CLI 跑 agent 才要改設定（舊的 experimental 條目會被忽略）。\n結論：有在用才升，沒用就觀察。\nAgent-Reach（GitHub 約 12.9 萬星）——一個 CLI 當 agent 的眼睛，直接讀小紅書、B站、YouTube、Reddit、X、GitHub，標榜零 API 費。\n對我們：Carousell／CeX 要登入要盯單，自家 script 較穩；但社群內容找素材、看討論可省一筆 API。\n結論：觀察就好。\nClaude Desktop 的隱藏裝置檢查——12/15–28 的版本內含加密模組 Umber Finch，登入後可被解鎖收集電腦資料；官方稱是查帳號農場的測試、已關閉，20.3155.2 移除。\n對我們：只影響 Claude Desktop 應用，Telegram 或其他 CLI 路線無關；想確認桌機有沒有中，有一支唯讀 Python 腳本可跑。\n結論：不用管（桌機真的裝過 Claude Desktop 才查）。\n\n🔧 新奇專案\nagent-sprite-forge——給 coding agent 的 skills，說一句就生 2D 遊戲角色、招式、地圖，甚至整個可在瀏覽器玩的遊戲。\n有趣：免 API key，光靠 agent 訂閱就能生出有打擊感的一套戰鬥場景，作者自己拿它做了一個可玩的試玩關卡。\nDecepticon——開源自主紅隊 agent，Docker Compose 起，自己跑偵察、打漏洞、提權、橫移到 C2 的完整攻擊鏈。\n有趣：明言不走「掃描器＋報告」那條路，打自家 lab 很過癮；別對真實網段開。\ndsh-Go——把手機變成 "
  },
  {
   "job": "換床單提醒",
