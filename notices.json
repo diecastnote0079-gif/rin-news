@@ -1,18 +1,23 @@
 [
  {
   "job": "cex 2h",
-  "ts": 1798797809,
-  "text": "健康檢查：20270101180044（範圍 web，80683 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80683（與上次 80661 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80683 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270101160044 → 20270101180044）\n\n全部正常"
+  "ts": 1798805061,
+  "text": "健康檢查：20270101200044（範圍 web，80681 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80681（與上次 80683 差 -0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80681 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270101180044 → 20270101200044）\n\n全部正常"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798792543,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（01-01 08:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・NBA 2K24（Xbox Series: R2 ENG）　售RM70／回RM23"
+  "job": "今日新聞",
+  "ts": 1798804897,
+  "text": "📰 今天值得看的\n・《HoloCure》0.8版加入地城模式與卡牌\n・小島秀夫新年報進度：《OD》今年進實機整合\n・Switch 2版3D瑪利歐傳最快6月亮相\n・寶可夢樂高2027新套組外流，三麗鷗也排上\n・Grok 5 beta上線，工程評測勝過其他模型\n・Optimus三代亮相：純視覺踢球、鎖螺絲\n・大馬TNB電費附加費降至3.24仙\n\n🔥 今天在討論\n跨年是今天的熱搜主題——Happy New Year 衝破千萬推文，泰國 CentralWorld、IconSiam 都在倒數跨年，韓團 Winter 生日、Baekhyun、Namjoon 輪番上榜，泰劇 CP 的 LingOrm、PondPhuwin、NuNew 也在刷。科技圈則在聊 Grok 5 和 Optimus，馬斯克一個人佔了兩條。\n\ndigest.json 已寫入 /home/rin/AI/news/digest.json。"
  },
  {
   "job": "gadgetbridge to ha",
-  "ts": 1798792063,
+  "ts": 1798802925,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798799743,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（01-01 10:03 UTC）\n\n<b>NEW 1 件</b>\n・Naruto Legends - Akatsuki Rising（PSP: R2 ENG）　RM70／回RM35\n\n<b>RESTOCK 其餘 2 件</b>\n・Just Cause 4（PS4: R3 CHI）　售RM60／回RM30\n・Sonic & Sega All-Stars Racing（PS3: R3 ENG）　售RM60／回RM19"
  },
  {
   "job": "cex ram 32gb watch",
@@ -63,11 +68,6 @@
   "job": "nightly reflection",
   "ts": 1798731108,
   "text": "今天改了 2 個 skill，每個各加 1 條：intimate-content（中途點名一個部位是疊加動作，不是換場）、blocked-page-recovery（Facebook reel 分享連結用 facebookexternalhit UA 抓出 og:image 縮圖，不用開瀏覽器）。3D 那兩條在對話中已寫進 anima-image/references/3d-cg-style.md，這次不再重複寫。"
- },
- {
-  "job": "今日新聞",
-  "ts": 1798718474,
-  "text": "📰 今天值得看的\n・任天堂年度下載榜：Pokémon Pokopia 在台灣、日本兩地都是 NS2 第一\n・樂高瑪利歐 2027 改版，瑪利歐首度變成標準人仔\n・電ホビ年度 TCG 榜：寶可夢 MEGA、ONE PIECE 額外補充包最熱\n・1.7 萬個 GitHub 專案改了授權條款，禁止 Anthropic 拿程式碼訓練\n・Science 實測：病人一質疑，13 款 AI 有 83% 改口給危險建議\n・MATTA 警告：大馬旅行社遭到網路攻擊，損失恐達數百萬令吉\n\n🔥 今天在討論\n跨年倒數洗版，泰國 BL 的倒數場（JASPER、GeminiFourth、ZeeNuNew）和韓團 EXO 一排成員名連 #exodisband 一起上榜；外面最吵的是古巴跟美國的事（古巴 200 萬、川普 160 萬），英超幾個名字也佔了一排。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，link 都取自 items.json）。"
  },
  {
   "job": "換床單提醒",

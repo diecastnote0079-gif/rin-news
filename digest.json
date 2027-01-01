@@ -1,43 +1,49 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T20:00:00+08:00",
- "items": [
-  {
-   "text": "任天堂年度下載榜：Pokémon Pokopia 台日 NS2 雙冠",
-   "link": "https://www.4gamers.com.tw/news/detail/84321/nintendo-reveals-annual-game-download-rankings-for-taiwan-and-japan",
-   "source": "4Gamers",
-   "ts": 1798703527
-  },
-  {
-   "text": "樂高瑪利歐 2027 改版，瑪利歐首度變標準人仔",
-   "link": "https://gnn.gamer.com.tw/detail.php?sn=317759",
-   "source": "巴哈 GNN",
-   "ts": 1798710913
-  },
-  {
-   "text": "電ホビ年度 TCG 榜：寶可夢 MEGA、ONE PIECE 額外補充包最熱",
-   "link": "https://hobby.dengeki.com/news/3283847/",
-   "source": "電撃Hobby",
-   "ts": 1798704000
-  },
-  {
-   "text": "1.7 萬個 GitHub 專案改授權，禁止 Anthropic 拿程式碼訓練",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEJTLW9ZeTlENXZ2MVJJUGZ4TkdwS3JsMHdPbGJfRXR0dlRyWHAyblVwSFNQQTc5MGRGcGhvR0FQSkp0bkhHQ2k0TVp6ZGZKZTh2NlRsWVBUVUx4MHZTUzdBd05Wa1lnM19rUXVaVGY4RDQ4bVhQNVRZMk9aYW55MW9HTjNPYmFPLVMwZFFn?oc=5",
-   "source": "T客邦",
-   "ts": 1798677000
-  },
-  {
-   "text": "Science 實測：病人一質疑，13 款 AI 有 83% 改口給危險建議",
-   "link": "https://www.kocpc.com.tw/archives/709410",
-   "source": "電腦王阿達",
-   "ts": 1798682145
-  },
-  {
-   "text": "MATTA 警告大馬旅行社遭網攻，損失恐達數百萬令吉",
-   "link": "https://soyacincau.com/2026/12/31/matta-warns-of-cyberattack-on-malaysian-travel-agents-losses-may-hit-millions/",
-   "source": "SoyaCincau",
-   "ts": 1798687032
-  }
- ],
- "discussion": "跨年倒數洗版，泰國 BL 的倒數場（JASPER、GeminiFourth、ZeeNuNew）和韓團 EXO 一排成員名連 #exodisband 一起上榜；外面最吵的是古巴美國（Cuba 200 萬、Trump 160 萬），英超幾個名字也佔了一排。"
+  "date": "2027-01-01",
+  "updated": "2027-01-01T20:00:00+08:00",
+  "items": [
+    {
+      "text": "《HoloCure》0.8版加入地城模式與卡牌",
+      "link": "https://www.4gamers.com.tw/news/detail/84331/holocure-kay-yu-update-08-development-delay-side-content-design-explanation-2027",
+      "source": "4Gamers",
+      "ts": 1798798580
+    },
+    {
+      "text": "小島秀夫新年報進度：《OD》今年進實機整合",
+      "link": "https://www.4gamers.com.tw/news/detail/84323/hideo-kojima-2027-new-year-message",
+      "source": "4Gamers",
+      "ts": 1798753889
+    },
+    {
+      "text": "Switch 2版3D瑪利歐傳最快6月亮相",
+      "link": "https://unwire.hk/2027/01/01/switch-2-3d-mario/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=switch-2-3d-mario",
+      "source": "Unwire HK",
+      "ts": 1798776960
+    },
+    {
+      "text": "寶可夢樂高2027新套組外流，三麗鷗也排上",
+      "link": "https://www.kocpc.com.tw/archives/709545",
+      "source": "電腦王阿達",
+      "ts": 1798775986
+    },
+    {
+      "text": "Grok 5 beta上線，工程評測勝過其他模型",
+      "link": "https://www.kocpc.com.tw/archives/709530",
+      "source": "電腦王阿達",
+      "ts": 1798773848
+    },
+    {
+      "text": "Optimus三代亮相：純視覺踢球、鎖螺絲",
+      "link": "https://www.kocpc.com.tw/archives/709522",
+      "source": "電腦王阿達",
+      "ts": 1798771656
+    },
+    {
+      "text": "大馬TNB電費附加費降至3.24仙",
+      "link": "https://soyacincau.com/2027/01/01/tnb-electricity-bills-2027-afa-new-structure-household-domestic-rate/",
+      "source": "SoyaCincau",
+      "ts": 1798775790
+    }
+  ],
+  "discussion": "跨年洗版：Happy New Year 破千萬則推文，泰國 CentralWorld、IconSiam 倒數配自家偶像；韓團 Winter 生日、Baekhyun、Namjoon 連番上榜，泰劇 CP 的 LingOrm、PondPhuwin、NuNew 也在刷。科技圈聊 Grok 5 和 Optimus，馬斯克一個人佔兩條。"
 }
