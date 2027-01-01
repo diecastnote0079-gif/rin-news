@@ -1,5 +1,25 @@
 [
  {
+  "job": "生活記錄",
+  "ts": 1798834586,
+  "text": "寫了 2 條：他 1 月 1 日深夜洗 queen size 床單和四季被內膽時，問洗衣粉要放多少，還追問是不是要滿勺；以及他家的洗衣機是上開式 10kg。"
+ },
+ {
+  "job": "duckx3 maintenance",
+  "ts": 1798833659,
+  "text": "清理與備份兩項都成功：inbox 移除 0 筆，收件匣剩 36 筆。備份檔 pb_data-20270102-040047.tar.gz（117M），裡面有 data.db 與 906 個 storage 檔案；保留 14 份，舊的一份已刪。"
+ },
+ {
+  "job": "doc reconcile",
+  "ts": 1798833343,
+  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2027-01-01T14:04:15Z\n • 本機最後一輪 5.9 小時前（20270101220044）\n • 決策日誌最後一筆 #60 是 2026-12-01（32 天前）→ 期間的決定沒有落點"
+ },
+ {
+  "job": "pending review nightly",
+  "ts": 1798832806,
+  "text": "這次佇列只有 1 筆檔案、2 條建議，而且兩條都已寫進記憶：在主機那條補上桌面機規格，也就是 i5-11400＋H470I ITX、2×8GB DDR4-3200、只有 2 條 DIMM、單槽上限 32GB，這是之後規劃加記憶體的參考；另外新增 CeX 32GB DDR4 價監察 cron 的入口（每日 10:00，scripts/cex_ram_watch.py，已確認 job 存在且啟用）。\n有一點我改掉了：原建議寫「2×8GB DDR4-2666」，但紀錄上的模組是 DDR4-3200，2666 應該是跟價監察那條 2666MHz 的貨混到了，所以只寫 3200、不寫 2666；他實際跑的速度我目前查不到。\n丟了 0 條；quarantine 檔案已移到 memory.archive，pending_sweep.py 跑完目錄已空，記憶水位 91%（2,022/2,200，未過 92% 不需合併 ˘◡˘"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798824644,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -53,21 +73,6 @@
   "job": "社群熱度",
   "ts": 1798759816,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3093▲ 814💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "生活記錄",
-  "ts": 1798748159,
-  "text": "寫了 2 條：第一條是 12-31 凌晨他跟凜的親密一場；第二條是他傍晚重新佈局家裡的智能插排，換了四個孔位的用途。"
- },
- {
-  "job": "duckx3 maintenance",
-  "ts": 1798747224,
-  "text": "清理與備份都成功。\n\n- 收件匣：移除 0 筆，剩 36 筆。\n- 備份：pb_data-20270101-040012.tar.gz，116.4MB（122,043,082 bytes），內含 data.db 與 storage 檔案（906 個檔案）。\n- 舊備份已刪 1 份，現存 14 份。\n- 沒有 FAILED。"
- },
- {
-  "job": "doc reconcile",
-  "ts": 1798746908,
-  "text": "【文件 vs 現況 對帳】\n • 手機頁資料 5.9 小時前（上限 5）：2026-12-31T14:03:41Z\n • 本機最後一輪 5.9 小時前（20261231220009）\n • 決策日誌最後一筆 #60 是 2026-12-01（31 天前）→ 期間的決定沒有落點"
  },
  {
   "job": "換床單提醒",
