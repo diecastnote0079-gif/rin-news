@@ -1,5 +1,10 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798824644,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1798817531,
   "text": "改了 2 個 skill，各 1 條：smart-plug-control 增加了一條規則，掃描失敗時要循環重試 3 次，只重跑 1 次不夠；windows-remote-admin 增加了一條規則，用 terminal 在遠端執行 PowerShell 時，-Command 要用單引號包住。共 2 條。"
@@ -8,11 +13,6 @@
   "job": "cex gaming digest",
   "ts": 1798814143,
   "text": "🎮 <b>CeX 遊戲</b>（01-01 14:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798813783,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex 2h",
