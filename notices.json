@@ -1,5 +1,35 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798770368,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "cex 2h",
+  "ts": 1798769028,
+  "text": "健康檢查：20270101100009（範圍 web，80641 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80641（與上次 80641 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80641 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20270101083010 → 20270101100009）\n\n全部正常"
+ },
+ {
+  "job": "cex ram 32gb watch",
+  "ts": 1798768809,
+  "text": "CeX 32GB DDR4 價（01-01）— 較上次無變\n・32GB PC21300 DDR4 2666MHz 288 Pin Memory RM600｜無貨\n・32GB PC24000 DDR4 3000MHz 288 Pin Memory RM700｜無貨\n・32GB PC25600 DDR4 3200MHz 288 Pin Memory RM700｜17 件（7 店）\n・32GB PC28800 DDR4 3600MHz 288 Pin Memory RM800｜2 件（1 店）\n參考：2×16GB 3200 = RM740（單條 32GB 較便宜）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798765215,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 53 件\n   最低在售 ¥53,896 → ¥53,500\n📈 3rd Anniversary Set — CHINA\n   在售 68 → 69 件"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798763708,
+  "text": "🎮 <b>CeX 遊戲</b>（01-01 00:33 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798763629,
+  "text": "健康檢查：20270101083010（範圍 web，80641 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80641（與上次 80638 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80641 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261231220009 → 20270101083010）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1798762214,
   "text": "【⚡ 建議動手】\n· 把 Hermes 升到 v1.1.2：`hermes update`，前後約 5 分鐘，完成後從 TG 打 /restart 重啟 gateway。值得：長對話變快、待寫入的記憶多一層審核窗（細節見下）。"
@@ -13,11 +43,6 @@
   "job": "社群熱度",
   "ts": 1798759816,
   "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3093▲ 814💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798759508,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "生活記錄",
@@ -40,34 +65,9 @@
   "text": "今天改了 2 個 skill，每個各加 1 條：intimate-content（中途點名一個部位是疊加動作，不是換場）、blocked-page-recovery（Facebook reel 分享連結用 facebookexternalhit UA 抓出 og:image 縮圖，不用開瀏覽器）。3D 那兩條在對話中已寫進 anima-image/references/3d-cg-style.md，這次不再重複寫。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798727708,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（12-31 14:03 UTC）\n\n<b>RESTOCK 其餘 2 件</b>\n・Hades II (2)（Switch 2: R2 ENG）　售RM200／回RM100\n・Naruto Shippuden: Ultimate Ninja Storm 3（PS3: R2 ENG）　售RM40／回RM10"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798725828,
-  "text": "健康檢查：20261231220009（範圍 web，80638 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80638（與上次 80633 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80638 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20261231200009 → 20261231220009）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1798718474,
   "text": "📰 今天值得看的\n・任天堂年度下載榜：Pokémon Pokopia 在台灣、日本兩地都是 NS2 第一\n・樂高瑪利歐 2027 改版，瑪利歐首度變成標準人仔\n・電ホビ年度 TCG 榜：寶可夢 MEGA、ONE PIECE 額外補充包最熱\n・1.7 萬個 GitHub 專案改了授權條款，禁止 Anthropic 拿程式碼訓練\n・Science 實測：病人一質疑，13 款 AI 有 83% 改口給危險建議\n・MATTA 警告：大馬旅行社遭到網路攻擊，損失恐達數百萬令吉\n\n🔥 今天在討論\n跨年倒數洗版，泰國 BL 的倒數場（JASPER、GeminiFourth、ZeeNuNew）和韓團 EXO 一排成員名連 #exodisband 一起上榜；外面最吵的是古巴跟美國的事（古巴 200 萬、川普 160 萬），英超幾個名字也佔了一排。\n\n結構化版本已寫入 `/home/rin/AI/news/digest.json`（6 條，跟上面逐條對應，link 都取自 items.json）。"
- },
- {
-  "job": "cex ram 32gb watch",
-  "ts": 1798682409,
-  "text": "CeX 32GB DDR4 價（12-31）— 較上次無變\n・32GB PC21300 DDR4 2666MHz 288 Pin Memory RM600｜無貨\n・32GB PC24000 DDR4 3000MHz 288 Pin Memory RM700｜無貨\n・32GB PC25600 DDR4 3200MHz 288 Pin Memory RM700｜19 件（8 店）\n・32GB PC28800 DDR4 3600MHz 288 Pin Memory RM800｜2 件（1 店）\n參考：2×16GB 3200 = RM740（單條 32GB 較便宜）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798678815,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 51 → 52 件\n   最低在售 ¥53,899 → ¥53,896"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798677225,
-  "text": "健康檢查：20261231083009（範圍 web，80580 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80580（與上次 80580 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80580 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261230220009 → 20261231083009）\n\n全部正常"
  },
  {
   "job": "換床單提醒",
