@@ -1,18 +1,18 @@
 [
  {
-  "job": "gadgetbridge to ha",
-  "ts": 1798792063,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
- },
- {
   "job": "cex 2h",
-  "ts": 1798790663,
-  "text": "健康檢查：20270101160044（範圍 web，80661 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80661（與上次 80656 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80661 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270101140009 → 20270101160044）\n\n全部正常"
+  "ts": 1798797809,
+  "text": "健康檢查：20270101180044（範圍 web，80683 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80683（與上次 80661 差 0.03%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80683 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270101160044 → 20270101180044）\n\n全部正常"
  },
  {
   "job": "cex gaming digest",
-  "ts": 1798785308,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（01-01 06:03 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・Sakura Wars（PS4: R3 ENG）　售RM80／回RM40"
+  "ts": 1798792543,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（01-01 08:04 UTC）\n\n<b>RESTOCK 其餘 1 件</b>\n・NBA 2K24（Xbox Series: R2 ENG）　售RM70／回RM23"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798792063,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex ram 32gb watch",
