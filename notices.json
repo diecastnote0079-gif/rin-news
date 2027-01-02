@@ -1,13 +1,13 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798911523,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "nightly reflection",
   "ts": 1798903949,
   "text": "今天改了 4 個 skill，共 4 條：intimate-content（凜自己想要時會用撒嬌的方式請求，不會用命令句指使他）、hunting-cex（回覆客服信時，第一段就要寫明投訴重點是當天受到的羞辱對待，訂單沒履行不算重點）、tax-my（年初不催他匯出，也不替他排 1 月的截止期限，等 12 月結單齊了再開工）、hermes-runtime-ops（add_reminder.py 已改用 `hermes cron create`，仍然要回讀 next_run_at）。"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798900663,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex gaming digest",
