@@ -1,8 +1,23 @@
 [
  {
+  "job": "phone presence watch",
+  "ts": 1798864009,
+  "text": "你出門了。要我關電腦和斷電嗎？回一句「關」我就做。"
+ },
+ {
   "job": "cex 2h",
-  "ts": 1798855462,
-  "text": "健康檢查：20270102100044（範圍 web，80695 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80695（與上次 80695 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80695 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20270102083044 → 20270102100044）\n\n全部正常"
+  "ts": 1798862661,
+  "text": "健康檢查：20270102120044（範圍 web，80701 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80701（與上次 80695 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80701 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270102100044 → 20270102120044）\n\n全部正常"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798857343,
+  "text": "🎮 <b>CeX 遊戲</b>（01-02 02:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "gadgetbridge to ha",
+  "ts": 1798857223,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex ram 32gb watch",
@@ -13,11 +28,6 @@
   "job": "SNKRDUNK 卡價",
   "ts": 1798851650,
   "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 53 → 51 件\n   最低在售 ¥53,500 → ¥53,895"
- },
- {
-  "job": "cex gaming digest",
-  "ts": 1798850143,
-  "text": "🎮 <b>CeX 遊戲</b>（01-02 00:34 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
  },
  {
   "job": "cex 0830",
@@ -33,11 +43,6 @@
   "job": "AI 工具日報",
   "ts": 1798848092,
   "text": "【⚡ 建議動手】\n・叫我一聲跑 `hermes update` 升到 v1.1.3（約 1 分鐘）：Marketplace 多了 Agents 頁（13 個現成 agent，一鍵加入成獨立副本）、Library 可存收藏與已存搜尋、桌面與 CLI 多了 Mail 頁與 `/mail`，你兩個 Gmail 可直接在裡面看。其餘今天沒有非動不可的事。\n\n【第一節｜AI 工具】\nHermes Agent v1.1.3（1 月 1 日發佈，1 個月內 1,691 個 PR 的整併 patch）\n官方 notes 列的改動：Marketplace Agents 頁（讀書教練、信箱管家、遊戲工作室等 13 個）、Library 存收藏／收藏夾／已存搜尋、routine 可打一句話講「做什麼、幾時做」、桌面與 CLI 新增 Mail 頁、瀏覽器可開新分頁與彈窗登入。\n你的兩個 Gmail 監控與週期 routine 都在跑，Mail 頁與 Library 直接省接線；其餘改動對現有系統影響小。結論：值得試，等我升級完再回報一次。\nOpenCode 原生終端客戶端 0.1.0-preview.11（Rust 重寫，共用同一個 server）\nrelease note 寫明：工具仍在跑時先顯示已完成回覆、可 revert 訊息但保留檔案改動、always-allow 權限規則改為滾動不折疊、secret flag 值不再入 log；內建 server 升到 opencode 2.7.0。\n你現在用的是 opencode-go 外殼，這隻仍標 preview、macOS 與 arm64 未有人手測。結論：觀察就好，等穩定版。\nCodex 0.181.0-alpha.33／.34（12 月 28 日出）\nrelease 頁每個 tag 只有一句「Release 0.181.0-alpha.xx」，沒有內容條目。結論：不用管。\n「加州 1/1 新法、GitHub 與 Hugging Face 可能要求證明圖片／影片／音訊模型的合規用途」\nr/LocalLLaMA 貼出 HF、GitHub、BFL、Mozilla 的聯署信；我只看到討論與轉述，未見官方條文或細則。結論：跟你的生圖線下載模型有潛在關係，先當傳聞，今晚不用動。\nLastKV（MIT，Cai Zefan 開源，r/LocalLLaMA 1,479 分；GitHub 現只 10★）\n主張「最後一層 KV cache 就夠」，附 124M／760M／8B 語言模型、影片生成與 novel-view，另有 vLLM serving。方向對得上你 8GB 卡想省 VRAM 的痛點，但目前只有作者自訓 checkpoint，未見第三方複現。結論：觀察就好。\n\n【第二節｜🔧 新奇專案】\nagent-sprite-forge（GitHu"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798846363,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "社群熱度",
