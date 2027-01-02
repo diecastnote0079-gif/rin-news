@@ -1,8 +1,23 @@
 [
  {
+  "job": "ai research push",
+  "ts": 1798848648,
+  "text": "【⚡ 建議動手】\n・叫我一聲跑 `hermes update` 升到 v1.1.3（約 1 分鐘）：Marketplace 多了 Agents 頁（13 個現成 agent，一鍵加入成獨立副本）、Library 可存收藏與已存搜尋、桌面與 CLI 多了 Mail 頁與 `/mail`，你兩個 Gmail 可直接在裡面看。其餘今天沒有非動不可的事。"
+ },
+ {
+  "job": "AI 工具日報",
+  "ts": 1798848092,
+  "text": "【⚡ 建議動手】\n・叫我一聲跑 `hermes update` 升到 v1.1.3（約 1 分鐘）：Marketplace 多了 Agents 頁（13 個現成 agent，一鍵加入成獨立副本）、Library 可存收藏與已存搜尋、桌面與 CLI 多了 Mail 頁與 `/mail`，你兩個 Gmail 可直接在裡面看。其餘今天沒有非動不可的事。\n\n【第一節｜AI 工具】\nHermes Agent v1.1.3（1 月 1 日發佈，1 個月內 1,691 個 PR 的整併 patch）\n官方 notes 列的改動：Marketplace Agents 頁（讀書教練、信箱管家、遊戲工作室等 13 個）、Library 存收藏／收藏夾／已存搜尋、routine 可打一句話講「做什麼、幾時做」、桌面與 CLI 新增 Mail 頁、瀏覽器可開新分頁與彈窗登入。\n你的兩個 Gmail 監控與週期 routine 都在跑，Mail 頁與 Library 直接省接線；其餘改動對現有系統影響小。結論：值得試，等我升級完再回報一次。\nOpenCode 原生終端客戶端 0.1.0-preview.11（Rust 重寫，共用同一個 server）\nrelease note 寫明：工具仍在跑時先顯示已完成回覆、可 revert 訊息但保留檔案改動、always-allow 權限規則改為滾動不折疊、secret flag 值不再入 log；內建 server 升到 opencode 2.7.0。\n你現在用的是 opencode-go 外殼，這隻仍標 preview、macOS 與 arm64 未有人手測。結論：觀察就好，等穩定版。\nCodex 0.181.0-alpha.33／.34（12 月 28 日出）\nrelease 頁每個 tag 只有一句「Release 0.181.0-alpha.xx」，沒有內容條目。結論：不用管。\n「加州 1/1 新法、GitHub 與 Hugging Face 可能要求證明圖片／影片／音訊模型的合規用途」\nr/LocalLLaMA 貼出 HF、GitHub、BFL、Mozilla 的聯署信；我只看到討論與轉述，未見官方條文或細則。結論：跟你的生圖線下載模型有潛在關係，先當傳聞，今晚不用動。\nLastKV（MIT，Cai Zefan 開源，r/LocalLLaMA 1,479 分；GitHub 現只 10★）\n主張「最後一層 KV cache 就夠」，附 124M／760M／8B 語言模型、影片生成與 novel-view，另有 vLLM serving。方向對得上你 8GB 卡想省 VRAM 的痛點，但目前只有作者自訓 checkpoint，未見第三方複現。結論：觀察就好。\n\n【第二節｜🔧 新奇專案】\nagent-sprite-forge（GitHu"
+ },
+ {
   "job": "gadgetbridge to ha",
-  "ts": 1798835503,
+  "ts": 1798846363,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
+  "job": "社群熱度",
+  "ts": 1798846250,
+  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3102▲ 814💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "生活記錄",
@@ -58,21 +73,6 @@
   "job": "cex 0830",
   "ts": 1798763629,
   "text": "健康檢查：20270101083010（範圍 web，80641 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80641（與上次 80638 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80641 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261231220009 → 20270101083010）\n\n全部正常"
- },
- {
-  "job": "ai research push",
-  "ts": 1798762214,
-  "text": "【⚡ 建議動手】\n· 把 Hermes 升到 v1.1.2：`hermes update`，前後約 5 分鐘，完成後從 TG 打 /restart 重啟 gateway。值得：長對話變快、待寫入的記憶多一層審核窗（細節見下）。"
- },
- {
-  "job": "AI 工具日報",
-  "ts": 1798761690,
-  "text": "【⚡ 建議動手】\n· 把 Hermes 升到 v1.1.2：`hermes update`，前後約 5 分鐘，完成後從 TG 打 /restart 重啟 gateway。值得：長對話變快、待寫入的記憶多一層審核窗（細節見下）。\n\n【第一節｜AI 工具】\nHermes Agent v1.1.2（12/27）── 343 個 PR 的 patch 匯總；完整整理筆記要等 v1.2.0 才出。\n對你有用：長對話與切換聊天變快、桌面版檔案有版本歷史、預覽與還原、記憶改動多了審核窗、插件目錄多一批。新的「做完的任務可轉定時」提示只在新安裝且願意分享使用數據者試行，你這個舊安裝碰不到。\n值得試（就那一行指令）。\n\nOpenCode v2.7.0（12/29）── webfetch 工具被拿掉，改成 Code Mode 裡的 fetch()，另立 opencode_api 權限；預設模型換成 GPT-6.1。\n對你有用：若你有自訂 agent 拒絕 execute，抓網頁會失效；沒在用 opencode 就無感。\n觀察就好。\n\nLusor ── 讓 agent 開真手機的開源 runtime（MCP／CLI／SDK），名單直接寫支援 Hermes；用自己那台 Android 不必開帳號。\n對你有用：Carousell 的 API 再掛一次時多一條「開真手機 app」的後路，ROG 5s 已經 adb 通，不用另起模擬器。\n觀察就好（app 自動化穩不穩要實測才算）。\n\nNVIDIA NOCA v0.0.2（12/23）── 開源 computer-use agent，用 CLI 起 VM／沙盒讓 agent 操作桌面、瀏覽器、終端機，這版補上 Qwen／DeepSeek／Kimi／GLM 等模型的兼容設定和自己的 Codex harness。\n對你有用：方向對，但要自己起 VM、研究味重，在 rin-box 上不划算。\n觀察就好。\n\n【第二節｜🔧 新奇專案】\nAgent Sprite Forge（0x0funky，MIT）── agent skills 把一句話變成 2D 遊戲美術：角色、招式、地圖，八種像素風格，一路生到瀏覽器能玩的小遊戲。\n有趣：不用影片模型（Claude 指揮、Codex 畫），示範作 HUNDRED BONES 可立即在網頁玩；但只接 Claude Code／Codex／Grok／Antigravity，沒列 Hermes。\n\nRecursive Dragon Hatchling ── 235M 的「遞歸」語言模型研究預覽，亂貼在 HF Space 就能試，遞歸深度可調，還有即時內部遙測。\n有趣：答案不是一次前向算完，是在自己層裡遞歸地想，depth 變成一個可調旋鈕；1B 版訓練完才放權重。\n\nearendil-works/pi ── 極簡 co"
- },
- {
-  "job": "社群熱度",
-  "ts": 1798759816,
-  "text": "社群熱度選題 — 最近 30 天（Reddit 遊戲 0 則 / HN 60 則）\n\n 1. [HN 4052▲ 1116💬] The end of Anna's Archive\n    https://annas-archive.gl/\n 2. [HN 3423▲ 710💬] Internet Friends\n    https://xkcd.com/3338/\n 3. [HN 3116▲ 896💬] GitHub Sponsors took a $1k fee on a $1k donation\n    https://hyperknot.com/blog/github-sponsors-fee-bug/\n 4. [HN 3093▲ 814💬] Anthropic engineer confirms putting a trojan in Claude Desktop\n    https://twitter.com/addyosmani/status/2137276318526148657\n\n⚠️ 抓取有問題的來源：\n  - Reddit: HTTPError HTTP Error 404: Not Found"
  },
  {
   "job": "換床單提醒",
