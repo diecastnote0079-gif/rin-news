@@ -1,19 +1,19 @@
 {
- "updated": 1798887643,
+ "updated": 1798894843,
  "quota": {
   "rolling": 100,
   "weekly": 93,
   "monthly": 84,
-  "reset_rolling": "3h 49m",
-  "reset_weekly": "1d 12h",
-  "reset_monthly": "15d 6h"
+  "reset_rolling": "1h 49m",
+  "reset_weekly": "1d 10h",
+  "reset_monthly": "15d 4h"
  },
  "host": {
-  "load": 0.06,
-  "mem_pct": 20,
+  "load": 0.49,
+  "mem_pct": 19,
   "disk_pct": 26,
   "disk_free_gb": 316,
-  "uptime_h": 92
+  "uptime_h": 94
  },
  "memory": {
   "memory": {
@@ -28,9 +28,15 @@
   }
  },
  "cron": {
-  "enabled": 39,
+  "enabled": 40,
   "failed": 0,
   "failed_names": []
  },
- "reminders": []
+ "reminders": [
+  {
+   "name": "remind cex 2027 01 07",
+   "date": "01/07",
+   "days": 4
+  }
+ ]
 }

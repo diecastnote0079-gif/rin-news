@@ -1,49 +1,43 @@
 {
-  "date": "2027-01-01",
-  "updated": "2027-01-01T20:00:00+08:00",
+  "date": "2027-01-02",
+  "updated": "2027-01-02T20:00:00+08:00",
   "items": [
     {
-      "text": "《HoloCure》0.8版加入地城模式與卡牌",
-      "link": "https://www.4gamers.com.tw/news/detail/84331/holocure-kay-yu-update-08-development-delay-side-content-design-explanation-2027",
+      "text": "實況主 Asmongold 懸賞 10 萬美元，28 天做出勝過《星鳴特攻》的遊戲",
+      "link": "https://www.4gamers.com.tw/news/detail/84338/asmongold-100k-dollars-ai-game-jam-better-than-concord",
       "source": "4Gamers",
-      "ts": 1798798580
+      "ts": 1798878822
     },
     {
-      "text": "小島秀夫新年報進度：《OD》今年進實機整合",
-      "link": "https://www.4gamers.com.tw/news/detail/84323/hideo-kojima-2027-new-year-message",
+      "text": "免費網頁恐怖遊戲《玄關的鑰匙打不開》，考驗門口找鎖匙的反應",
+      "link": "https://www.4gamers.com.tw/news/detail/84339/the-door-wont-open-horror-game",
       "source": "4Gamers",
-      "ts": 1798753889
+      "ts": 1798879862
     },
     {
-      "text": "Switch 2版3D瑪利歐傳最快6月亮相",
-      "link": "https://unwire.hk/2027/01/01/switch-2-3d-mario/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=switch-2-3d-mario",
+      "text": "Switch 2 超頻工具上架，已有人試跑 PC 版 GTA 4 近 60 幀",
+      "link": "https://unwire.hk/2027/01/02/switch-2-ounce-clk-overclock/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=switch-2-ounce-clk-overclock",
       "source": "Unwire HK",
-      "ts": 1798776960
+      "ts": 1798851780
     },
     {
-      "text": "寶可夢樂高2027新套組外流，三麗鷗也排上",
-      "link": "https://www.kocpc.com.tw/archives/709545",
+      "text": "Unsloth 開源全套本機 AI：聊天、生圖、生影片、訓練一鍵搞定",
+      "link": "https://www.kocpc.com.tw/archives/709677",
       "source": "電腦王阿達",
-      "ts": 1798775986
+      "ts": 1798875198
     },
     {
-      "text": "Grok 5 beta上線，工程評測勝過其他模型",
-      "link": "https://www.kocpc.com.tw/archives/709530",
-      "source": "電腦王阿達",
-      "ts": 1798773848
+      "text": "微軟 TRELLIS.3 開源，16³ 體素生成 2048³ 高精細 3D 幾何",
+      "link": "https://cyberq.tw/2027/01/02/microsoft-released-trellis3-version-388b/",
+      "source": "CyberQ",
+      "ts": 1798851600
     },
     {
-      "text": "Optimus三代亮相：純視覺踢球、鎖螺絲",
-      "link": "https://www.kocpc.com.tw/archives/709522",
-      "source": "電腦王阿達",
-      "ts": 1798771656
-    },
-    {
-      "text": "大馬TNB電費附加費降至3.24仙",
-      "link": "https://soyacincau.com/2027/01/01/tnb-electricity-bills-2027-afa-new-structure-household-domestic-rate/",
-      "source": "SoyaCincau",
-      "ts": 1798775790
+      "text": "《哥吉拉-0.0》王者基多拉火速推出 S.H.MonsterArts",
+      "link": "https://hjweb.jp/article/2931337/",
+      "source": "Hobby Japan",
+      "ts": 1798876800
     }
   ],
-  "discussion": "跨年洗版：Happy New Year 破千萬則推文，泰國 CentralWorld、IconSiam 倒數配自家偶像；韓團 Winter 生日、Baekhyun、Namjoon 連番上榜，泰劇 CP 的 LingOrm、PondPhuwin、NuNew 也在刷。科技圈聊 Grok 5 和 Optimus，馬斯克一個人佔兩條。"
+  "discussion": "跨年氣氛還在，但中東局勢佔了大半：Iran、Israel、Trump、Hamas 全在榜上，大家都在看會不會打起來；娛樂那邊是泰國 BL 劇整排在刷（Lovers and Gangsters、ForceBook 幾部新集），韓國偶像 Wonwoo、Jisung、ningning 的生日應援，還有 Grok 5 也在被討論。"
 }
