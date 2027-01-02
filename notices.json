@@ -1,23 +1,23 @@
 [
  {
+  "job": "gadgetbridge to ha",
+  "ts": 1798900663,
+  "text": "拉不到 DB（手機沒連上或還沒匯出）"
+ },
+ {
   "job": "cex gaming digest",
-  "ts": 1798893343,
-  "text": "🎮 <b>CeX 遊戲新貨</b>（01-02 12:04 UTC）\n\n<b>NEW 1 件</b>\n・100 in 1 Game Collection（Switch: R2 ENG）　RM160／回RM80\n\n<b>RESTOCK 其餘 3 件</b>\n・Another Sight（Switch: R2 ENG）　售RM160／回RM80\n・Pro Evolution Soccer 2016（PS4: R3 ENG）　售RM55／回RM27\n・Skull & Bones（PS5: R3 ENG）　售RM50／回RM25"
+  "ts": 1798900543,
+  "text": "🎮 <b>CeX 遊戲新貨</b>（01-02 14:04 UTC）\n\n<b>NEW 1 件</b>\n・Hasbro Family Game Night 3（PS3: R3 ENG）　RM45／回RM14\n\n<b>RESTOCK 其餘 2 件</b>\n・Beyond a Steel Sky（PS4: R2 ENG）　售RM35／回RM8\n・Ice Age: Scrat's Nutty Adventure（PS4: R2 ENG）　售RM100／回RM50"
  },
  {
   "job": "cex 2h",
-  "ts": 1798891471,
-  "text": "健康檢查：20270102200044（範圍 web，80755 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80755（與上次 80740 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80755 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270102180044 → 20270102200044）\n\n全部正常"
+  "ts": 1798898667,
+  "text": "健康檢查：20270102220044（範圍 web，80771 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80771（與上次 80755 差 0.02%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80771 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270102200044 → 20270102220044）\n\n全部正常"
  },
  {
   "job": "今日新聞",
   "ts": 1798891300,
   "text": "📰 今天值得看的\n・實況主 Asmongold 懸賞 10 萬美元，要在 28 天內做出勝過《星鳴特攻》的遊戲\n・免費網頁恐怖遊戲《玄關的鑰匙打不開》，考驗在門前找鎖匙的反應\n・Switch 2 超頻工具上架，已有人試跑 PC 版 GTA 4，跑出近 60 幀\n・Unsloth 開源整套本機 AI：聊天、生圖、生影片、訓練一鍵搞定\n・微軟 TRELLIS.3 開源，16³ 體素生成 2048³ 高精細 3D 幾何\n・《哥吉拉-0.0》王者基多拉火速推出 S.H.MonsterArts 模型\n\n🔥 今天在討論\n跨年氣氛還在，但中東局勢佔了大半：伊朗、以色列、特朗普、哈馬斯全在榜上，大家都在看會不會打起來；娛樂那邊泰國 BL 劇好幾部在刷（Lovers and Gangsters、ForceBook），韓國偶像 Wonwoo、Jisung、ningning 的生日應援，還有 Grok 5 也在被討論。\n\ndigest.json 已寫：/home/rin/AI/news/digest.json"
- },
- {
-  "job": "gadgetbridge to ha",
-  "ts": 1798889803,
-  "text": "拉不到 DB（手機沒連上或還沒匯出）"
  },
  {
   "job": "cex ram 32gb watch",
