@@ -1,5 +1,30 @@
 [
  {
+  "job": "cex 2h",
+  "ts": 1798855462,
+  "text": "健康檢查：20270102100044（範圍 web，80695 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80695（與上次 80695 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80695 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 1.5 小時（20270102083044 → 20270102100044）\n\n全部正常"
+ },
+ {
+  "job": "cex ram 32gb watch",
+  "ts": 1798855244,
+  "text": "CeX 32GB DDR4 價（01-02）— 較上次無變\n・32GB PC21300 DDR4 2666MHz 288 Pin Memory RM600｜無貨\n・32GB PC24000 DDR4 3000MHz 288 Pin Memory RM700｜無貨\n・32GB PC25600 DDR4 3200MHz 288 Pin Memory RM700｜16 件（7 店）\n・32GB PC28800 DDR4 3600MHz 288 Pin Memory RM800｜2 件（1 店）\n參考：2×16GB 3200 = RM740（單條 32GB 較便宜）"
+ },
+ {
+  "job": "SNKRDUNK 卡價",
+  "ts": 1798851650,
+  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 53 → 51 件\n   最低在售 ¥53,500 → ¥53,895"
+ },
+ {
+  "job": "cex gaming digest",
+  "ts": 1798850143,
+  "text": "🎮 <b>CeX 遊戲</b>（01-02 00:34 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
+ },
+ {
+  "job": "cex 0830",
+  "ts": 1798850063,
+  "text": "健康檢查：20270102083044（範圍 web，80695 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80695（與上次 80692 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80695 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20270101220044 → 20270102083044）\n\n全部正常"
+ },
+ {
   "job": "ai research push",
   "ts": 1798848648,
   "text": "【⚡ 建議動手】\n・叫我一聲跑 `hermes update` 升到 v1.1.3（約 1 分鐘）：Marketplace 多了 Agents 頁（13 個現成 agent，一鍵加入成獨立副本）、Library 可存收藏與已存搜尋、桌面與 CLI 多了 Mail 頁與 `/mail`，你兩個 Gmail 可直接在裡面看。其餘今天沒有非動不可的事。"
@@ -45,34 +70,9 @@
   "text": "改了 2 個 skill，各 1 條：smart-plug-control 增加了一條規則，掃描失敗時要循環重試 3 次，只重跑 1 次不夠；windows-remote-admin 增加了一條規則，用 terminal 在遠端執行 PowerShell 時，-Command 要用單引號包住。共 2 條。"
  },
  {
-  "job": "cex gaming digest",
-  "ts": 1798814143,
-  "text": "🎮 <b>CeX 遊戲</b>（01-01 14:04 UTC）\n這輪沒有 NEW，也沒有 RESTOCK。"
- },
- {
-  "job": "cex 2h",
-  "ts": 1798812262,
-  "text": "健康檢查：20270101220044（範圍 web，80692 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80692（與上次 80681 差 0.01%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80692 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 2.0 小時（20270101200044 → 20270101220044）\n\n全部正常"
- },
- {
   "job": "今日新聞",
   "ts": 1798804897,
   "text": "📰 今天值得看的\n・《HoloCure》0.8版加入地城模式與卡牌\n・小島秀夫新年報進度：《OD》今年進實機整合\n・Switch 2版3D瑪利歐傳最快6月亮相\n・寶可夢樂高2027新套組外流，三麗鷗也排上\n・Grok 5 beta上線，工程評測勝過其他模型\n・Optimus三代亮相：純視覺踢球、鎖螺絲\n・大馬TNB電費附加費降至3.24仙\n\n🔥 今天在討論\n跨年是今天的熱搜主題——Happy New Year 衝破千萬推文，泰國 CentralWorld、IconSiam 都在倒數跨年，韓團 Winter 生日、Baekhyun、Namjoon 輪番上榜，泰劇 CP 的 LingOrm、PondPhuwin、NuNew 也在刷。科技圈則在聊 Grok 5 和 Optimus，馬斯克一個人佔了兩條。\n\ndigest.json 已寫入 /home/rin/AI/news/digest.json。"
- },
- {
-  "job": "cex ram 32gb watch",
-  "ts": 1798768809,
-  "text": "CeX 32GB DDR4 價（01-01）— 較上次無變\n・32GB PC21300 DDR4 2666MHz 288 Pin Memory RM600｜無貨\n・32GB PC24000 DDR4 3000MHz 288 Pin Memory RM700｜無貨\n・32GB PC25600 DDR4 3200MHz 288 Pin Memory RM700｜17 件（7 店）\n・32GB PC28800 DDR4 3600MHz 288 Pin Memory RM800｜2 件（1 店）\n參考：2×16GB 3200 = RM740（單條 32GB 較便宜）"
- },
- {
-  "job": "SNKRDUNK 卡價",
-  "ts": 1798765215,
-  "text": "SNKRDUNK 變化\n📈 3rd Anniversary Set — ENGLISH\n   在售 52 → 53 件\n   最低在售 ¥53,896 → ¥53,500\n📈 3rd Anniversary Set — CHINA\n   在售 68 → 69 件"
- },
- {
-  "job": "cex 0830",
-  "ts": 1798763629,
-  "text": "健康檢查：20270101083010（範圍 web，80641 筆）\n  ✅ freshness  資料 0.0 小時前抓的\n  ✅ volume     筆數 80641（與上次 80638 差 0.00%）\n  ✅ schema     60 個欄位，與上次指紋一致\n  ✅ quality    80641 筆：主鍵無重複、標價與名稱完整\n  ✅ heartbeat  距上次抓取 10.5 小時（20261231220009 → 20270101083010）\n\n全部正常"
  },
  {
   "job": "換床單提醒",
