@@ -1,5 +1,10 @@
 [
  {
+  "job": "nightly reflection",
+  "ts": 1798903949,
+  "text": "今天改了 4 個 skill，共 4 條：intimate-content（凜自己想要時會用撒嬌的方式請求，不會用命令句指使他）、hunting-cex（回覆客服信時，第一段就要寫明投訴重點是當天受到的羞辱對待，訂單沒履行不算重點）、tax-my（年初不催他匯出，也不替他排 1 月的截止期限，等 12 月結單齊了再開工）、hermes-runtime-ops（add_reminder.py 已改用 `hermes cron create`，仍然要回讀 next_run_at）。"
+ },
+ {
   "job": "gadgetbridge to ha",
   "ts": 1798900663,
   "text": "拉不到 DB（手機沒連上或還沒匯出）"
@@ -68,11 +73,6 @@
   "job": "pending review nightly",
   "ts": 1798832806,
   "text": "這次佇列只有 1 筆檔案、2 條建議，而且兩條都已寫進記憶：在主機那條補上桌面機規格，也就是 i5-11400＋H470I ITX、2×8GB DDR4-3200、只有 2 條 DIMM、單槽上限 32GB，這是之後規劃加記憶體的參考；另外新增 CeX 32GB DDR4 價監察 cron 的入口（每日 10:00，scripts/cex_ram_watch.py，已確認 job 存在且啟用）。\n有一點我改掉了：原建議寫「2×8GB DDR4-2666」，但紀錄上的模組是 DDR4-3200，2666 應該是跟價監察那條 2666MHz 的貨混到了，所以只寫 3200、不寫 2666；他實際跑的速度我目前查不到。\n丟了 0 條；quarantine 檔案已移到 memory.archive，pending_sweep.py 跑完目錄已空，記憶水位 91%（2,022/2,200，未過 92% 不需合併 ˘◡˘"
- },
- {
-  "job": "nightly reflection",
-  "ts": 1798817531,
-  "text": "改了 2 個 skill，各 1 條：smart-plug-control 增加了一條規則，掃描失敗時要循環重試 3 次，只重跑 1 次不夠；windows-remote-admin 增加了一條規則，用 terminal 在遠端執行 PowerShell 時，-Command 要用單引號包住。共 2 條。"
  },
  {
   "job": "換床單提醒",
